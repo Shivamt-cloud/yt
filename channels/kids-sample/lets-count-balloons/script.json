@@ -1,0 +1,12 @@
+{
+  "short": [
+    {"id": "intro", "text": "Hi, friends! Let's count balloons together! Ready?"},
+    {"id": "b1", "text": "One! A red balloon!"},
+    {"id": "b2", "text": "Two! A yellow balloon!"},
+    {"id": "b3", "text": "Three! A green balloon!"},
+    {"id": "b4", "text": "Four! A blue balloon!"},
+    {"id": "b5", "text": "Five! A purple balloon!"},
+    {"id": "count", "text": "Let's count them all! One, two, three, four, five!"},
+    {"id": "bye", "text": "Yay! Five happy balloons! Bye bye, balloons!"}
+  ]
+}

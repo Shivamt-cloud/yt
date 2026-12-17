@@ -1,0 +1,410 @@
+[
+ {
+  "id": "s1",
+  "file": "s1.mp3",
+  "duration": 6.17,
+  "words": [
+   {
+    "w": "Home",
+    "start": 0.1,
+    "end": 0.35
+   },
+   {
+    "w": "sales",
+    "start": 0.361,
+    "end": 0.657
+   },
+   {
+    "w": "just",
+    "start": 0.668,
+    "end": 0.873
+   },
+   {
+    "w": "hit",
+    "start": 0.884,
+    "end": 0.998
+   },
+   {
+    "w": "their",
+    "start": 1.009,
+    "end": 1.134
+   },
+   {
+    "w": "lowest",
+    "start": 1.145,
+    "end": 1.475
+   },
+   {
+    "w": "level",
+    "start": 1.486,
+    "end": 1.725
+   },
+   {
+    "w": "since",
+    "start": 1.736,
+    "end": 1.964
+   },
+   {
+    "w": "twenty",
+    "start": 1.975,
+    "end": 2.225
+   },
+   {
+    "w": "ten",
+    "start": 2.236,
+    "end": 2.52
+   },
+   {
+    "w": "But",
+    "start": 2.845,
+    "end": 3.016
+   },
+   {
+    "w": "buying",
+    "start": 3.027,
+    "end": 3.255
+   },
+   {
+    "w": "hasn't",
+    "start": 3.266,
+    "end": 3.55
+   },
+   {
+    "w": "gotten",
+    "start": 3.561,
+    "end": 3.823
+   },
+   {
+    "w": "cheaper",
+    "start": 3.834,
+    "end": 4.266
+   },
+   {
+    "w": "Here's",
+    "start": 4.595,
+    "end": 4.845
+   },
+   {
+    "w": "why",
+    "start": 4.857,
+    "end": 4.948
+   },
+   {
+    "w": "the",
+    "start": 4.959,
+    "end": 5.027
+   },
+   {
+    "w": "market",
+    "start": 5.039,
+    "end": 5.357
+   },
+   {
+    "w": "is",
+    "start": 5.368,
+    "end": 5.448
+   },
+   {
+    "w": "frozen",
+    "start": 5.459,
+    "end": 5.834
+   }
+  ]
+ },
+ {
+  "id": "s2",
+  "file": "s2.mp3",
+  "duration": 6.19,
+  "words": [
+   {
+    "w": "Nearly",
+    "start": 0.1,
+    "end": 0.407
+   },
+   {
+    "w": "half",
+    "start": 0.418,
+    "end": 0.634
+   },
+   {
+    "w": "of",
+    "start": 0.645,
+    "end": 0.725
+   },
+   {
+    "w": "all",
+    "start": 0.736,
+    "end": 0.895
+   },
+   {
+    "w": "mortgages",
+    "start": 0.907,
+    "end": 1.384
+   },
+   {
+    "w": "are",
+    "start": 1.395,
+    "end": 1.498
+   },
+   {
+    "w": "below",
+    "start": 1.509,
+    "end": 1.782
+   },
+   {
+    "w": "four",
+    "start": 1.793,
+    "end": 2.02
+   },
+   {
+    "w": "percent",
+    "start": 2.032,
+    "end": 2.498
+   },
+   {
+    "w": "Today's",
+    "start": 2.823,
+    "end": 3.255
+   },
+   {
+    "w": "rate",
+    "start": 3.266,
+    "end": 3.482
+   },
+   {
+    "w": "is",
+    "start": 3.493,
+    "end": 3.573
+   },
+   {
+    "w": "seven",
+    "start": 3.584,
+    "end": 3.834
+   },
+   {
+    "w": "point",
+    "start": 3.845,
+    "end": 4.084
+   },
+   {
+    "w": "two",
+    "start": 4.095,
+    "end": 4.391
+   },
+   {
+    "w": "So",
+    "start": 4.72,
+    "end": 5.039
+   },
+   {
+    "w": "owners",
+    "start": 5.05,
+    "end": 5.3
+   },
+   {
+    "w": "won't",
+    "start": 5.311,
+    "end": 5.505
+   },
+   {
+    "w": "sell",
+    "start": 5.516,
+    "end": 5.845
+   }
+  ]
+ },
+ {
+  "id": "s3",
+  "file": "s3.mp3",
+  "duration": 6.19,
+  "words": [
+   {
+    "w": "But",
+    "start": 0.1,
+    "end": 0.259
+   },
+   {
+    "w": "the",
+    "start": 0.27,
+    "end": 0.339
+   },
+   {
+    "w": "ice",
+    "start": 0.35,
+    "end": 0.611
+   },
+   {
+    "w": "is",
+    "start": 0.623,
+    "end": 0.714
+   },
+   {
+    "w": "cracking",
+    "start": 0.725,
+    "end": 1.145
+   },
+   {
+    "w": "More",
+    "start": 1.47,
+    "end": 1.675
+   },
+   {
+    "w": "homes",
+    "start": 1.686,
+    "end": 1.925
+   },
+   {
+    "w": "for",
+    "start": 1.936,
+    "end": 2.05
+   },
+   {
+    "w": "sale",
+    "start": 2.061,
+    "end": 2.425
+   },
+   {
+    "w": "longer",
+    "start": 2.686,
+    "end": 2.925
+   },
+   {
+    "w": "time",
+    "start": 2.936,
+    "end": 3.152
+   },
+   {
+    "w": "on",
+    "start": 3.164,
+    "end": 3.232
+   },
+   {
+    "w": "the",
+    "start": 3.243,
+    "end": 3.3
+   },
+   {
+    "w": "market",
+    "start": 3.311,
+    "end": 3.664
+   },
+   {
+    "w": "and",
+    "start": 3.959,
+    "end": 4.016
+   },
+   {
+    "w": "four",
+    "start": 4.027,
+    "end": 4.277
+   },
+   {
+    "w": "in",
+    "start": 4.289,
+    "end": 4.38
+   },
+   {
+    "w": "ten",
+    "start": 4.391,
+    "end": 4.595
+   },
+   {
+    "w": "listings",
+    "start": 4.607,
+    "end": 4.982
+   },
+   {
+    "w": "now",
+    "start": 5.005,
+    "end": 5.152
+   },
+   {
+    "w": "have",
+    "start": 5.164,
+    "end": 5.266
+   },
+   {
+    "w": "a",
+    "start": 5.277,
+    "end": 5.334
+   },
+   {
+    "w": "price",
+    "start": 5.345,
+    "end": 5.618
+   },
+   {
+    "w": "cut",
+    "start": 5.63,
+    "end": 5.857
+   }
+  ]
+ },
+ {
+  "id": "s4",
+  "file": "s4.mp3",
+  "duration": 4.54,
+  "words": [
+   {
+    "w": "In",
+    "start": 0.1,
+    "end": 0.27
+   },
+   {
+    "w": "twenty",
+    "start": 0.282,
+    "end": 0.486
+   },
+   {
+    "w": "twenty-seven",
+    "start": 0.498,
+    "end": 1.043
+   },
+   {
+    "w": "patient",
+    "start": 1.18,
+    "end": 1.52
+   },
+   {
+    "w": "buyers",
+    "start": 1.532,
+    "end": 1.827
+   },
+   {
+    "w": "win",
+    "start": 1.839,
+    "end": 2.1
+   },
+   {
+    "w": "Follow",
+    "start": 2.425,
+    "end": 2.811
+   },
+   {
+    "w": "for",
+    "start": 2.823,
+    "end": 2.948
+   },
+   {
+    "w": "more",
+    "start": 2.959,
+    "end": 3.152
+   },
+   {
+    "w": "American",
+    "start": 3.164,
+    "end": 3.584
+   },
+   {
+    "w": "real",
+    "start": 3.595,
+    "end": 3.789
+   },
+   {
+    "w": "estate",
+    "start": 3.8,
+    "end": 4.209
+   }
+  ]
+ }
+]

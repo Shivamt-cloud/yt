@@ -1,0 +1,42 @@
+#!/usr/bin/env python3
+"""Minimal ffprobe stand-in, used only by render.sh. Answers -version, and answers
+JSON probes by reading `ffmpeg -i` output (duration, streams, size, fps, audio rate)."""
+import json, re, subprocess, sys
+
+args = sys.argv[1:]
+if "-version" in args or "--version" in args:
+    print("ffprobe version 9.0 (stand-in using ffmpeg)")
+    sys.exit(0)
+
+files = [a for a in args if not a.startswith("-") and ("/" in a or "." in a) and a not in ("json", "default")]
+path = args[-1] if not files else files[-1]
+err = subprocess.run(["ffmpeg", "-hide_banner", "-i", path], capture_output=True, text=True).stderr
+if "No such file" in err or "Invalid data" in err:
+    sys.stderr.write(err)
+    sys.exit(1)
+
+fmt, streams = {"filename": path}, []
+m = re.search(r"Duration: (\d+):(\d+):([\d.]+)", err)
+if m:
+    fmt["duration"] = str(int(m[1]) * 3600 + int(m[2]) * 60 + float(m[3]))
+for i, line in enumerate(re.findall(r"Stream #\d+:\d+.*", err)):
+    kind = "video" if "Video:" in line else "audio" if "Audio:" in line else "data"
+    codec = re.search(r"(?:Video|Audio): (\w+)", line)
+    s = {"index": i, "codec_type": kind, "codec_name": codec[1] if codec else ""}
+    if kind == "video":
+        wh = re.search(r", (\d{2,5})x(\d{2,5})", line)
+        if wh:
+            s["width"], s["height"] = int(wh[1]), int(wh[2])
+        fps = re.search(r"([\d.]+) fps", line)
+        if fps:
+            s["r_frame_rate"] = s["avg_frame_rate"] = f"{float(fps[1])}/1"
+        s["pix_fmt"] = (re.search(r"(yuv\w+|rgb\w+)", line) or [None, "yuv420p"])[1]
+    if kind == "audio":
+        hz = re.search(r"(\d+) Hz", line)
+        s["sample_rate"] = hz[1] if hz else "48000"
+        s["channels"] = 1 if "mono" in line else 2
+    if "duration" in fmt:
+        s["duration"] = fmt["duration"]
+    streams.append(s)
+fmt["nb_streams"] = len(streams)
+print(json.dumps({"streams": streams, "format": fmt}))

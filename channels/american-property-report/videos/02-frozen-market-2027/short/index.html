@@ -1,0 +1,355 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=1080, height=1920" />
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;800;900&family=Inter:wght@400;600;800&display=block" rel="stylesheet">
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+<style>
+:root{--navy:#0A1F44;--navy2:#0F2C5C;--red:#D7263D;--white:#FFFFFF;--gold:#FFC857;--mute:#9FB3D1;--green:#3DDC97}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{margin:0;width:1080px;height:1920px;overflow:hidden;background:var(--navy)}
+#root{position:relative;width:100%;height:100%;font-family:'Inter',sans-serif;color:var(--white);overflow:hidden;
+  background:radial-gradient(ellipse at 30% 20%, #16397A 0%, var(--navy) 55%, #06142E 100%)}
+.clip{position:absolute;inset:0}
+.grid{position:absolute;inset:-200px;opacity:.10;
+  background-image:linear-gradient(#ffffff 1px,transparent 1px),linear-gradient(90deg,#ffffff 1px,transparent 1px);background-size:80px 80px}
+.stripe{position:absolute;left:0;right:0;top:0;height:14px;display:flex}
+.stripe i{flex:1}
+.brand{position:absolute;font-family:'Montserrat';font-weight:800;letter-spacing:.08em;color:var(--mute);text-transform:uppercase}
+.brand b{color:var(--red)}
+.h{font-family:'Montserrat';font-weight:900;letter-spacing:-.02em;line-height:1.02}
+.tag{display:inline-block;background:var(--red);color:#fff;font-family:'Montserrat';font-weight:800;border-radius:10px;text-transform:uppercase;letter-spacing:.04em}
+.card{background:rgba(255,255,255,.06);border:2px solid rgba(255,255,255,.12);border-radius:28px}
+.money{font-family:'Montserrat';font-weight:900;color:var(--gold);font-variant-numeric:tabular-nums}
+.plus{color:var(--green)}
+.cap{position:absolute;left:0;right:0;text-align:center;font-family:'Montserrat';font-weight:800;color:rgba(255,255,255,.55)}
+.cap span{display:inline-block;margin:0 .14em}
+.bar{position:absolute;left:0;top:0;bottom:0;border-radius:12px}
+
+.c{position:absolute;left:60px;right:60px;text-align:center}
+.stamp{position:absolute;font-family:Montserrat;font-weight:900;color:#8FD3FF;border:14px solid #8FD3FF;border-radius:28px;padding:6px 40px;letter-spacing:.06em;transform:rotate(-12deg)}
+.row{display:flex;justify-content:space-between;align-items:center;padding:20px 34px;margin-bottom:16px;font-size:46px;font-weight:600}
+</style>
+</head>
+<body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="25.99" data-width="1080" data-height="1920">
+<div class="grid" id="grid"></div>
+<div class="stripe"><i style="background:#D7263D"></i><i style="background:#fff"></i><i style="background:#D7263D"></i><i style="background:#fff"></i><i style="background:#2B59C3"></i></div>
+<div class="clip" id="stage" data-start="0" data-duration="25.99" style="inset:auto;left:150px;top:230px;width:780px;height:616px">
+<svg id="h_svg" width="780" height="616" viewBox="0 0 760 600" style="overflow:visible">
+ <defs>
+  <linearGradient id="h_icegrad" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#E9F8FF" stop-opacity=".9"/><stop offset="1" stop-color="#8FD3FF" stop-opacity=".55"/></linearGradient>
+  <radialGradient id="h_glow"><stop offset="0" stop-color="#FFE7A3"/><stop offset="1" stop-color="#FFC857"/></radialGradient>
+ </defs>
+ <g id="h_sun" opacity="0">
+  <g id="h_rays"><rect x="676" y="-6" width="8" height="34" rx="4" fill="#FFC857" transform="rotate(0 680 70)"/><rect x="676" y="-6" width="8" height="34" rx="4" fill="#FFC857" transform="rotate(30 680 70)"/><rect x="676" y="-6" width="8" height="34" rx="4" fill="#FFC857" transform="rotate(60 680 70)"/><rect x="676" y="-6" width="8" height="34" rx="4" fill="#FFC857" transform="rotate(90 680 70)"/><rect x="676" y="-6" width="8" height="34" rx="4" fill="#FFC857" transform="rotate(120 680 70)"/><rect x="676" y="-6" width="8" height="34" rx="4" fill="#FFC857" transform="rotate(150 680 70)"/><rect x="676" y="-6" width="8" height="34" rx="4" fill="#FFC857" transform="rotate(180 680 70)"/><rect x="676" y="-6" width="8" height="34" rx="4" fill="#FFC857" transform="rotate(210 680 70)"/><rect x="676" y="-6" width="8" height="34" rx="4" fill="#FFC857" transform="rotate(240 680 70)"/><rect x="676" y="-6" width="8" height="34" rx="4" fill="#FFC857" transform="rotate(270 680 70)"/><rect x="676" y="-6" width="8" height="34" rx="4" fill="#FFC857" transform="rotate(300 680 70)"/><rect x="676" y="-6" width="8" height="34" rx="4" fill="#FFC857" transform="rotate(330 680 70)"/></g>
+  <circle cx="680" cy="70" r="44" fill="url(#h_glow)"/>
+ </g>
+ <rect id="h_ground" x="0" y="556" width="760" height="8" rx="4" fill="#9FB3D1" opacity=".55"/>
+ <rect id="h_found" x="70" y="528" width="500" height="28" rx="4" fill="#7D8FAE"/>
+ <rect id="h_chim" x="450" y="140" width="46" height="120" fill="#9E1B2E"/>
+ <g id="h_walls"><rect x="110" y="300" width="420" height="228" fill="#F4F6FB"/><rect x="440" y="300" width="90" height="228" fill="#DCE3EF"/></g>
+ <g id="h_roof"><polygon points="320,88 606,318 34,318" fill="#D7263D"/><polygon points="320,88 606,318 560,318 320,126" fill="#B51E33"/></g>
+ <g id="h_wl"><rect x="150" y="350" width="92" height="82" rx="6" fill="#FFC857"/><rect x="194" y="350" width="5" height="82" fill="#F4F6FB"/><rect x="150" y="389" width="92" height="5" fill="#F4F6FB"/></g>
+ <g id="h_wr"><rect x="410" y="350" width="92" height="82" rx="6" fill="#FFC857"/><rect x="454" y="350" width="5" height="82" fill="#F4F6FB"/><rect x="410" y="389" width="92" height="5" fill="#F4F6FB"/></g>
+ <g id="h_door"><rect x="280" y="400" width="80" height="128" rx="6" fill="#2B59C3"/><circle cx="344" cy="468" r="6" fill="#FFC857"/></g>
+ <g id="h_ice" opacity="0">
+  <path d="M320,80 L616,320 L540,320 L540,532 L100,532 L100,320 L24,320 Z" fill="url(#h_icegrad)" stroke="#E4F6FF" stroke-width="4"/>
+  <polygon points="320,80 610,318 586,318 320,104 54,318 30,318" fill="#ffffff"/>
+  <g id="h_icicles"><polygon points="60,312 82,312 71,340" fill="#E4F6FF"/><polygon points="98,312 120,312 109,358" fill="#E4F6FF"/><polygon points="136,312 158,312 147,340" fill="#E4F6FF"/><polygon points="174,312 196,312 185,358" fill="#E4F6FF"/><polygon points="212,312 234,312 223,340" fill="#E4F6FF"/><polygon points="250,312 272,312 261,358" fill="#E4F6FF"/><polygon points="288,312 310,312 299,340" fill="#E4F6FF"/><polygon points="326,312 348,312 337,358" fill="#E4F6FF"/><polygon points="364,312 386,312 375,340" fill="#E4F6FF"/><polygon points="402,312 424,312 413,358" fill="#E4F6FF"/><polygon points="440,312 462,312 451,340" fill="#E4F6FF"/><polygon points="478,312 500,312 489,358" fill="#E4F6FF"/><polygon points="516,312 538,312 527,340" fill="#E4F6FF"/><polygon points="554,312 576,312 565,358" fill="#E4F6FF"/></g><circle cx="160" cy="250" r="5" fill="#fff" opacity=".9"/><circle cx="260" cy="180" r="5" fill="#fff" opacity=".9"/><circle cx="380" cy="170" r="5" fill="#fff" opacity=".9"/><circle cx="470" cy="230" r="5" fill="#fff" opacity=".9"/><circle cx="330" cy="120" r="5" fill="#fff" opacity=".9"/>
+ </g>
+ <g id="h_cracks" fill="none" stroke="#ffffff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+  <polyline class="crk" points="300,110 270,170 300,210 250,290 280,340" stroke-dasharray="300" stroke-dashoffset="300"/>
+  <polyline class="crk" points="520,330 470,380 500,420 440,470 470,520" stroke-dasharray="300" stroke-dashoffset="300"/>
+  <polyline class="crk" points="120,330 170,370 140,420 200,470" stroke-dasharray="260" stroke-dashoffset="260"/>
+ </g>
+ <g id="h_lock" opacity="0">
+  <path id="h_shackle" d="M302,452 v-24 a18,18 0 0 1 36,0 v24" stroke="#FFC857" stroke-width="10" fill="none"/>
+  <rect x="290" y="448" width="60" height="50" rx="10" fill="#FFC857"/><circle cx="320" cy="468" r="7" fill="#0A1F44"/><rect x="317" y="470" width="6" height="14" fill="#0A1F44"/>
+ </g>
+ <g id="h_buyer" opacity="0">
+  <circle cx="-40" cy="440" r="22" fill="#C9D6EA"/><rect x="-66" y="468" width="52" height="70" rx="20" fill="#C9D6EA"/>
+  <rect x="-60" y="530" width="14" height="28" rx="6" fill="#C9D6EA"/><rect x="-34" y="530" width="14" height="28" rx="6" fill="#C9D6EA"/>
+  <g id="h_bx" opacity="0"><circle cx="-40" cy="380" r="26" fill="#D7263D"/><text x="-40" y="391" text-anchor="middle" font-family="Montserrat" font-weight="900" font-size="32" fill="#fff">✕</text></g>
+ </g>
+ <g id="h_sign" opacity="0">
+  <rect x="686" y="400" width="12" height="160" fill="#C9D6EA"/>
+  <rect x="616" y="360" width="152" height="84" rx="8" fill="#fff" stroke="#D7263D" stroke-width="5"/>
+  <text x="692" y="396" text-anchor="middle" font-family="Montserrat" font-weight="900" font-size="26" fill="#D7263D">FOR</text>
+  <text x="692" y="428" text-anchor="middle" font-family="Montserrat" font-weight="900" font-size="26" fill="#D7263D">SALE</text>
+  <g id="h_cut" opacity="0"><rect x="626" y="300" width="150" height="48" rx="8" fill="#FFC857" transform="rotate(-10 700 324)"/>
+   <text x="700" y="334" text-anchor="middle" font-family="Montserrat" font-weight="900" font-size="24" fill="#0A1F44" transform="rotate(-10 700 324)">PRICE CUT</text></g>
+ </g>
+</svg></div>
+<div id="snow" class="clip" data-start="5.159000000000001" data-duration="16.24" style="pointer-events:none;opacity:0"><div id="snow_0" style="position:absolute;left:0px;top:-30px;width:6px;height:6px;border-radius:50%;background:#fff;opacity:0.35"></div><div id="snow_1" style="position:absolute;left:137px;top:-241px;width:13px;height:13px;border-radius:50%;background:#fff;opacity:0.5"></div><div id="snow_2" style="position:absolute;left:274px;top:-452px;width:10px;height:10px;border-radius:50%;background:#fff;opacity:0.6499999999999999"></div><div id="snow_3" style="position:absolute;left:411px;top:-663px;width:7px;height:7px;border-radius:50%;background:#fff;opacity:0.7999999999999999"></div><div id="snow_4" style="position:absolute;left:548px;top:-874px;width:14px;height:14px;border-radius:50%;background:#fff;opacity:0.35"></div><div id="snow_5" style="position:absolute;left:685px;top:-1085px;width:11px;height:11px;border-radius:50%;background:#fff;opacity:0.5"></div><div id="snow_6" style="position:absolute;left:822px;top:-1296px;width:8px;height:8px;border-radius:50%;background:#fff;opacity:0.6499999999999999"></div><div id="snow_7" style="position:absolute;left:959px;top:-1507px;width:15px;height:15px;border-radius:50%;background:#fff;opacity:0.7999999999999999"></div><div id="snow_8" style="position:absolute;left:16px;top:-1718px;width:12px;height:12px;border-radius:50%;background:#fff;opacity:0.35"></div><div id="snow_9" style="position:absolute;left:153px;top:-1929px;width:9px;height:9px;border-radius:50%;background:#fff;opacity:0.5"></div><div id="snow_10" style="position:absolute;left:290px;top:-220px;width:6px;height:6px;border-radius:50%;background:#fff;opacity:0.6499999999999999"></div><div id="snow_11" style="position:absolute;left:427px;top:-431px;width:13px;height:13px;border-radius:50%;background:#fff;opacity:0.7999999999999999"></div><div id="snow_12" style="position:absolute;left:564px;top:-642px;width:10px;height:10px;border-radius:50%;background:#fff;opacity:0.35"></div><div id="snow_13" style="position:absolute;left:701px;top:-853px;width:7px;height:7px;border-radius:50%;background:#fff;opacity:0.5"></div><div id="snow_14" style="position:absolute;left:838px;top:-1064px;width:14px;height:14px;border-radius:50%;background:#fff;opacity:0.6499999999999999"></div><div id="snow_15" style="position:absolute;left:975px;top:-1275px;width:11px;height:11px;border-radius:50%;background:#fff;opacity:0.7999999999999999"></div><div id="snow_16" style="position:absolute;left:32px;top:-1486px;width:8px;height:8px;border-radius:50%;background:#fff;opacity:0.35"></div><div id="snow_17" style="position:absolute;left:169px;top:-1697px;width:15px;height:15px;border-radius:50%;background:#fff;opacity:0.5"></div><div id="snow_18" style="position:absolute;left:306px;top:-1908px;width:12px;height:12px;border-radius:50%;background:#fff;opacity:0.6499999999999999"></div><div id="snow_19" style="position:absolute;left:443px;top:-199px;width:9px;height:9px;border-radius:50%;background:#fff;opacity:0.7999999999999999"></div><div id="snow_20" style="position:absolute;left:580px;top:-410px;width:6px;height:6px;border-radius:50%;background:#fff;opacity:0.35"></div><div id="snow_21" style="position:absolute;left:717px;top:-621px;width:13px;height:13px;border-radius:50%;background:#fff;opacity:0.5"></div><div id="snow_22" style="position:absolute;left:854px;top:-832px;width:10px;height:10px;border-radius:50%;background:#fff;opacity:0.6499999999999999"></div><div id="snow_23" style="position:absolute;left:991px;top:-1043px;width:7px;height:7px;border-radius:50%;background:#fff;opacity:0.7999999999999999"></div><div id="snow_24" style="position:absolute;left:48px;top:-1254px;width:14px;height:14px;border-radius:50%;background:#fff;opacity:0.35"></div><div id="snow_25" style="position:absolute;left:185px;top:-1465px;width:11px;height:11px;border-radius:50%;background:#fff;opacity:0.5"></div><div id="snow_26" style="position:absolute;left:322px;top:-1676px;width:8px;height:8px;border-radius:50%;background:#fff;opacity:0.6499999999999999"></div><div id="snow_27" style="position:absolute;left:459px;top:-1887px;width:15px;height:15px;border-radius:50%;background:#fff;opacity:0.7999999999999999"></div><div id="snow_28" style="position:absolute;left:596px;top:-178px;width:12px;height:12px;border-radius:50%;background:#fff;opacity:0.35"></div><div id="snow_29" style="position:absolute;left:733px;top:-389px;width:9px;height:9px;border-radius:50%;background:#fff;opacity:0.5"></div></div>
+<div class="clip" id="sc_s1" data-start="0.3" data-duration="6.52">
+<div class="c h" id="a_h" style="top:960px;font-size:84px;line-height:1.05">Home sales:<br>lowest since <span style="color:var(--red)">2010</span></div>
+<div class="stamp" id="a_f" style="left:250px;top:470px;font-size:130px">FROZEN</div>
+</div>
+<div class="clip" id="sc_s2" data-start="6.82" data-duration="6.54">
+<div class="c" id="b_1" style="top:950px"><span class="money" style="font-size:150px">49%</span><div style="font-size:46px;font-weight:600">of mortgages are <span style="color:var(--green)">below 4%</span></div></div>
+<div class="c" id="b_2" style="top:1230px;font-size:56px;font-weight:600">Today's rate: <span class="money" style="font-size:72px;color:var(--red)">7.2%</span></div>
+</div>
+<div class="clip" id="sc_s3" data-start="13.36" data-duration="6.54"><div class="c" style="top:930px;text-align:left"><div class="row card" id="c_0"><span>More homes for sale</span><span class="money" style="color:var(--green)">✓</span></div><div class="row card" id="c_1"><span>Longer on the market</span><span class="money" style="color:var(--green)">✓</span></div><div class="row card" id="c_2"><span>4 in 10 listings: price cut</span><span class="money" style="color:var(--green)">✓</span></div></div></div>
+<div class="clip" id="sc_s4" data-start="19.9" data-duration="4.89">
+<div class="c h" id="d_1" style="top:950px;font-size:96px;line-height:1.05"><span style="color:var(--gold)">2027:</span><br>patient buyers<br><span style="color:var(--green)">win</span></div>
+<div class="c" style="top:1300px"><span class="tag" id="d_2" style="display:inline-block;font-size:50px;padding:16px 40px">Follow for more</span></div>
+</div>
+<audio id="vo_s1" src="assets/vo/s1.mp3" data-start="0.3" data-duration="6.17" data-volume="1"></audio>
+<audio id="vo_s2" src="assets/vo/s2.mp3" data-start="6.82" data-duration="6.19" data-volume="1"></audio>
+<audio id="vo_s3" src="assets/vo/s3.mp3" data-start="13.36" data-duration="6.19" data-volume="1"></audio>
+<audio id="vo_s4" src="assets/vo/s4.mp3" data-start="19.9" data-duration="4.54" data-volume="1"></audio>
+<div class="cap clip" data-start="0.4" data-duration="0.784" style="top:1440px;font-size:70px"><span id="cw0_0">Home</span><span id="cw0_1">sales</span><span id="cw0_2">just</span></div>
+<div class="cap clip" data-start="1.184" data-duration="0.602" style="top:1440px;font-size:70px"><span id="cw1_0">hit</span><span id="cw1_1">their</span><span id="cw1_2">lowest</span></div>
+<div class="cap clip" data-start="1.786" data-duration="0.75" style="top:1440px;font-size:70px"><span id="cw2_0">level</span><span id="cw2_1">since</span><span id="cw2_2">twenty</span></div>
+<div class="cap clip" data-start="2.536" data-duration="1.03" style="top:1440px;font-size:70px"><span id="cw3_0">ten</span><span id="cw3_1">But</span><span id="cw3_2">buying</span></div>
+<div class="cap clip" data-start="3.566" data-duration="1.329" style="top:1440px;font-size:70px"><span id="cw4_0">hasn't</span><span id="cw4_1">gotten</span><span id="cw4_2">cheaper</span></div>
+<div class="cap clip" data-start="4.895" data-duration="0.444" style="top:1440px;font-size:70px"><span id="cw5_0">Here's</span><span id="cw5_1">why</span><span id="cw5_2">the</span></div>
+<div class="cap clip" data-start="5.339" data-duration="1.045" style="top:1440px;font-size:70px"><span id="cw6_0">market</span><span id="cw6_1">is</span><span id="cw6_2">frozen</span></div>
+<div class="cap clip" data-start="6.92" data-duration="0.636" style="top:1440px;font-size:70px"><span id="cw7_0">Nearly</span><span id="cw7_1">half</span><span id="cw7_2">of</span></div>
+<div class="cap clip" data-start="7.556" data-duration="0.773" style="top:1440px;font-size:70px"><span id="cw8_0">all</span><span id="cw8_1">mortgages</span><span id="cw8_2">are</span></div>
+<div class="cap clip" data-start="8.329" data-duration="1.314" style="top:1440px;font-size:70px"><span id="cw9_0">below</span><span id="cw9_1">four</span><span id="cw9_2">percent</span></div>
+<div class="cap clip" data-start="9.643" data-duration="0.761" style="top:1440px;font-size:70px"><span id="cw10_0">Today's</span><span id="cw10_1">rate</span><span id="cw10_2">is</span></div>
+<div class="cap clip" data-start="10.404" data-duration="1.136" style="top:1440px;font-size:70px"><span id="cw11_0">seven</span><span id="cw11_1">point</span><span id="cw11_2">two</span></div>
+<div class="cap clip" data-start="11.54" data-duration="0.796" style="top:1440px;font-size:70px"><span id="cw12_0">So</span><span id="cw12_1">owners</span><span id="cw12_2">won't</span></div>
+<div class="cap clip" data-start="12.336" data-duration="0.579" style="top:1440px;font-size:70px"><span id="cw13_0">sell</span></div>
+<div class="cap clip" data-start="13.46" data-duration="0.523" style="top:1440px;font-size:70px"><span id="cw14_0">But</span><span id="cw14_1">the</span><span id="cw14_2">ice</span></div>
+<div class="cap clip" data-start="13.983" data-duration="0.847" style="top:1440px;font-size:70px"><span id="cw15_0">is</span><span id="cw15_1">cracking</span></div>
+<div class="cap clip" data-start="14.83" data-duration="0.591" style="top:1440px;font-size:70px"><span id="cw16_0">More</span><span id="cw16_1">homes</span><span id="cw16_2">for</span></div>
+<div class="cap clip" data-start="15.421" data-duration="1.103" style="top:1440px;font-size:70px"><span id="cw17_0">sale</span><span id="cw17_1">longer</span><span id="cw17_2">time</span></div>
+<div class="cap clip" data-start="16.524" data-duration="0.795" style="top:1440px;font-size:70px"><span id="cw18_0">on</span><span id="cw18_1">the</span><span id="cw18_2">market</span></div>
+<div class="cap clip" data-start="17.319" data-duration="0.432" style="top:1440px;font-size:70px"><span id="cw19_0">and</span><span id="cw19_1">four</span><span id="cw19_2">in</span></div>
+<div class="cap clip" data-start="17.751" data-duration="0.773" style="top:1440px;font-size:70px"><span id="cw20_0">ten</span><span id="cw20_1">listings</span><span id="cw20_2">now</span></div>
+<div class="cap clip" data-start="18.524" data-duration="0.466" style="top:1440px;font-size:70px"><span id="cw21_0">have</span><span id="cw21_1">a</span><span id="cw21_2">price</span></div>
+<div class="cap clip" data-start="18.99" data-duration="0.477" style="top:1440px;font-size:70px"><span id="cw22_0">cut</span></div>
+<div class="cap clip" data-start="20.0" data-duration="1.08" style="top:1440px;font-size:70px"><span id="cw23_0">In</span><span id="cw23_1">twenty</span><span id="cw23_2">twenty-seven</span></div>
+<div class="cap clip" data-start="21.08" data-duration="1.245" style="top:1440px;font-size:70px"><span id="cw24_0">patient</span><span id="cw24_1">buyers</span><span id="cw24_2">win</span></div>
+<div class="cap clip" data-start="22.325" data-duration="0.739" style="top:1440px;font-size:70px"><span id="cw25_0">Follow</span><span id="cw25_1">for</span><span id="cw25_2">more</span></div>
+<div class="cap clip" data-start="23.064" data-duration="1.295" style="top:1440px;font-size:70px"><span id="cw26_0">American</span><span id="cw26_1">real</span><span id="cw26_2">estate</span></div>
+<div class="brand" style="left:0;right:0;text-align:center;top:130px;font-size:30px">The American <b>Property</b> Report</div>
+</div>
+<script>
+
+const tl = gsap.timeline({ paused: true });
+const $ = s => document.querySelector(s);
+const usd = v => '$' + Math.round(v).toLocaleString('en-US');
+function count(sel, from, to, t, dur, fmt){ fmt = fmt || usd; const el=$(sel); const o={v:from}; el.textContent=fmt(from);
+  tl.to(o,{v:to,duration:dur,ease:'power2.out',onUpdate:()=>{el.textContent=fmt(o.v)}},t); }
+function pop(sel, t, d){ tl.fromTo(sel,{opacity:0,y:40,scale:.96},{opacity:1,y:0,scale:1,duration:d||.5,ease:'back.out(1.6)'},t); }
+function fade(sel, t, d){ tl.fromTo(sel,{opacity:0},{opacity:1,duration:d||.4,ease:'power1.out'},t); }
+function grow(sel, t, w, d){ tl.fromTo(sel,{width:0},{width:w,duration:d||.8,ease:'power3.out'},t); }
+
+tl.fromTo('#grid',{x:0,y:0},{x:-80,y:-80,duration:25.99,ease:'none'},0);
+tl.fromTo('#h_ground',{scaleX:0,transformOrigin:'50% 50%'},{scaleX:1,duration:.4,ease:'power2.out'},0.10);
+tl.fromTo('#h_found',{scaleX:0,transformOrigin:'50% 50%'},{scaleX:1,duration:.35,ease:'power2.out'},0.22);
+tl.fromTo('#h_walls',{scaleY:0,transformOrigin:'50% 100%'},{scaleY:1,duration:.45,ease:'back.out(1.4)'},0.34);
+tl.fromTo('#h_chim',{scaleY:0,transformOrigin:'50% 100%'},{scaleY:1,duration:.3},0.58);
+tl.fromTo('#h_roof',{y:-420,opacity:0},{y:0,opacity:1,duration:.6,ease:'bounce.out'},0.58);
+tl.fromTo('#h_door',{scaleY:0,transformOrigin:'50% 100%'},{scaleY:1,duration:.3,ease:'back.out(2)'},0.94);
+tl.fromTo('#h_wl',{scale:0,transformOrigin:'50% 50%'},{scale:1,duration:.3,ease:'back.out(2.5)'},1.06);
+tl.fromTo('#h_wr',{scale:0,transformOrigin:'50% 50%'},{scale:1,duration:.3,ease:'back.out(2.5)'},1.18);
+tl.fromTo('#h_ice',{opacity:0},{opacity:1,duration:.9,ease:'power1.inOut'},5.16);tl.fromTo('#h_icicles',{scaleY:0,transformOrigin:'50% 0%'},{scaleY:1,duration:.8,ease:'power2.out'},5.46);tl.to(['#h_wl','#h_wr'],{opacity:.35,duration:.8},5.16);
+tl.fromTo('#h_lock',{opacity:0,y:-140},{opacity:1,y:0,duration:.5,ease:'bounce.out'},11.57);tl.fromTo('#h_shackle',{y:-14},{y:0,duration:.18,ease:'power4.in'},12.12);tl.fromTo('#h_lock',{rotation:0,transformOrigin:'50% 0%'},{rotation:6,duration:.08,yoyo:true,repeat:3},12.32);
+tl.to('#h_cracks .crk:nth-child(1)',{strokeDashoffset:0,duration:.5,ease:'power2.in'},13.71);tl.fromTo('#h_svg',{x:0},{x:6,duration:.05,yoyo:true,repeat:3},14.16);tl.to('#h_cracks .crk:nth-child(2)',{strokeDashoffset:0,duration:.5,ease:'power2.in'},14.21);tl.fromTo('#h_svg',{x:0},{x:6,duration:.05,yoyo:true,repeat:3},14.66);tl.to('#h_cracks .crk:nth-child(3)',{strokeDashoffset:0,duration:.5,ease:'power2.in'},14.71);tl.fromTo('#h_svg',{x:0},{x:6,duration:.05,yoyo:true,repeat:3},15.16);
+tl.fromTo('#h_sign',{opacity:0,y:120},{opacity:1,y:0,duration:.5,ease:'back.out(1.8)'},15.05);tl.fromTo('#h_cut',{opacity:0,scale:2.2,transformOrigin:'50% 50%'},{opacity:1,scale:1,duration:.3,ease:'power4.in'},18.99);
+tl.fromTo('#h_sun',{opacity:0,y:160},{opacity:1,y:0,duration:1,ease:'power2.out'},19.90);tl.fromTo('#h_rays',{rotation:0,transformOrigin:'680px 70px'},{rotation:90,duration:6,ease:'none'},19.90);tl.to('#h_icicles',{scaleY:0,duration:1.2,ease:'power1.in'},20.30);tl.to(['#h_ice','#h_cracks'],{opacity:0,duration:1.4},20.50);tl.to(['#h_wl','#h_wr'],{opacity:1,duration:1},20.50);tl.to('#h_shackle',{y:-18,duration:.25,ease:'back.out(3)'},20.40);tl.to('#h_lock',{opacity:0,y:60,duration:.5,ease:'power2.in'},20.90);
+tl.fromTo('#snow',{opacity:0},{opacity:1,duration:.8},5.16);
+tl.to('#snow',{opacity:0,duration:1},20.40);
+tl.fromTo('#snow_0',{y:0,x:0},{y:1980,x:-40,duration:13.2,ease:'none',repeat:2},5.16);
+tl.fromTo('#snow_1',{y:0,x:0},{y:2191,x:40,duration:11.72,ease:'none',repeat:2},5.16);
+tl.fromTo('#snow_2',{y:0,x:0},{y:2402,x:-40,duration:10.72,ease:'none',repeat:2},5.16);
+tl.fromTo('#snow_3',{y:0,x:0},{y:2613,x:40,duration:10.01,ease:'none',repeat:2},5.16);
+tl.fromTo('#snow_4',{y:0,x:0},{y:2824,x:-40,duration:15.87,ease:'none',repeat:2},5.16);
+tl.fromTo('#snow_5',{y:0,x:0},{y:3035,x:40,duration:14.12,ease:'none',repeat:2},5.16);
+tl.fromTo('#snow_6',{y:0,x:0},{y:3246,x:-40,duration:12.88,ease:'none',repeat:2},5.16);
+tl.fromTo('#snow_7',{y:0,x:0},{y:3457,x:40,duration:20.46,ease:'none',repeat:1},5.16);
+tl.fromTo('#snow_8',{y:0,x:0},{y:3668,x:-40,duration:17.81,ease:'none',repeat:1},5.16);
+tl.fromTo('#snow_9',{y:0,x:0},{y:3879,x:40,duration:15.96,ease:'none',repeat:2},5.16);
+tl.fromTo('#snow_10',{y:0,x:0},{y:2170,x:-40,duration:13.56,ease:'none',repeat:2},5.16);
+tl.fromTo('#snow_11',{y:0,x:0},{y:2381,x:40,duration:12.09,ease:'none',repeat:2},5.16);
+tl.fromTo('#snow_12',{y:0,x:0},{y:2592,x:-40,duration:11.08,ease:'none',repeat:2},5.16);
+tl.fromTo('#snow_13',{y:0,x:0},{y:2803,x:40,duration:18.56,ease:'none',repeat:1},5.16);
+tl.fromTo('#snow_14',{y:0,x:0},{y:3014,x:-40,duration:16.03,ease:'none',repeat:2},5.16);
+tl.fromTo('#snow_15',{y:0,x:0},{y:3225,x:40,duration:14.33,ease:'none',repeat:2},5.16);
+tl.fromTo('#snow_16',{y:0,x:0},{y:3436,x:-40,duration:13.11,ease:'none',repeat:2},5.16);
+tl.fromTo('#snow_17',{y:0,x:0},{y:3647,x:40,duration:20.37,ease:'none',repeat:1},5.16);
+tl.fromTo('#snow_18',{y:0,x:0},{y:3858,x:-40,duration:17.86,ease:'none',repeat:1},5.16);
+tl.fromTo('#snow_19',{y:0,x:0},{y:2149,x:40,duration:8.49,ease:'none',repeat:2},5.16);
+tl.fromTo('#snow_20',{y:0,x:0},{y:2360,x:-40,duration:13.88,ease:'none',repeat:2},5.16);
+tl.fromTo('#snow_21',{y:0,x:0},{y:2571,x:40,duration:12.42,ease:'none',repeat:2},5.16);
+tl.fromTo('#snow_22',{y:0,x:0},{y:2782,x:-40,duration:11.4,ease:'none',repeat:2},5.16);
+tl.fromTo('#snow_23',{y:0,x:0},{y:2993,x:40,duration:18.59,ease:'none',repeat:1},5.16);
+tl.fromTo('#snow_24',{y:0,x:0},{y:3204,x:-40,duration:16.18,ease:'none',repeat:2},5.16);
+tl.fromTo('#snow_25',{y:0,x:0},{y:3415,x:40,duration:14.53,ease:'none',repeat:2},5.16);
+tl.fromTo('#snow_26',{y:0,x:0},{y:3626,x:-40,duration:23.86,ease:'none',repeat:1},5.16);
+tl.fromTo('#snow_27',{y:0,x:0},{y:3837,x:40,duration:20.3,ease:'none',repeat:1},5.16);
+tl.fromTo('#snow_28',{y:0,x:0},{y:2128,x:-40,duration:9.42,ease:'none',repeat:2},5.16);
+tl.fromTo('#snow_29',{y:0,x:0},{y:2339,x:40,duration:8.89,ease:'none',repeat:2},5.16);
+tl.to('#sc_s1',{opacity:0,duration:.25},6.570);
+pop('#a_h',0.15);
+tl.fromTo('#a_f',{opacity:0,scale:2.4},{opacity:1,scale:1,duration:.35,ease:'power4.in'},5.759);
+tl.to('#sc_s2',{opacity:0,duration:.25},13.110);
+pop('#b_1',7.238);pop('#b_2',9.643);
+tl.to('#sc_s3',{opacity:0,duration:.25},19.650);
+pop('#c_0',15.046);pop('#c_1',16.046);pop('#c_2',17.751);
+tl.to('#sc_s4',{opacity:0,duration:.25},24.540);
+pop('#d_1',20.0);pop('#d_2',22.325);
+tl.set('#cw0_0',{color:'#FFC857'},0.4);
+tl.set('#cw0_0',{color:'#FFFFFF'},0.65);
+tl.set('#cw0_1',{color:'#FFC857'},0.661);
+tl.set('#cw0_1',{color:'#FFFFFF'},0.957);
+tl.set('#cw0_2',{color:'#FFC857'},0.968);
+tl.set('#cw0_2',{color:'#FFFFFF'},1.173);
+tl.set('#cw1_0',{color:'#FFC857'},1.184);
+tl.set('#cw1_0',{color:'#FFFFFF'},1.298);
+tl.set('#cw1_1',{color:'#FFC857'},1.309);
+tl.set('#cw1_1',{color:'#FFFFFF'},1.434);
+tl.set('#cw1_2',{color:'#FFC857'},1.445);
+tl.set('#cw1_2',{color:'#FFFFFF'},1.775);
+tl.set('#cw2_0',{color:'#FFC857'},1.786);
+tl.set('#cw2_0',{color:'#FFFFFF'},2.025);
+tl.set('#cw2_1',{color:'#FFC857'},2.036);
+tl.set('#cw2_1',{color:'#FFFFFF'},2.264);
+tl.set('#cw2_2',{color:'#FFC857'},2.275);
+tl.set('#cw2_2',{color:'#FFFFFF'},2.525);
+tl.set('#cw3_0',{color:'#FFC857'},2.536);
+tl.set('#cw3_0',{color:'#FFFFFF'},2.82);
+tl.set('#cw3_1',{color:'#FFC857'},3.145);
+tl.set('#cw3_1',{color:'#FFFFFF'},3.316);
+tl.set('#cw3_2',{color:'#FFC857'},3.327);
+tl.set('#cw3_2',{color:'#FFFFFF'},3.555);
+tl.set('#cw4_0',{color:'#FFC857'},3.566);
+tl.set('#cw4_0',{color:'#FFFFFF'},3.85);
+tl.set('#cw4_1',{color:'#FFC857'},3.861);
+tl.set('#cw4_1',{color:'#FFFFFF'},4.123);
+tl.set('#cw4_2',{color:'#FFC857'},4.134);
+tl.set('#cw4_2',{color:'#FFFFFF'},4.566);
+tl.set('#cw5_0',{color:'#FFC857'},4.895);
+tl.set('#cw5_0',{color:'#FFFFFF'},5.145);
+tl.set('#cw5_1',{color:'#FFC857'},5.157);
+tl.set('#cw5_1',{color:'#FFFFFF'},5.248);
+tl.set('#cw5_2',{color:'#FFC857'},5.259);
+tl.set('#cw5_2',{color:'#FFFFFF'},5.327);
+tl.set('#cw6_0',{color:'#FFC857'},5.339);
+tl.set('#cw6_0',{color:'#FFFFFF'},5.657);
+tl.set('#cw6_1',{color:'#FFC857'},5.668);
+tl.set('#cw6_1',{color:'#FFFFFF'},5.748);
+tl.set('#cw6_2',{color:'#FFC857'},5.759);
+tl.set('#cw6_2',{color:'#FFFFFF'},6.134);
+tl.set('#cw7_0',{color:'#FFC857'},6.92);
+tl.set('#cw7_0',{color:'#FFFFFF'},7.227);
+tl.set('#cw7_1',{color:'#FFC857'},7.238);
+tl.set('#cw7_1',{color:'#FFFFFF'},7.454);
+tl.set('#cw7_2',{color:'#FFC857'},7.465);
+tl.set('#cw7_2',{color:'#FFFFFF'},7.545);
+tl.set('#cw8_0',{color:'#FFC857'},7.556);
+tl.set('#cw8_0',{color:'#FFFFFF'},7.715);
+tl.set('#cw8_1',{color:'#FFC857'},7.727);
+tl.set('#cw8_1',{color:'#FFFFFF'},8.204);
+tl.set('#cw8_2',{color:'#FFC857'},8.215);
+tl.set('#cw8_2',{color:'#FFFFFF'},8.318);
+tl.set('#cw9_0',{color:'#FFC857'},8.329);
+tl.set('#cw9_0',{color:'#FFFFFF'},8.602);
+tl.set('#cw9_1',{color:'#FFC857'},8.613);
+tl.set('#cw9_1',{color:'#FFFFFF'},8.84);
+tl.set('#cw9_2',{color:'#FFC857'},8.852);
+tl.set('#cw9_2',{color:'#FFFFFF'},9.318);
+tl.set('#cw10_0',{color:'#FFC857'},9.643);
+tl.set('#cw10_0',{color:'#FFFFFF'},10.075);
+tl.set('#cw10_1',{color:'#FFC857'},10.086);
+tl.set('#cw10_1',{color:'#FFFFFF'},10.302);
+tl.set('#cw10_2',{color:'#FFC857'},10.313);
+tl.set('#cw10_2',{color:'#FFFFFF'},10.393);
+tl.set('#cw11_0',{color:'#FFC857'},10.404);
+tl.set('#cw11_0',{color:'#FFFFFF'},10.654);
+tl.set('#cw11_1',{color:'#FFC857'},10.665);
+tl.set('#cw11_1',{color:'#FFFFFF'},10.904);
+tl.set('#cw11_2',{color:'#FFC857'},10.915);
+tl.set('#cw11_2',{color:'#FFFFFF'},11.211);
+tl.set('#cw12_0',{color:'#FFC857'},11.54);
+tl.set('#cw12_0',{color:'#FFFFFF'},11.859);
+tl.set('#cw12_1',{color:'#FFC857'},11.87);
+tl.set('#cw12_1',{color:'#FFFFFF'},12.12);
+tl.set('#cw12_2',{color:'#FFC857'},12.131);
+tl.set('#cw12_2',{color:'#FFFFFF'},12.325);
+tl.set('#cw13_0',{color:'#FFC857'},12.336);
+tl.set('#cw13_0',{color:'#FFFFFF'},12.665);
+tl.set('#cw14_0',{color:'#FFC857'},13.46);
+tl.set('#cw14_0',{color:'#FFFFFF'},13.619);
+tl.set('#cw14_1',{color:'#FFC857'},13.63);
+tl.set('#cw14_1',{color:'#FFFFFF'},13.699);
+tl.set('#cw14_2',{color:'#FFC857'},13.71);
+tl.set('#cw14_2',{color:'#FFFFFF'},13.971);
+tl.set('#cw15_0',{color:'#FFC857'},13.983);
+tl.set('#cw15_0',{color:'#FFFFFF'},14.074);
+tl.set('#cw15_1',{color:'#FFC857'},14.085);
+tl.set('#cw15_1',{color:'#FFFFFF'},14.505);
+tl.set('#cw16_0',{color:'#FFC857'},14.83);
+tl.set('#cw16_0',{color:'#FFFFFF'},15.035);
+tl.set('#cw16_1',{color:'#FFC857'},15.046);
+tl.set('#cw16_1',{color:'#FFFFFF'},15.285);
+tl.set('#cw16_2',{color:'#FFC857'},15.296);
+tl.set('#cw16_2',{color:'#FFFFFF'},15.41);
+tl.set('#cw17_0',{color:'#FFC857'},15.421);
+tl.set('#cw17_0',{color:'#FFFFFF'},15.785);
+tl.set('#cw17_1',{color:'#FFC857'},16.046);
+tl.set('#cw17_1',{color:'#FFFFFF'},16.285);
+tl.set('#cw17_2',{color:'#FFC857'},16.296);
+tl.set('#cw17_2',{color:'#FFFFFF'},16.512);
+tl.set('#cw18_0',{color:'#FFC857'},16.524);
+tl.set('#cw18_0',{color:'#FFFFFF'},16.592);
+tl.set('#cw18_1',{color:'#FFC857'},16.603);
+tl.set('#cw18_1',{color:'#FFFFFF'},16.66);
+tl.set('#cw18_2',{color:'#FFC857'},16.671);
+tl.set('#cw18_2',{color:'#FFFFFF'},17.024);
+tl.set('#cw19_0',{color:'#FFC857'},17.319);
+tl.set('#cw19_0',{color:'#FFFFFF'},17.376);
+tl.set('#cw19_1',{color:'#FFC857'},17.387);
+tl.set('#cw19_1',{color:'#FFFFFF'},17.637);
+tl.set('#cw19_2',{color:'#FFC857'},17.649);
+tl.set('#cw19_2',{color:'#FFFFFF'},17.74);
+tl.set('#cw20_0',{color:'#FFC857'},17.751);
+tl.set('#cw20_0',{color:'#FFFFFF'},17.955);
+tl.set('#cw20_1',{color:'#FFC857'},17.967);
+tl.set('#cw20_1',{color:'#FFFFFF'},18.342);
+tl.set('#cw20_2',{color:'#FFC857'},18.365);
+tl.set('#cw20_2',{color:'#FFFFFF'},18.512);
+tl.set('#cw21_0',{color:'#FFC857'},18.524);
+tl.set('#cw21_0',{color:'#FFFFFF'},18.626);
+tl.set('#cw21_1',{color:'#FFC857'},18.637);
+tl.set('#cw21_1',{color:'#FFFFFF'},18.694);
+tl.set('#cw21_2',{color:'#FFC857'},18.705);
+tl.set('#cw21_2',{color:'#FFFFFF'},18.978);
+tl.set('#cw22_0',{color:'#FFC857'},18.99);
+tl.set('#cw22_0',{color:'#FFFFFF'},19.217);
+tl.set('#cw23_0',{color:'#FFC857'},20.0);
+tl.set('#cw23_0',{color:'#FFFFFF'},20.17);
+tl.set('#cw23_1',{color:'#FFC857'},20.182);
+tl.set('#cw23_1',{color:'#FFFFFF'},20.386);
+tl.set('#cw23_2',{color:'#FFC857'},20.398);
+tl.set('#cw23_2',{color:'#FFFFFF'},20.943);
+tl.set('#cw24_0',{color:'#FFC857'},21.08);
+tl.set('#cw24_0',{color:'#FFFFFF'},21.42);
+tl.set('#cw24_1',{color:'#FFC857'},21.432);
+tl.set('#cw24_1',{color:'#FFFFFF'},21.727);
+tl.set('#cw24_2',{color:'#FFC857'},21.739);
+tl.set('#cw24_2',{color:'#FFFFFF'},22.0);
+tl.set('#cw25_0',{color:'#FFC857'},22.325);
+tl.set('#cw25_0',{color:'#FFFFFF'},22.711);
+tl.set('#cw25_1',{color:'#FFC857'},22.723);
+tl.set('#cw25_1',{color:'#FFFFFF'},22.848);
+tl.set('#cw25_2',{color:'#FFC857'},22.859);
+tl.set('#cw25_2',{color:'#FFFFFF'},23.052);
+tl.set('#cw26_0',{color:'#FFC857'},23.064);
+tl.set('#cw26_0',{color:'#FFFFFF'},23.484);
+tl.set('#cw26_1',{color:'#FFC857'},23.495);
+tl.set('#cw26_1',{color:'#FFFFFF'},23.689);
+tl.set('#cw26_2',{color:'#FFC857'},23.7);
+tl.set('#cw26_2',{color:'#FFFFFF'},24.109);
+window.__timelines = window.__timelines || {};
+window.__timelines["main"] = tl;
+tl.seek(0);
+</script>
+</body>
+</html>

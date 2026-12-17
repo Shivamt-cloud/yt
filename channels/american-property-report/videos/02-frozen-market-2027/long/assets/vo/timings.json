@@ -1,0 +1,2950 @@
+[
+ {
+  "id": "hook",
+  "file": "hook.mp3",
+  "duration": 14.14,
+  "words": [
+   {
+    "w": "Home",
+    "start": 0.1,
+    "end": 0.362
+   },
+   {
+    "w": "sales",
+    "start": 0.374,
+    "end": 0.695
+   },
+   {
+    "w": "in",
+    "start": 0.707,
+    "end": 0.767
+   },
+   {
+    "w": "America",
+    "start": 0.779,
+    "end": 1.195
+   },
+   {
+    "w": "just",
+    "start": 1.207,
+    "end": 1.445
+   },
+   {
+    "w": "fell",
+    "start": 1.457,
+    "end": 1.624
+   },
+   {
+    "w": "to",
+    "start": 1.636,
+    "end": 1.707
+   },
+   {
+    "w": "their",
+    "start": 1.719,
+    "end": 1.898
+   },
+   {
+    "w": "lowest",
+    "start": 1.91,
+    "end": 2.255
+   },
+   {
+    "w": "level",
+    "start": 2.267,
+    "end": 2.517
+   },
+   {
+    "w": "since",
+    "start": 2.529,
+    "end": 2.779
+   },
+   {
+    "w": "twenty",
+    "start": 2.79,
+    "end": 3.064
+   },
+   {
+    "w": "ten",
+    "start": 3.076,
+    "end": 3.386
+   },
+   {
+    "w": "Prices",
+    "start": 3.729,
+    "end": 4.205
+   },
+   {
+    "w": "are",
+    "start": 4.217,
+    "end": 4.3
+   },
+   {
+    "w": "slipping",
+    "start": 4.312,
+    "end": 4.693
+   },
+   {
+    "w": "for",
+    "start": 4.705,
+    "end": 4.8
+   },
+   {
+    "w": "the",
+    "start": 4.812,
+    "end": 4.883
+   },
+   {
+    "w": "first",
+    "start": 4.895,
+    "end": 5.24
+   },
+   {
+    "w": "time",
+    "start": 5.252,
+    "end": 5.479
+   },
+   {
+    "w": "in",
+    "start": 5.49,
+    "end": 5.621
+   },
+   {
+    "w": "years",
+    "start": 5.633,
+    "end": 6.014
+   },
+   {
+    "w": "And",
+    "start": 6.36,
+    "end": 6.55
+   },
+   {
+    "w": "yet",
+    "start": 6.562,
+    "end": 6.788
+   },
+   {
+    "w": "buying",
+    "start": 7.145,
+    "end": 7.407
+   },
+   {
+    "w": "a",
+    "start": 7.419,
+    "end": 7.455
+   },
+   {
+    "w": "home",
+    "start": 7.467,
+    "end": 7.729
+   },
+   {
+    "w": "hasn't",
+    "start": 7.74,
+    "end": 8.038
+   },
+   {
+    "w": "gotten",
+    "start": 8.05,
+    "end": 8.348
+   },
+   {
+    "w": "any",
+    "start": 8.36,
+    "end": 8.526
+   },
+   {
+    "w": "cheaper",
+    "start": 8.538,
+    "end": 8.979
+   },
+   {
+    "w": "The",
+    "start": 9.324,
+    "end": 9.479
+   },
+   {
+    "w": "housing",
+    "start": 9.49,
+    "end": 9.848
+   },
+   {
+    "w": "market",
+    "start": 9.86,
+    "end": 10.181
+   },
+   {
+    "w": "is",
+    "start": 10.193,
+    "end": 10.288
+   },
+   {
+    "w": "frozen",
+    "start": 10.3,
+    "end": 10.693
+   },
+   {
+    "w": "Here's",
+    "start": 11.038,
+    "end": 11.312
+   },
+   {
+    "w": "why",
+    "start": 11.324,
+    "end": 11.609
+   },
+   {
+    "w": "and",
+    "start": 11.824,
+    "end": 11.931
+   },
+   {
+    "w": "who",
+    "start": 11.943,
+    "end": 12.05
+   },
+   {
+    "w": "actually",
+    "start": 12.062,
+    "end": 12.502
+   },
+   {
+    "w": "wins",
+    "start": 12.514,
+    "end": 12.788
+   },
+   {
+    "w": "in",
+    "start": 12.8,
+    "end": 12.883
+   },
+   {
+    "w": "twenty",
+    "start": 12.895,
+    "end": 13.181
+   },
+   {
+    "w": "twenty-seven",
+    "start": 13.193,
+    "end": 13.776
+   }
+  ]
+ },
+ {
+  "id": "numbers",
+  "file": "numbers.mp3",
+  "duration": 20.52,
+  "words": [
+   {
+    "w": "First",
+    "start": 0.1,
+    "end": 0.6
+   },
+   {
+    "w": "the",
+    "start": 0.826,
+    "end": 0.898
+   },
+   {
+    "w": "numbers",
+    "start": 0.91,
+    "end": 1.398
+   },
+   {
+    "w": "In",
+    "start": 1.74,
+    "end": 1.919
+   },
+   {
+    "w": "November",
+    "start": 1.931,
+    "end": 2.407
+   },
+   {
+    "w": "homes",
+    "start": 2.729,
+    "end": 2.967
+   },
+   {
+    "w": "sold",
+    "start": 2.979,
+    "end": 3.312
+   },
+   {
+    "w": "at",
+    "start": 3.324,
+    "end": 3.419
+   },
+   {
+    "w": "a",
+    "start": 3.431,
+    "end": 3.479
+   },
+   {
+    "w": "pace",
+    "start": 3.49,
+    "end": 3.812
+   },
+   {
+    "w": "of",
+    "start": 3.824,
+    "end": 3.907
+   },
+   {
+    "w": "just",
+    "start": 3.919,
+    "end": 4.133
+   },
+   {
+    "w": "three",
+    "start": 4.145,
+    "end": 4.407
+   },
+   {
+    "w": "point",
+    "start": 4.419,
+    "end": 4.717
+   },
+   {
+    "w": "four",
+    "start": 4.729,
+    "end": 4.967
+   },
+   {
+    "w": "nine",
+    "start": 4.979,
+    "end": 5.288
+   },
+   {
+    "w": "million",
+    "start": 5.3,
+    "end": 5.61
+   },
+   {
+    "w": "a",
+    "start": 5.621,
+    "end": 5.645
+   },
+   {
+    "w": "year",
+    "start": 5.657,
+    "end": 5.99
+   },
+   {
+    "w": "That's",
+    "start": 6.336,
+    "end": 6.598
+   },
+   {
+    "w": "down",
+    "start": 6.61,
+    "end": 6.788
+   },
+   {
+    "w": "almost",
+    "start": 6.8,
+    "end": 7.157
+   },
+   {
+    "w": "fifteen",
+    "start": 7.169,
+    "end": 7.562
+   },
+   {
+    "w": "percent",
+    "start": 7.574,
+    "end": 7.895
+   },
+   {
+    "w": "from",
+    "start": 7.907,
+    "end": 8.038
+   },
+   {
+    "w": "a",
+    "start": 8.05,
+    "end": 8.098
+   },
+   {
+    "w": "year",
+    "start": 8.11,
+    "end": 8.36
+   },
+   {
+    "w": "ago",
+    "start": 8.371,
+    "end": 8.657
+   },
+   {
+    "w": "and",
+    "start": 8.86,
+    "end": 8.967
+   },
+   {
+    "w": "the",
+    "start": 8.979,
+    "end": 9.038
+   },
+   {
+    "w": "slowest",
+    "start": 9.05,
+    "end": 9.455
+   },
+   {
+    "w": "since",
+    "start": 9.467,
+    "end": 9.669
+   },
+   {
+    "w": "July",
+    "start": 9.681,
+    "end": 10.038
+   },
+   {
+    "w": "of",
+    "start": 10.05,
+    "end": 10.133
+   },
+   {
+    "w": "twenty",
+    "start": 10.145,
+    "end": 10.395
+   },
+   {
+    "w": "ten",
+    "start": 10.407,
+    "end": 10.717
+   },
+   {
+    "w": "The",
+    "start": 11.062,
+    "end": 11.217
+   },
+   {
+    "w": "median",
+    "start": 11.229,
+    "end": 11.574
+   },
+   {
+    "w": "price",
+    "start": 11.586,
+    "end": 11.895
+   },
+   {
+    "w": "was",
+    "start": 11.907,
+    "end": 12.05
+   },
+   {
+    "w": "four",
+    "start": 12.062,
+    "end": 12.36
+   },
+   {
+    "w": "hundred",
+    "start": 12.371,
+    "end": 12.693
+   },
+   {
+    "w": "and",
+    "start": 12.705,
+    "end": 12.8
+   },
+   {
+    "w": "nine",
+    "start": 12.812,
+    "end": 13.05
+   },
+   {
+    "w": "thousand",
+    "start": 13.062,
+    "end": 13.538
+   },
+   {
+    "w": "four",
+    "start": 13.764,
+    "end": 13.883
+   },
+   {
+    "w": "hundred",
+    "start": 13.895,
+    "end": 14.145
+   },
+   {
+    "w": "dollars",
+    "start": 14.157,
+    "end": 14.621
+   },
+   {
+    "w": "down",
+    "start": 14.86,
+    "end": 15.038
+   },
+   {
+    "w": "a",
+    "start": 15.05,
+    "end": 15.086
+   },
+   {
+    "w": "tiny",
+    "start": 15.098,
+    "end": 15.431
+   },
+   {
+    "w": "point",
+    "start": 15.443,
+    "end": 15.705
+   },
+   {
+    "w": "one",
+    "start": 15.717,
+    "end": 15.836
+   },
+   {
+    "w": "percent",
+    "start": 15.848,
+    "end": 16.324
+   },
+   {
+    "w": "It's",
+    "start": 16.669,
+    "end": 16.895
+   },
+   {
+    "w": "the",
+    "start": 16.907,
+    "end": 17.002
+   },
+   {
+    "w": "second",
+    "start": 17.014,
+    "end": 17.383
+   },
+   {
+    "w": "month",
+    "start": 17.395,
+    "end": 17.621
+   },
+   {
+    "w": "in",
+    "start": 17.633,
+    "end": 17.705
+   },
+   {
+    "w": "a",
+    "start": 17.717,
+    "end": 17.764
+   },
+   {
+    "w": "row",
+    "start": 17.776,
+    "end": 18.026
+   },
+   {
+    "w": "that",
+    "start": 18.038,
+    "end": 18.205
+   },
+   {
+    "w": "prices",
+    "start": 18.217,
+    "end": 18.681
+   },
+   {
+    "w": "fell",
+    "start": 18.693,
+    "end": 18.895
+   },
+   {
+    "w": "compared",
+    "start": 18.907,
+    "end": 19.312
+   },
+   {
+    "w": "to",
+    "start": 19.324,
+    "end": 19.419
+   },
+   {
+    "w": "a",
+    "start": 19.431,
+    "end": 19.49
+   },
+   {
+    "w": "year",
+    "start": 19.502,
+    "end": 19.705
+   },
+   {
+    "w": "earlier",
+    "start": 19.717,
+    "end": 20.169
+   }
+  ]
+ },
+ {
+  "id": "lockedin",
+  "file": "lockedin.mp3",
+  "duration": 23.45,
+  "words": [
+   {
+    "w": "So",
+    "start": 0.1,
+    "end": 0.35
+   },
+   {
+    "w": "why",
+    "start": 0.362,
+    "end": 0.54
+   },
+   {
+    "w": "is",
+    "start": 0.552,
+    "end": 0.624
+   },
+   {
+    "w": "the",
+    "start": 0.636,
+    "end": 0.695
+   },
+   {
+    "w": "market",
+    "start": 0.707,
+    "end": 0.993
+   },
+   {
+    "w": "frozen",
+    "start": 1.005,
+    "end": 1.421
+   },
+   {
+    "w": "Meet",
+    "start": 1.764,
+    "end": 1.979
+   },
+   {
+    "w": "the",
+    "start": 1.99,
+    "end": 2.074
+   },
+   {
+    "w": "locked-in",
+    "start": 2.086,
+    "end": 2.443
+   },
+   {
+    "w": "homeowner",
+    "start": 2.455,
+    "end": 2.979
+   },
+   {
+    "w": "Nearly",
+    "start": 3.324,
+    "end": 3.645
+   },
+   {
+    "w": "half",
+    "start": 3.657,
+    "end": 3.871
+   },
+   {
+    "w": "of",
+    "start": 3.883,
+    "end": 3.967
+   },
+   {
+    "w": "all",
+    "start": 3.979,
+    "end": 4.157
+   },
+   {
+    "w": "U.S.",
+    "start": 4.169,
+    "end": 4.49
+   },
+   {
+    "w": "mortgages",
+    "start": 4.502,
+    "end": 4.99
+   },
+   {
+    "w": "have",
+    "start": 5.014,
+    "end": 5.145
+   },
+   {
+    "w": "an",
+    "start": 5.157,
+    "end": 5.24
+   },
+   {
+    "w": "interest",
+    "start": 5.264,
+    "end": 5.669
+   },
+   {
+    "w": "rate",
+    "start": 5.681,
+    "end": 5.871
+   },
+   {
+    "w": "below",
+    "start": 5.883,
+    "end": 6.157
+   },
+   {
+    "w": "four",
+    "start": 6.169,
+    "end": 6.419
+   },
+   {
+    "w": "percent",
+    "start": 6.431,
+    "end": 6.907
+   },
+   {
+    "w": "Today's",
+    "start": 7.252,
+    "end": 7.705
+   },
+   {
+    "w": "rate",
+    "start": 7.717,
+    "end": 7.967
+   },
+   {
+    "w": "is",
+    "start": 7.99,
+    "end": 8.086
+   },
+   {
+    "w": "about",
+    "start": 8.098,
+    "end": 8.312
+   },
+   {
+    "w": "seven",
+    "start": 8.324,
+    "end": 8.609
+   },
+   {
+    "w": "point",
+    "start": 8.621,
+    "end": 8.883
+   },
+   {
+    "w": "two",
+    "start": 8.895,
+    "end": 9.205
+   },
+   {
+    "w": "If",
+    "start": 9.55,
+    "end": 9.717
+   },
+   {
+    "w": "you",
+    "start": 9.729,
+    "end": 9.812
+   },
+   {
+    "w": "sell",
+    "start": 9.824,
+    "end": 10.169
+   },
+   {
+    "w": "you",
+    "start": 10.407,
+    "end": 10.467
+   },
+   {
+    "w": "trade",
+    "start": 10.479,
+    "end": 10.705
+   },
+   {
+    "w": "a",
+    "start": 10.717,
+    "end": 10.752
+   },
+   {
+    "w": "cheap",
+    "start": 10.764,
+    "end": 11.05
+   },
+   {
+    "w": "loan",
+    "start": 11.062,
+    "end": 11.336
+   },
+   {
+    "w": "for",
+    "start": 11.348,
+    "end": 11.514
+   },
+   {
+    "w": "an",
+    "start": 11.526,
+    "end": 11.598
+   },
+   {
+    "w": "expensive",
+    "start": 11.61,
+    "end": 12.074
+   },
+   {
+    "w": "one",
+    "start": 12.086,
+    "end": 12.312
+   },
+   {
+    "w": "On",
+    "start": 12.657,
+    "end": 12.824
+   },
+   {
+    "w": "a",
+    "start": 12.836,
+    "end": 12.883
+   },
+   {
+    "w": "three",
+    "start": 12.895,
+    "end": 13.145
+   },
+   {
+    "w": "hundred",
+    "start": 13.157,
+    "end": 13.467
+   },
+   {
+    "w": "thousand",
+    "start": 13.479,
+    "end": 13.86
+   },
+   {
+    "w": "dollar",
+    "start": 13.871,
+    "end": 14.121
+   },
+   {
+    "w": "loan",
+    "start": 14.133,
+    "end": 14.431
+   },
+   {
+    "w": "going",
+    "start": 14.788,
+    "end": 15.026
+   },
+   {
+    "w": "from",
+    "start": 15.038,
+    "end": 15.181
+   },
+   {
+    "w": "three",
+    "start": 15.193,
+    "end": 15.633
+   },
+   {
+    "w": "and",
+    "start": 15.729,
+    "end": 15.871
+   },
+   {
+    "w": "a",
+    "start": 15.883,
+    "end": 15.907
+   },
+   {
+    "w": "half",
+    "start": 15.919,
+    "end": 16.205
+   },
+   {
+    "w": "percent",
+    "start": 16.217,
+    "end": 16.657
+   },
+   {
+    "w": "to",
+    "start": 16.669,
+    "end": 16.752
+   },
+   {
+    "w": "seven",
+    "start": 16.764,
+    "end": 17.121
+   },
+   {
+    "w": "point",
+    "start": 17.133,
+    "end": 17.419
+   },
+   {
+    "w": "two",
+    "start": 17.431,
+    "end": 17.681
+   },
+   {
+    "w": "adds",
+    "start": 17.705,
+    "end": 17.943
+   },
+   {
+    "w": "about",
+    "start": 17.955,
+    "end": 18.181
+   },
+   {
+    "w": "six",
+    "start": 18.193,
+    "end": 18.455
+   },
+   {
+    "w": "hundred",
+    "start": 18.467,
+    "end": 18.729
+   },
+   {
+    "w": "and",
+    "start": 18.74,
+    "end": 18.824
+   },
+   {
+    "w": "eighty-nine",
+    "start": 18.848,
+    "end": 19.348
+   },
+   {
+    "w": "dollars",
+    "start": 19.36,
+    "end": 19.717
+   },
+   {
+    "w": "a",
+    "start": 19.729,
+    "end": 19.764
+   },
+   {
+    "w": "month",
+    "start": 19.776,
+    "end": 20.193
+   },
+   {
+    "w": "So",
+    "start": 20.538,
+    "end": 20.776
+   },
+   {
+    "w": "people",
+    "start": 20.788,
+    "end": 21.121
+   },
+   {
+    "w": "stay",
+    "start": 21.133,
+    "end": 21.336
+   },
+   {
+    "w": "put",
+    "start": 21.348,
+    "end": 21.621
+   },
+   {
+    "w": "and",
+    "start": 21.967,
+    "end": 22.026
+   },
+   {
+    "w": "they",
+    "start": 22.038,
+    "end": 22.121
+   },
+   {
+    "w": "don't",
+    "start": 22.133,
+    "end": 22.324
+   },
+   {
+    "w": "list",
+    "start": 22.336,
+    "end": 22.514
+   },
+   {
+    "w": "their",
+    "start": 22.526,
+    "end": 22.645
+   },
+   {
+    "w": "homes",
+    "start": 22.657,
+    "end": 23.11
+   }
+  ]
+ },
+ {
+  "id": "lockedout",
+  "file": "lockedout.mp3",
+  "duration": 18.79,
+  "words": [
+   {
+    "w": "On",
+    "start": 0.1,
+    "end": 0.279
+   },
+   {
+    "w": "the",
+    "start": 0.29,
+    "end": 0.374
+   },
+   {
+    "w": "other",
+    "start": 0.386,
+    "end": 0.6
+   },
+   {
+    "w": "side",
+    "start": 0.612,
+    "end": 0.874
+   },
+   {
+    "w": "of",
+    "start": 0.886,
+    "end": 0.945
+   },
+   {
+    "w": "the",
+    "start": 0.957,
+    "end": 1.04
+   },
+   {
+    "w": "door",
+    "start": 1.052,
+    "end": 1.362
+   },
+   {
+    "w": "buyers",
+    "start": 1.564,
+    "end": 1.921
+   },
+   {
+    "w": "are",
+    "start": 1.933,
+    "end": 2.029
+   },
+   {
+    "w": "locked",
+    "start": 2.04,
+    "end": 2.302
+   },
+   {
+    "w": "out",
+    "start": 2.314,
+    "end": 2.517
+   },
+   {
+    "w": "With",
+    "start": 2.86,
+    "end": 3.074
+   },
+   {
+    "w": "rates",
+    "start": 3.086,
+    "end": 3.336
+   },
+   {
+    "w": "above",
+    "start": 3.348,
+    "end": 3.61
+   },
+   {
+    "w": "seven",
+    "start": 3.621,
+    "end": 3.931
+   },
+   {
+    "w": "percent",
+    "start": 3.943,
+    "end": 4.395
+   },
+   {
+    "w": "and",
+    "start": 4.538,
+    "end": 4.657
+   },
+   {
+    "w": "prices",
+    "start": 4.669,
+    "end": 5.109
+   },
+   {
+    "w": "near",
+    "start": 5.121,
+    "end": 5.324
+   },
+   {
+    "w": "record",
+    "start": 5.336,
+    "end": 5.609
+   },
+   {
+    "w": "highs",
+    "start": 5.621,
+    "end": 6.121
+   },
+   {
+    "w": "the",
+    "start": 6.3,
+    "end": 6.383
+   },
+   {
+    "w": "monthly",
+    "start": 6.395,
+    "end": 6.705
+   },
+   {
+    "w": "cost",
+    "start": 6.717,
+    "end": 7.074
+   },
+   {
+    "w": "of",
+    "start": 7.086,
+    "end": 7.145
+   },
+   {
+    "w": "a",
+    "start": 7.157,
+    "end": 7.217
+   },
+   {
+    "w": "typical",
+    "start": 7.229,
+    "end": 7.61
+   },
+   {
+    "w": "home",
+    "start": 7.621,
+    "end": 7.871
+   },
+   {
+    "w": "is",
+    "start": 7.979,
+    "end": 8.086
+   },
+   {
+    "w": "brutal",
+    "start": 8.098,
+    "end": 8.502
+   },
+   {
+    "w": "The",
+    "start": 8.848,
+    "end": 9.002
+   },
+   {
+    "w": "National",
+    "start": 9.014,
+    "end": 9.443
+   },
+   {
+    "w": "Association",
+    "start": 9.455,
+    "end": 10.24
+   },
+   {
+    "w": "of",
+    "start": 10.252,
+    "end": 10.431
+   },
+   {
+    "w": "Realtors'",
+    "start": 10.443,
+    "end": 10.907
+   },
+   {
+    "w": "affordability",
+    "start": 10.931,
+    "end": 11.61
+   },
+   {
+    "w": "index",
+    "start": 11.621,
+    "end": 12.002
+   },
+   {
+    "w": "dropped",
+    "start": 12.026,
+    "end": 12.324
+   },
+   {
+    "w": "from",
+    "start": 12.336,
+    "end": 12.49
+   },
+   {
+    "w": "one",
+    "start": 12.502,
+    "end": 12.693
+   },
+   {
+    "w": "oh",
+    "start": 12.717,
+    "end": 12.836
+   },
+   {
+    "w": "nine",
+    "start": 12.848,
+    "end": 13.217
+   },
+   {
+    "w": "to",
+    "start": 13.229,
+    "end": 13.336
+   },
+   {
+    "w": "one",
+    "start": 13.348,
+    "end": 13.55
+   },
+   {
+    "w": "oh",
+    "start": 13.562,
+    "end": 13.669
+   },
+   {
+    "w": "four",
+    "start": 13.681,
+    "end": 14.026
+   },
+   {
+    "w": "in",
+    "start": 14.038,
+    "end": 14.121
+   },
+   {
+    "w": "just",
+    "start": 14.133,
+    "end": 14.348
+   },
+   {
+    "w": "one",
+    "start": 14.36,
+    "end": 14.502
+   },
+   {
+    "w": "year",
+    "start": 14.514,
+    "end": 14.812
+   },
+   {
+    "w": "Fewer",
+    "start": 15.157,
+    "end": 15.49
+   },
+   {
+    "w": "sellers",
+    "start": 15.502,
+    "end": 16.002
+   },
+   {
+    "w": "priced-out",
+    "start": 16.145,
+    "end": 16.574
+   },
+   {
+    "w": "buyers",
+    "start": 16.586,
+    "end": 17.05
+   },
+   {
+    "w": "That's",
+    "start": 17.395,
+    "end": 17.61
+   },
+   {
+    "w": "a",
+    "start": 17.621,
+    "end": 17.669
+   },
+   {
+    "w": "frozen",
+    "start": 17.681,
+    "end": 18.038
+   },
+   {
+    "w": "market",
+    "start": 18.05,
+    "end": 18.431
+   }
+  ]
+ },
+ {
+  "id": "thaw",
+  "file": "thaw.mp3",
+  "duration": 18.67,
+  "words": [
+   {
+    "w": "But",
+    "start": 0.1,
+    "end": 0.279
+   },
+   {
+    "w": "look",
+    "start": 0.29,
+    "end": 0.421
+   },
+   {
+    "w": "closer",
+    "start": 0.433,
+    "end": 0.921
+   },
+   {
+    "w": "because",
+    "start": 1.112,
+    "end": 1.374
+   },
+   {
+    "w": "the",
+    "start": 1.386,
+    "end": 1.469
+   },
+   {
+    "w": "ice",
+    "start": 1.481,
+    "end": 1.767
+   },
+   {
+    "w": "is",
+    "start": 1.779,
+    "end": 1.874
+   },
+   {
+    "w": "starting",
+    "start": 1.886,
+    "end": 2.207
+   },
+   {
+    "w": "to",
+    "start": 2.219,
+    "end": 2.29
+   },
+   {
+    "w": "crack",
+    "start": 2.302,
+    "end": 2.731
+   },
+   {
+    "w": "There",
+    "start": 3.074,
+    "end": 3.276
+   },
+   {
+    "w": "are",
+    "start": 3.288,
+    "end": 3.383
+   },
+   {
+    "w": "four",
+    "start": 3.395,
+    "end": 3.645
+   },
+   {
+    "w": "percent",
+    "start": 3.657,
+    "end": 4.014
+   },
+   {
+    "w": "more",
+    "start": 4.026,
+    "end": 4.217
+   },
+   {
+    "w": "homes",
+    "start": 4.229,
+    "end": 4.574
+   },
+   {
+    "w": "for",
+    "start": 4.586,
+    "end": 4.729
+   },
+   {
+    "w": "sale",
+    "start": 4.74,
+    "end": 5.05
+   },
+   {
+    "w": "than",
+    "start": 5.062,
+    "end": 5.169
+   },
+   {
+    "w": "a",
+    "start": 5.181,
+    "end": 5.205
+   },
+   {
+    "w": "year",
+    "start": 5.217,
+    "end": 5.431
+   },
+   {
+    "w": "ago",
+    "start": 5.443,
+    "end": 5.729
+   },
+   {
+    "w": "Homes",
+    "start": 6.074,
+    "end": 6.383
+   },
+   {
+    "w": "now",
+    "start": 6.395,
+    "end": 6.574
+   },
+   {
+    "w": "sit",
+    "start": 6.586,
+    "end": 6.776
+   },
+   {
+    "w": "on",
+    "start": 6.788,
+    "end": 6.871
+   },
+   {
+    "w": "the",
+    "start": 6.883,
+    "end": 6.955
+   },
+   {
+    "w": "market",
+    "start": 6.967,
+    "end": 7.288
+   },
+   {
+    "w": "for",
+    "start": 7.3,
+    "end": 7.443
+   },
+   {
+    "w": "thirty-nine",
+    "start": 7.455,
+    "end": 8.014
+   },
+   {
+    "w": "days",
+    "start": 8.026,
+    "end": 8.419
+   },
+   {
+    "w": "up",
+    "start": 8.586,
+    "end": 8.657
+   },
+   {
+    "w": "from",
+    "start": 8.669,
+    "end": 8.8
+   },
+   {
+    "w": "thirty-six",
+    "start": 8.812,
+    "end": 9.514
+   },
+   {
+    "w": "Supply",
+    "start": 9.86,
+    "end": 10.276
+   },
+   {
+    "w": "has",
+    "start": 10.288,
+    "end": 10.431
+   },
+   {
+    "w": "climbed",
+    "start": 10.443,
+    "end": 10.705
+   },
+   {
+    "w": "to",
+    "start": 10.717,
+    "end": 10.764
+   },
+   {
+    "w": "five",
+    "start": 10.776,
+    "end": 11.121
+   },
+   {
+    "w": "point",
+    "start": 11.133,
+    "end": 11.395
+   },
+   {
+    "w": "two",
+    "start": 11.407,
+    "end": 11.586
+   },
+   {
+    "w": "months",
+    "start": 11.598,
+    "end": 11.991
+   },
+   {
+    "w": "up",
+    "start": 12.24,
+    "end": 12.312
+   },
+   {
+    "w": "from",
+    "start": 12.324,
+    "end": 12.455
+   },
+   {
+    "w": "four",
+    "start": 12.467,
+    "end": 12.693
+   },
+   {
+    "w": "point",
+    "start": 12.705,
+    "end": 12.955
+   },
+   {
+    "w": "two",
+    "start": 12.967,
+    "end": 13.288
+   },
+   {
+    "w": "And",
+    "start": 13.633,
+    "end": 13.812
+   },
+   {
+    "w": "about",
+    "start": 13.824,
+    "end": 14.038
+   },
+   {
+    "w": "four",
+    "start": 14.05,
+    "end": 14.288
+   },
+   {
+    "w": "in",
+    "start": 14.3,
+    "end": 14.407
+   },
+   {
+    "w": "ten",
+    "start": 14.419,
+    "end": 14.645
+   },
+   {
+    "w": "listings",
+    "start": 14.657,
+    "end": 15.086
+   },
+   {
+    "w": "now",
+    "start": 15.11,
+    "end": 15.383
+   },
+   {
+    "w": "carry",
+    "start": 15.395,
+    "end": 15.693
+   },
+   {
+    "w": "a",
+    "start": 15.705,
+    "end": 15.752
+   },
+   {
+    "w": "price",
+    "start": 15.764,
+    "end": 16.05
+   },
+   {
+    "w": "cut",
+    "start": 16.062,
+    "end": 16.312
+   },
+   {
+    "w": "Slowly",
+    "start": 16.657,
+    "end": 17.229
+   },
+   {
+    "w": "power",
+    "start": 17.467,
+    "end": 17.812
+   },
+   {
+    "w": "is",
+    "start": 17.824,
+    "end": 17.907
+   },
+   {
+    "w": "shifting",
+    "start": 17.919,
+    "end": 18.324
+   }
+  ]
+ },
+ {
+  "id": "forecast",
+  "file": "forecast.mp3",
+  "duration": 26.38,
+  "words": [
+   {
+    "w": "So",
+    "start": 0.1,
+    "end": 0.338
+   },
+   {
+    "w": "what",
+    "start": 0.35,
+    "end": 0.457
+   },
+   {
+    "w": "happens",
+    "start": 0.469,
+    "end": 0.79
+   },
+   {
+    "w": "in",
+    "start": 0.802,
+    "end": 0.874
+   },
+   {
+    "w": "twenty",
+    "start": 0.886,
+    "end": 1.159
+   },
+   {
+    "w": "twenty-seven",
+    "start": 1.171,
+    "end": 1.743
+   },
+   {
+    "w": "Forecasters",
+    "start": 2.086,
+    "end": 2.788
+   },
+   {
+    "w": "mostly",
+    "start": 2.8,
+    "end": 3.193
+   },
+   {
+    "w": "agree",
+    "start": 3.205,
+    "end": 3.514
+   },
+   {
+    "w": "on",
+    "start": 3.526,
+    "end": 3.645
+   },
+   {
+    "w": "one",
+    "start": 3.657,
+    "end": 3.812
+   },
+   {
+    "w": "thing",
+    "start": 3.824,
+    "end": 4.121
+   },
+   {
+    "w": "No",
+    "start": 4.467,
+    "end": 4.681
+   },
+   {
+    "w": "big",
+    "start": 4.693,
+    "end": 4.848
+   },
+   {
+    "w": "crash",
+    "start": 4.86,
+    "end": 5.348
+   },
+   {
+    "w": "and",
+    "start": 5.621,
+    "end": 5.717
+   },
+   {
+    "w": "no",
+    "start": 5.729,
+    "end": 5.919
+   },
+   {
+    "w": "big",
+    "start": 5.931,
+    "end": 6.098
+   },
+   {
+    "w": "boom",
+    "start": 6.11,
+    "end": 6.395
+   },
+   {
+    "w": "For",
+    "start": 6.74,
+    "end": 6.931
+   },
+   {
+    "w": "mortgage",
+    "start": 6.943,
+    "end": 7.252
+   },
+   {
+    "w": "rates",
+    "start": 7.264,
+    "end": 7.621
+   },
+   {
+    "w": "Goldman",
+    "start": 7.871,
+    "end": 8.193
+   },
+   {
+    "w": "Sachs",
+    "start": 8.205,
+    "end": 8.574
+   },
+   {
+    "w": "sees",
+    "start": 8.586,
+    "end": 8.764
+   },
+   {
+    "w": "about",
+    "start": 8.776,
+    "end": 9.002
+   },
+   {
+    "w": "six",
+    "start": 9.014,
+    "end": 9.288
+   },
+   {
+    "w": "point",
+    "start": 9.3,
+    "end": 9.55
+   },
+   {
+    "w": "four",
+    "start": 9.562,
+    "end": 9.752
+   },
+   {
+    "w": "percent",
+    "start": 9.764,
+    "end": 10.229
+   },
+   {
+    "w": "Realtor",
+    "start": 10.574,
+    "end": 10.943
+   },
+   {
+    "w": "dot",
+    "start": 10.979,
+    "end": 11.193
+   },
+   {
+    "w": "com",
+    "start": 11.205,
+    "end": 11.443
+   },
+   {
+    "w": "about",
+    "start": 11.455,
+    "end": 11.681
+   },
+   {
+    "w": "six",
+    "start": 11.693,
+    "end": 11.931
+   },
+   {
+    "w": "point",
+    "start": 11.943,
+    "end": 12.205
+   },
+   {
+    "w": "nine",
+    "start": 12.217,
+    "end": 12.538
+   },
+   {
+    "w": "and",
+    "start": 12.919,
+    "end": 12.979
+   },
+   {
+    "w": "Fannie",
+    "start": 12.99,
+    "end": 13.336
+   },
+   {
+    "w": "Mae",
+    "start": 13.348,
+    "end": 13.491
+   },
+   {
+    "w": "about",
+    "start": 13.502,
+    "end": 13.74
+   },
+   {
+    "w": "seven",
+    "start": 13.752,
+    "end": 14.014
+   },
+   {
+    "w": "point",
+    "start": 14.026,
+    "end": 14.3
+   },
+   {
+    "w": "two",
+    "start": 14.312,
+    "end": 14.621
+   },
+   {
+    "w": "For",
+    "start": 14.967,
+    "end": 15.169
+   },
+   {
+    "w": "prices",
+    "start": 15.181,
+    "end": 15.717
+   },
+   {
+    "w": "most",
+    "start": 15.836,
+    "end": 16.086
+   },
+   {
+    "w": "forecasts",
+    "start": 16.098,
+    "end": 16.633
+   },
+   {
+    "w": "are",
+    "start": 16.645,
+    "end": 16.752
+   },
+   {
+    "w": "close",
+    "start": 16.764,
+    "end": 17.062
+   },
+   {
+    "w": "to",
+    "start": 17.074,
+    "end": 17.181
+   },
+   {
+    "w": "flat",
+    "start": 17.193,
+    "end": 17.633
+   },
+   {
+    "w": "between",
+    "start": 18.002,
+    "end": 18.383
+   },
+   {
+    "w": "point",
+    "start": 18.395,
+    "end": 18.741
+   },
+   {
+    "w": "six",
+    "start": 18.752,
+    "end": 19.157
+   },
+   {
+    "w": "and",
+    "start": 19.169,
+    "end": 19.383
+   },
+   {
+    "w": "one",
+    "start": 19.395,
+    "end": 19.61
+   },
+   {
+    "w": "point",
+    "start": 19.621,
+    "end": 19.931
+   },
+   {
+    "w": "three",
+    "start": 19.943,
+    "end": 20.157
+   },
+   {
+    "w": "percent",
+    "start": 20.169,
+    "end": 20.526
+   },
+   {
+    "w": "growth",
+    "start": 20.538,
+    "end": 20.883
+   },
+   {
+    "w": "And",
+    "start": 21.229,
+    "end": 21.443
+   },
+   {
+    "w": "Realtor",
+    "start": 21.455,
+    "end": 21.86
+   },
+   {
+    "w": "dot",
+    "start": 21.871,
+    "end": 22.074
+   },
+   {
+    "w": "com",
+    "start": 22.086,
+    "end": 22.371
+   },
+   {
+    "w": "expects",
+    "start": 22.383,
+    "end": 22.812
+   },
+   {
+    "w": "the",
+    "start": 22.824,
+    "end": 22.907
+   },
+   {
+    "w": "fewest",
+    "start": 22.919,
+    "end": 23.3
+   },
+   {
+    "w": "home",
+    "start": 23.312,
+    "end": 23.538
+   },
+   {
+    "w": "sales",
+    "start": 23.55,
+    "end": 23.883
+   },
+   {
+    "w": "in",
+    "start": 23.895,
+    "end": 23.955
+   },
+   {
+    "w": "a",
+    "start": 23.967,
+    "end": 24.002
+   },
+   {
+    "w": "full",
+    "start": 24.014,
+    "end": 24.3
+   },
+   {
+    "w": "year",
+    "start": 24.312,
+    "end": 24.514
+   },
+   {
+    "w": "since",
+    "start": 24.526,
+    "end": 24.752
+   },
+   {
+    "w": "nineteen",
+    "start": 24.764,
+    "end": 25.3
+   },
+   {
+    "w": "ninety-five",
+    "start": 25.312,
+    "end": 26.014
+   }
+  ]
+ },
+ {
+  "id": "winners",
+  "file": "winners.mp3",
+  "duration": 28.54,
+  "words": [
+   {
+    "w": "So",
+    "start": 0.1,
+    "end": 0.326
+   },
+   {
+    "w": "who",
+    "start": 0.338,
+    "end": 0.505
+   },
+   {
+    "w": "wins",
+    "start": 0.517,
+    "end": 0.945
+   },
+   {
+    "w": "Winner",
+    "start": 1.288,
+    "end": 1.586
+   },
+   {
+    "w": "number",
+    "start": 1.598,
+    "end": 1.871
+   },
+   {
+    "w": "one",
+    "start": 1.883,
+    "end": 2.086
+   },
+   {
+    "w": "Patient",
+    "start": 2.431,
+    "end": 2.848
+   },
+   {
+    "w": "buyers",
+    "start": 2.86,
+    "end": 3.181
+   },
+   {
+    "w": "with",
+    "start": 3.193,
+    "end": 3.312
+   },
+   {
+    "w": "steady",
+    "start": 3.324,
+    "end": 3.609
+   },
+   {
+    "w": "income",
+    "start": 3.621,
+    "end": 4.002
+   },
+   {
+    "w": "More",
+    "start": 4.348,
+    "end": 4.562
+   },
+   {
+    "w": "listings",
+    "start": 4.574,
+    "end": 5.098
+   },
+   {
+    "w": "more",
+    "start": 5.205,
+    "end": 5.383
+   },
+   {
+    "w": "time",
+    "start": 5.395,
+    "end": 5.645
+   },
+   {
+    "w": "on",
+    "start": 5.657,
+    "end": 5.729
+   },
+   {
+    "w": "the",
+    "start": 5.74,
+    "end": 5.8
+   },
+   {
+    "w": "market",
+    "start": 5.812,
+    "end": 6.181
+   },
+   {
+    "w": "and",
+    "start": 6.502,
+    "end": 6.562
+   },
+   {
+    "w": "more",
+    "start": 6.574,
+    "end": 6.752
+   },
+   {
+    "w": "price",
+    "start": 6.764,
+    "end": 7.062
+   },
+   {
+    "w": "cuts",
+    "start": 7.074,
+    "end": 7.288
+   },
+   {
+    "w": "mean",
+    "start": 7.3,
+    "end": 7.514
+   },
+   {
+    "w": "real",
+    "start": 7.526,
+    "end": 7.752
+   },
+   {
+    "w": "negotiating",
+    "start": 7.764,
+    "end": 8.407
+   },
+   {
+    "w": "power",
+    "start": 8.419,
+    "end": 8.812
+   },
+   {
+    "w": "Winner",
+    "start": 9.157,
+    "end": 9.443
+   },
+   {
+    "w": "number",
+    "start": 9.455,
+    "end": 9.693
+   },
+   {
+    "w": "two",
+    "start": 9.705,
+    "end": 10.002
+   },
+   {
+    "w": "Cash",
+    "start": 10.348,
+    "end": 10.669
+   },
+   {
+    "w": "buyers",
+    "start": 10.681,
+    "end": 11.145
+   },
+   {
+    "w": "who",
+    "start": 11.336,
+    "end": 11.443
+   },
+   {
+    "w": "already",
+    "start": 11.455,
+    "end": 11.74
+   },
+   {
+    "w": "make",
+    "start": 11.752,
+    "end": 11.979
+   },
+   {
+    "w": "up",
+    "start": 11.99,
+    "end": 12.086
+   },
+   {
+    "w": "thirty",
+    "start": 12.098,
+    "end": 12.395
+   },
+   {
+    "w": "percent",
+    "start": 12.407,
+    "end": 12.729
+   },
+   {
+    "w": "of",
+    "start": 12.74,
+    "end": 12.8
+   },
+   {
+    "w": "sales",
+    "start": 12.812,
+    "end": 13.336
+   },
+   {
+    "w": "And",
+    "start": 13.681,
+    "end": 13.895
+   },
+   {
+    "w": "winner",
+    "start": 13.907,
+    "end": 14.145
+   },
+   {
+    "w": "number",
+    "start": 14.157,
+    "end": 14.395
+   },
+   {
+    "w": "three",
+    "start": 14.407,
+    "end": 14.788
+   },
+   {
+    "w": "First-time",
+    "start": 15.133,
+    "end": 15.669
+   },
+   {
+    "w": "buyers",
+    "start": 15.681,
+    "end": 16.11
+   },
+   {
+    "w": "whose",
+    "start": 16.252,
+    "end": 16.371
+   },
+   {
+    "w": "share",
+    "start": 16.383,
+    "end": 16.645
+   },
+   {
+    "w": "just",
+    "start": 16.657,
+    "end": 16.895
+   },
+   {
+    "w": "rose",
+    "start": 16.907,
+    "end": 17.169
+   },
+   {
+    "w": "to",
+    "start": 17.181,
+    "end": 17.264
+   },
+   {
+    "w": "thirty-one",
+    "start": 17.276,
+    "end": 17.705
+   },
+   {
+    "w": "percent",
+    "start": 17.717,
+    "end": 18.181
+   },
+   {
+    "w": "Now",
+    "start": 18.526,
+    "end": 18.752
+   },
+   {
+    "w": "the",
+    "start": 18.764,
+    "end": 18.86
+   },
+   {
+    "w": "losers",
+    "start": 18.871,
+    "end": 19.383
+   },
+   {
+    "w": "Sellers",
+    "start": 19.729,
+    "end": 20.205
+   },
+   {
+    "w": "who",
+    "start": 20.217,
+    "end": 20.3
+   },
+   {
+    "w": "need",
+    "start": 20.312,
+    "end": 20.479
+   },
+   {
+    "w": "to",
+    "start": 20.49,
+    "end": 20.538
+   },
+   {
+    "w": "sell",
+    "start": 20.55,
+    "end": 20.812
+   },
+   {
+    "w": "fast",
+    "start": 20.824,
+    "end": 21.312
+   },
+   {
+    "w": "and",
+    "start": 21.419,
+    "end": 21.514
+   },
+   {
+    "w": "still",
+    "start": 21.526,
+    "end": 21.788
+   },
+   {
+    "w": "expect",
+    "start": 21.8,
+    "end": 22.181
+   },
+   {
+    "w": "twenty",
+    "start": 22.193,
+    "end": 22.467
+   },
+   {
+    "w": "twenty-one",
+    "start": 22.479,
+    "end": 22.883
+   },
+   {
+    "w": "prices",
+    "start": 22.895,
+    "end": 23.443
+   },
+   {
+    "w": "And",
+    "start": 23.788,
+    "end": 23.99
+   },
+   {
+    "w": "anyone",
+    "start": 24.002,
+    "end": 24.324
+   },
+   {
+    "w": "waiting",
+    "start": 24.336,
+    "end": 24.586
+   },
+   {
+    "w": "for",
+    "start": 24.598,
+    "end": 24.729
+   },
+   {
+    "w": "three",
+    "start": 24.74,
+    "end": 24.967
+   },
+   {
+    "w": "percent",
+    "start": 24.979,
+    "end": 25.348
+   },
+   {
+    "w": "rates",
+    "start": 25.36,
+    "end": 25.717
+   },
+   {
+    "w": "Almost",
+    "start": 26.062,
+    "end": 26.479
+   },
+   {
+    "w": "no",
+    "start": 26.49,
+    "end": 26.645
+   },
+   {
+    "w": "forecaster",
+    "start": 26.657,
+    "end": 27.24
+   },
+   {
+    "w": "sees",
+    "start": 27.252,
+    "end": 27.467
+   },
+   {
+    "w": "them",
+    "start": 27.479,
+    "end": 27.598
+   },
+   {
+    "w": "coming",
+    "start": 27.61,
+    "end": 27.836
+   },
+   {
+    "w": "back",
+    "start": 27.848,
+    "end": 28.193
+   }
+  ]
+ },
+ {
+  "id": "playbook",
+  "file": "playbook.mp3",
+  "duration": 17.78,
+  "words": [
+   {
+    "w": "So",
+    "start": 0.1,
+    "end": 0.326
+   },
+   {
+    "w": "here's",
+    "start": 0.338,
+    "end": 0.54
+   },
+   {
+    "w": "your",
+    "start": 0.552,
+    "end": 0.636
+   },
+   {
+    "w": "twenty",
+    "start": 0.648,
+    "end": 0.886
+   },
+   {
+    "w": "twenty-seven",
+    "start": 0.898,
+    "end": 1.374
+   },
+   {
+    "w": "playbook",
+    "start": 1.386,
+    "end": 1.85
+   },
+   {
+    "w": "If",
+    "start": 2.193,
+    "end": 2.36
+   },
+   {
+    "w": "you're",
+    "start": 2.371,
+    "end": 2.49
+   },
+   {
+    "w": "buying",
+    "start": 2.502,
+    "end": 2.836
+   },
+   {
+    "w": "get",
+    "start": 3.014,
+    "end": 3.145
+   },
+   {
+    "w": "pre-approved",
+    "start": 3.157,
+    "end": 3.824
+   },
+   {
+    "w": "then",
+    "start": 4.086,
+    "end": 4.193
+   },
+   {
+    "w": "negotiate",
+    "start": 4.205,
+    "end": 4.729
+   },
+   {
+    "w": "hard",
+    "start": 4.74,
+    "end": 5.014
+   },
+   {
+    "w": "on",
+    "start": 5.026,
+    "end": 5.145
+   },
+   {
+    "w": "price",
+    "start": 5.157,
+    "end": 5.621
+   },
+   {
+    "w": "and",
+    "start": 5.681,
+    "end": 5.836
+   },
+   {
+    "w": "ask",
+    "start": 5.848,
+    "end": 6.086
+   },
+   {
+    "w": "the",
+    "start": 6.098,
+    "end": 6.181
+   },
+   {
+    "w": "seller",
+    "start": 6.193,
+    "end": 6.538
+   },
+   {
+    "w": "to",
+    "start": 6.55,
+    "end": 6.633
+   },
+   {
+    "w": "cover",
+    "start": 6.645,
+    "end": 6.871
+   },
+   {
+    "w": "closing",
+    "start": 6.883,
+    "end": 7.229
+   },
+   {
+    "w": "costs",
+    "start": 7.24,
+    "end": 7.74
+   },
+   {
+    "w": "If",
+    "start": 8.086,
+    "end": 8.276
+   },
+   {
+    "w": "rates",
+    "start": 8.288,
+    "end": 8.502
+   },
+   {
+    "w": "fall",
+    "start": 8.514,
+    "end": 8.729
+   },
+   {
+    "w": "later",
+    "start": 8.74,
+    "end": 9.05
+   },
+   {
+    "w": "you",
+    "start": 9.3,
+    "end": 9.36
+   },
+   {
+    "w": "may",
+    "start": 9.371,
+    "end": 9.538
+   },
+   {
+    "w": "be",
+    "start": 9.55,
+    "end": 9.681
+   },
+   {
+    "w": "able",
+    "start": 9.693,
+    "end": 9.907
+   },
+   {
+    "w": "to",
+    "start": 9.919,
+    "end": 10.014
+   },
+   {
+    "w": "refinance",
+    "start": 10.026,
+    "end": 10.764
+   },
+   {
+    "w": "but",
+    "start": 11.002,
+    "end": 11.121
+   },
+   {
+    "w": "don't",
+    "start": 11.133,
+    "end": 11.348
+   },
+   {
+    "w": "count",
+    "start": 11.36,
+    "end": 11.586
+   },
+   {
+    "w": "on",
+    "start": 11.598,
+    "end": 11.764
+   },
+   {
+    "w": "it",
+    "start": 11.788,
+    "end": 11.907
+   },
+   {
+    "w": "If",
+    "start": 12.252,
+    "end": 12.419
+   },
+   {
+    "w": "you're",
+    "start": 12.431,
+    "end": 12.538
+   },
+   {
+    "w": "selling",
+    "start": 12.55,
+    "end": 12.955
+   },
+   {
+    "w": "price",
+    "start": 13.181,
+    "end": 13.479
+   },
+   {
+    "w": "it",
+    "start": 13.49,
+    "end": 13.609
+   },
+   {
+    "w": "right",
+    "start": 13.621,
+    "end": 13.776
+   },
+   {
+    "w": "from",
+    "start": 13.788,
+    "end": 13.943
+   },
+   {
+    "w": "day",
+    "start": 13.955,
+    "end": 14.145
+   },
+   {
+    "w": "one",
+    "start": 14.157,
+    "end": 14.407
+   },
+   {
+    "w": "because",
+    "start": 14.764,
+    "end": 15.026
+   },
+   {
+    "w": "overpriced",
+    "start": 15.05,
+    "end": 15.562
+   },
+   {
+    "w": "homes",
+    "start": 15.574,
+    "end": 15.824
+   },
+   {
+    "w": "now",
+    "start": 15.836,
+    "end": 16.014
+   },
+   {
+    "w": "sit",
+    "start": 16.026,
+    "end": 16.3
+   },
+   {
+    "w": "and",
+    "start": 16.693,
+    "end": 16.752
+   },
+   {
+    "w": "then",
+    "start": 16.764,
+    "end": 16.86
+   },
+   {
+    "w": "they",
+    "start": 16.871,
+    "end": 16.955
+   },
+   {
+    "w": "get",
+    "start": 16.967,
+    "end": 17.121
+   },
+   {
+    "w": "cut",
+    "start": 17.133,
+    "end": 17.443
+   }
+  ]
+ },
+ {
+  "id": "outro",
+  "file": "outro.mp3",
+  "duration": 15.7,
+  "words": [
+   {
+    "w": "The",
+    "start": 0.1,
+    "end": 0.255
+   },
+   {
+    "w": "market",
+    "start": 0.267,
+    "end": 0.624
+   },
+   {
+    "w": "isn't",
+    "start": 0.636,
+    "end": 0.85
+   },
+   {
+    "w": "crashing",
+    "start": 0.862,
+    "end": 1.314
+   },
+   {
+    "w": "It's",
+    "start": 1.657,
+    "end": 1.895
+   },
+   {
+    "w": "thawing",
+    "start": 1.907,
+    "end": 2.252
+   },
+   {
+    "w": "slowly",
+    "start": 2.514,
+    "end": 3.05
+   },
+   {
+    "w": "and",
+    "start": 3.3,
+    "end": 3.395
+   },
+   {
+    "w": "the",
+    "start": 3.407,
+    "end": 3.49
+   },
+   {
+    "w": "people",
+    "start": 3.502,
+    "end": 3.836
+   },
+   {
+    "w": "who",
+    "start": 3.848,
+    "end": 3.955
+   },
+   {
+    "w": "understand",
+    "start": 3.967,
+    "end": 4.431
+   },
+   {
+    "w": "that",
+    "start": 4.443,
+    "end": 4.514
+   },
+   {
+    "w": "will",
+    "start": 4.526,
+    "end": 4.598
+   },
+   {
+    "w": "get",
+    "start": 4.61,
+    "end": 4.764
+   },
+   {
+    "w": "the",
+    "start": 4.776,
+    "end": 4.86
+   },
+   {
+    "w": "best",
+    "start": 4.871,
+    "end": 5.157
+   },
+   {
+    "w": "deals",
+    "start": 5.169,
+    "end": 5.562
+   },
+   {
+    "w": "Subscribe",
+    "start": 5.907,
+    "end": 6.49
+   },
+   {
+    "w": "to",
+    "start": 6.502,
+    "end": 6.562
+   },
+   {
+    "w": "The",
+    "start": 6.574,
+    "end": 6.693
+   },
+   {
+    "w": "American",
+    "start": 6.705,
+    "end": 7.193
+   },
+   {
+    "w": "Property",
+    "start": 7.205,
+    "end": 7.669
+   },
+   {
+    "w": "Report",
+    "start": 7.681,
+    "end": 8.05
+   },
+   {
+    "w": "for",
+    "start": 8.062,
+    "end": 8.181
+   },
+   {
+    "w": "more",
+    "start": 8.193,
+    "end": 8.467
+   },
+   {
+    "w": "clear",
+    "start": 8.479,
+    "end": 8.752
+   },
+   {
+    "w": "breakdowns",
+    "start": 8.764,
+    "end": 9.312
+   },
+   {
+    "w": "of",
+    "start": 9.324,
+    "end": 9.383
+   },
+   {
+    "w": "the",
+    "start": 9.395,
+    "end": 9.443
+   },
+   {
+    "w": "U.S.",
+    "start": 9.455,
+    "end": 9.836
+   },
+   {
+    "w": "housing",
+    "start": 9.848,
+    "end": 10.157
+   },
+   {
+    "w": "market",
+    "start": 10.169,
+    "end": 10.586
+   },
+   {
+    "w": "And",
+    "start": 10.931,
+    "end": 11.121
+   },
+   {
+    "w": "tell",
+    "start": 11.133,
+    "end": 11.288
+   },
+   {
+    "w": "me",
+    "start": 11.3,
+    "end": 11.383
+   },
+   {
+    "w": "in",
+    "start": 11.395,
+    "end": 11.455
+   },
+   {
+    "w": "the",
+    "start": 11.467,
+    "end": 11.538
+   },
+   {
+    "w": "comments",
+    "start": 11.55,
+    "end": 12.086
+   },
+   {
+    "w": "in",
+    "start": 12.36,
+    "end": 12.443
+   },
+   {
+    "w": "twenty",
+    "start": 12.455,
+    "end": 12.705
+   },
+   {
+    "w": "twenty-seven",
+    "start": 12.717,
+    "end": 13.288
+   },
+   {
+    "w": "are",
+    "start": 13.514,
+    "end": 13.645
+   },
+   {
+    "w": "you",
+    "start": 13.657,
+    "end": 13.729
+   },
+   {
+    "w": "buying",
+    "start": 13.74,
+    "end": 14.098
+   },
+   {
+    "w": "selling",
+    "start": 14.431,
+    "end": 14.848
+   },
+   {
+    "w": "or",
+    "start": 14.967,
+    "end": 15.05
+   },
+   {
+    "w": "waiting",
+    "start": 15.062,
+    "end": 15.348
+   }
+  ]
+ }
+]

@@ -1,0 +1,24 @@
+# Rendered videos stay local (too big for git; the finals live on YouTube)
+*.mp4
+*.mov
+*.webm
+.silent.mp4
+render-silent.html
+.render.log
+
+# HyperFrames caches and node
+.hyperframes/
+node_modules/
+
+# Python
+__pycache__/
+*.pyc
+
+# Other people's repos: never commit copies (licences)
+reference-repos/
+
+# Secrets: never commit keys
+.env
+*api_key*
+
+.DS_Store
