@@ -1,0 +1,616 @@
+[
+ {
+  "id": "intro",
+  "file": "intro.mp3",
+  "duration": 8.54,
+  "words": [
+   {
+    "w": "Let's",
+    "start": 0.103,
+    "end": 0.445
+   },
+   {
+    "w": "go",
+    "start": 0.458,
+    "end": 0.668
+   },
+   {
+    "w": "walking",
+    "start": 0.682,
+    "end": 1.195
+   },
+   {
+    "w": "in",
+    "start": 1.208,
+    "end": 1.326
+   },
+   {
+    "w": "the",
+    "start": 1.339,
+    "end": 1.432
+   },
+   {
+    "w": "forest",
+    "start": 1.445,
+    "end": 2.208
+   },
+   {
+    "w": "What",
+    "start": 3.118,
+    "end": 3.395
+   },
+   {
+    "w": "can",
+    "start": 3.408,
+    "end": 3.579
+   },
+   {
+    "w": "we",
+    "start": 3.592,
+    "end": 3.737
+   },
+   {
+    "w": "see",
+    "start": 3.75,
+    "end": 4.132
+   },
+   {
+    "w": "Animal",
+    "start": 5.039,
+    "end": 5.526
+   },
+   {
+    "w": "friends",
+    "start": 5.539,
+    "end": 6.026
+   },
+   {
+    "w": "by",
+    "start": 6.039,
+    "end": 6.224
+   },
+   {
+    "w": "the",
+    "start": 6.237,
+    "end": 6.382
+   },
+   {
+    "w": "big",
+    "start": 6.395,
+    "end": 6.711
+   },
+   {
+    "w": "green",
+    "start": 6.724,
+    "end": 7.158
+   },
+   {
+    "w": "tree",
+    "start": 7.171,
+    "end": 7.632
+   }
+  ]
+ },
+ {
+  "id": "bear",
+  "file": "bear.mp3",
+  "duration": 4.54,
+  "words": [
+   {
+    "w": "The",
+    "start": 0.103,
+    "end": 0.287
+   },
+   {
+    "w": "big",
+    "start": 0.3,
+    "end": 0.642
+   },
+   {
+    "w": "brown",
+    "start": 0.655,
+    "end": 1.076
+   },
+   {
+    "w": "bear",
+    "start": 1.089,
+    "end": 1.458
+   },
+   {
+    "w": "says",
+    "start": 1.471,
+    "end": 1.839
+   },
+   {
+    "w": "grr",
+    "start": 1.853,
+    "end": 2.247
+   },
+   {
+    "w": "grr",
+    "start": 2.55,
+    "end": 2.892
+   },
+   {
+    "w": "grr",
+    "start": 3.182,
+    "end": 3.629
+   }
+  ]
+ },
+ {
+  "id": "owl",
+  "file": "owl.mp3",
+  "duration": 4.18,
+  "words": [
+   {
+    "w": "The",
+    "start": 0.103,
+    "end": 0.274
+   },
+   {
+    "w": "wise",
+    "start": 0.287,
+    "end": 0.721
+   },
+   {
+    "w": "old",
+    "start": 0.734,
+    "end": 1.05
+   },
+   {
+    "w": "owl",
+    "start": 1.063,
+    "end": 1.379
+   },
+   {
+    "w": "says",
+    "start": 1.392,
+    "end": 1.774
+   },
+   {
+    "w": "hoo",
+    "start": 1.787,
+    "end": 2.076
+   },
+   {
+    "w": "hoo",
+    "start": 2.379,
+    "end": 2.629
+   },
+   {
+    "w": "hoo",
+    "start": 2.892,
+    "end": 3.261
+   }
+  ]
+ },
+ {
+  "id": "frog",
+  "file": "frog.mp3",
+  "duration": 4.37,
+  "words": [
+   {
+    "w": "The",
+    "start": 0.103,
+    "end": 0.287
+   },
+   {
+    "w": "little",
+    "start": 0.3,
+    "end": 0.642
+   },
+   {
+    "w": "green",
+    "start": 0.655,
+    "end": 1.089
+   },
+   {
+    "w": "frog",
+    "start": 1.103,
+    "end": 1.589
+   },
+   {
+    "w": "says",
+    "start": 1.603,
+    "end": 1.997
+   },
+   {
+    "w": "ribbit",
+    "start": 2.011,
+    "end": 2.563
+   },
+   {
+    "w": "ribbit",
+    "start": 2.866,
+    "end": 3.445
+   }
+  ]
+ },
+ {
+  "id": "fox",
+  "file": "fox.mp3",
+  "duration": 4.08,
+  "words": [
+   {
+    "w": "The",
+    "start": 0.103,
+    "end": 0.274
+   },
+   {
+    "w": "orange",
+    "start": 0.287,
+    "end": 0.774
+   },
+   {
+    "w": "fox",
+    "start": 0.787,
+    "end": 1.208
+   },
+   {
+    "w": "goes",
+    "start": 1.221,
+    "end": 1.55
+   },
+   {
+    "w": "yip",
+    "start": 1.563,
+    "end": 1.905
+   },
+   {
+    "w": "yip",
+    "start": 2.195,
+    "end": 2.524
+   },
+   {
+    "w": "yip",
+    "start": 2.8,
+    "end": 3.155
+   }
+  ]
+ },
+ {
+  "id": "rabbit",
+  "file": "rabbit.mp3",
+  "duration": 4.01,
+  "words": [
+   {
+    "w": "The",
+    "start": 0.103,
+    "end": 0.274
+   },
+   {
+    "w": "bunny",
+    "start": 0.287,
+    "end": 0.655
+   },
+   {
+    "w": "rabbit",
+    "start": 0.668,
+    "end": 1.142
+   },
+   {
+    "w": "goes",
+    "start": 1.155,
+    "end": 1.458
+   },
+   {
+    "w": "hop",
+    "start": 1.471,
+    "end": 1.879
+   },
+   {
+    "w": "hop",
+    "start": 2.142,
+    "end": 2.471
+   },
+   {
+    "w": "hop",
+    "start": 2.721,
+    "end": 3.076
+   }
+  ]
+ },
+ {
+  "id": "deer",
+  "file": "deer.mp3",
+  "duration": 4.01,
+  "words": [
+   {
+    "w": "The",
+    "start": 0.103,
+    "end": 0.274
+   },
+   {
+    "w": "gentle",
+    "start": 0.287,
+    "end": 0.8
+   },
+   {
+    "w": "deer",
+    "start": 0.813,
+    "end": 1.129
+   },
+   {
+    "w": "goes",
+    "start": 1.142,
+    "end": 1.484
+   },
+   {
+    "w": "leap",
+    "start": 1.497,
+    "end": 1.853
+   },
+   {
+    "w": "leap",
+    "start": 2.089,
+    "end": 2.445
+   },
+   {
+    "w": "leap",
+    "start": 2.695,
+    "end": 3.076
+   }
+  ]
+ },
+ {
+  "id": "squirrel",
+  "file": "squirrel.mp3",
+  "duration": 4.7,
+  "words": [
+   {
+    "w": "The",
+    "start": 0.103,
+    "end": 0.287
+   },
+   {
+    "w": "busy",
+    "start": 0.3,
+    "end": 0.682
+   },
+   {
+    "w": "squirrel",
+    "start": 0.695,
+    "end": 1.234
+   },
+   {
+    "w": "goes",
+    "start": 1.247,
+    "end": 1.563
+   },
+   {
+    "w": "munch",
+    "start": 1.576,
+    "end": 2.063
+   },
+   {
+    "w": "munch",
+    "start": 2.353,
+    "end": 2.892
+   },
+   {
+    "w": "munch",
+    "start": 3.182,
+    "end": 3.787
+   }
+  ]
+ },
+ {
+  "id": "wolf",
+  "file": "wolf.mp3",
+  "duration": 4.06,
+  "words": [
+   {
+    "w": "The",
+    "start": 0.103,
+    "end": 0.287
+   },
+   {
+    "w": "gray",
+    "start": 0.3,
+    "end": 0.655
+   },
+   {
+    "w": "wolf",
+    "start": 0.668,
+    "end": 1.089
+   },
+   {
+    "w": "goes",
+    "start": 1.103,
+    "end": 1.405
+   },
+   {
+    "w": "howl",
+    "start": 1.418,
+    "end": 1.839
+   },
+   {
+    "w": "howl",
+    "start": 2.103,
+    "end": 2.445
+   },
+   {
+    "w": "howl",
+    "start": 2.721,
+    "end": 3.129
+   }
+  ]
+ },
+ {
+  "id": "bird",
+  "file": "bird.mp3",
+  "duration": 4.3,
+  "words": [
+   {
+    "w": "The",
+    "start": 0.103,
+    "end": 0.3
+   },
+   {
+    "w": "little",
+    "start": 0.313,
+    "end": 0.655
+   },
+   {
+    "w": "bird",
+    "start": 0.668,
+    "end": 1.05
+   },
+   {
+    "w": "sings",
+    "start": 1.063,
+    "end": 1.511
+   },
+   {
+    "w": "tweet",
+    "start": 1.524,
+    "end": 1.945
+   },
+   {
+    "w": "tweet",
+    "start": 2.208,
+    "end": 2.603
+   },
+   {
+    "w": "tweet",
+    "start": 2.866,
+    "end": 3.353
+   }
+  ]
+ },
+ {
+  "id": "hedgehog",
+  "file": "hedgehog.mp3",
+  "duration": 4.82,
+  "words": [
+   {
+    "w": "The",
+    "start": 0.103,
+    "end": 0.274
+   },
+   {
+    "w": "prickly",
+    "start": 0.287,
+    "end": 0.76
+   },
+   {
+    "w": "hedgehog",
+    "start": 0.774,
+    "end": 1.471
+   },
+   {
+    "w": "goes",
+    "start": 1.484,
+    "end": 1.8
+   },
+   {
+    "w": "sniff",
+    "start": 1.813,
+    "end": 2.3
+   },
+   {
+    "w": "sniff",
+    "start": 2.563,
+    "end": 3.063
+   },
+   {
+    "w": "sniff",
+    "start": 3.313,
+    "end": 3.905
+   }
+  ]
+ },
+ {
+  "id": "outro",
+  "file": "outro.mp3",
+  "duration": 9.77,
+  "words": [
+   {
+    "w": "All",
+    "start": 0.103,
+    "end": 0.432
+   },
+   {
+    "w": "our",
+    "start": 0.445,
+    "end": 0.603
+   },
+   {
+    "w": "friends",
+    "start": 0.616,
+    "end": 1.076
+   },
+   {
+    "w": "in",
+    "start": 1.089,
+    "end": 1.234
+   },
+   {
+    "w": "the",
+    "start": 1.247,
+    "end": 1.339
+   },
+   {
+    "w": "forest",
+    "start": 1.353,
+    "end": 2.037
+   },
+   {
+    "w": "happy",
+    "start": 2.339,
+    "end": 2.76
+   },
+   {
+    "w": "as",
+    "start": 2.774,
+    "end": 3.01
+   },
+   {
+    "w": "can",
+    "start": 3.024,
+    "end": 3.26
+   },
+   {
+    "w": "be",
+    "start": 3.274,
+    "end": 3.629
+   },
+   {
+    "w": "Bye",
+    "start": 4.539,
+    "end": 4.789
+   },
+   {
+    "w": "bye",
+    "start": 4.803,
+    "end": 5.171
+   },
+   {
+    "w": "animal",
+    "start": 5.395,
+    "end": 5.855
+   },
+   {
+    "w": "friends",
+    "start": 5.868,
+    "end": 6.566
+   },
+   {
+    "w": "Bye",
+    "start": 7.474,
+    "end": 7.724
+   },
+   {
+    "w": "bye",
+    "start": 7.737,
+    "end": 8.132
+   },
+   {
+    "w": "tree",
+    "start": 8.368,
+    "end": 8.842
+   }
+  ]
+ }
+]
