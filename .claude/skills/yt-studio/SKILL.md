@@ -11,7 +11,7 @@ Everything lives in this repo:
 |---|---|
 | `channels/<channel>/` | Channel plan or calendar, plus `videos/<NN-slug>/` for each video |
 | `channels/<channel>/videos/<NN-slug>/` | `script.json`, `build_*.py`, one HyperFrames project per output (`long/`, `short/`, `thumb-*/`), and `exports/` (thumbnails, upload kit; MP4s stay local, git ignores them) |
-| `tools/` | Shared code: `common.py` (page, captions, helpers), `house.py` (animated house), `tts.py` (edge-tts), `tts_elevenlabs.py`, `render.sh`, `kids_audio.py`, `new_video.py`, `shim/ffprobe` |
+| `tools/` | Shared code: `common.py` (page, captions, helpers), `house.py` (animated house), `tts.py` (edge-tts), `tts_elevenlabs.py`, `render.sh`, `kids_audio.py`, `sfx.py` (effects and quiet music bed), `new_video.py`, `shim/ffprobe` |
 | `.claude/skills/yt-studio/references/` | `pipeline.md` (how a video is built, step by step), `channels.md` (brand and rules per channel), `upload-kit.md` (template), `setup.md` (installing the tools on a new Mac) |
 
 ## 1. Start of every work session: remind the plan first

@@ -17,6 +17,7 @@ Status key: ✅ ready · 🛠 to make · 📊 review
 ## Week 1 · Dec 21–27
 | Date (ET) | Type | Title / topic | Hook (first line) | Status |
 |---|---|---|---|---|
+| Sat Dec 19 | Short | City series #1: Austin, TX (moved up from Jan 16 to reach U.S. viewers) | "Austin homes just got $41,000 cheaper. So why did the payment go up?" | ✅ |
 | Tue Dec 22 | **LONG** | The REAL Cost of Buying a $410K Home in 2026 (It's Not $2,507) | "Your lender says $2,507. The real number is over $3,500." | ✅ |
 | Sat Dec 26 | Short | Your Lender Says $2,507/mo. It's Actually $3,518 😳 | same | ✅ |
 | Sun Dec 27 | Production | Make Video 3 (rates) + Shorts | | 🛠 |
@@ -24,8 +25,8 @@ Status key: ✅ ready · 🛠 to make · 📊 review
 ## Week 2 · Dec 28 – Jan 3
 | Date (ET) | Type | Title / topic | Hook | Status |
 |---|---|---|---|---|
-| Tue Dec 29 | **LONG** | The Housing Market Is FROZEN. Here's Who Wins in 2027 | "Home sales just hit their lowest level since 2010." | ✅ |
-| Wed Dec 30 | Short | Why Nobody Is Selling Their House (49% Have a Mortgage Under 4%) | "Half of homeowners would pay $689 more a month to move." | ✅ |
+| Tue Dec 29 | **LONG** | The Housing Market Is FROZEN. Here's Who Wins in 2027 | "Home sales just hit their lowest level since 2010." | ✅ posted early, Dec 17 |
+| Wed Dec 30 | Short | Why Nobody Is Selling Their House (49% Have a Mortgage Under 4%) | "Half of homeowners would pay $689 more a month to move." | ✅ posted early, Dec 17 |
 | Sat Jan 2 | Short | The Housing Market Is FROZEN 🥶 Who Wins in 2027? | | ✅ |
 | Sun Jan 3 | 📊 + Production | Check Video 1 at 12 days: CTR, retention, top comments · Make Video 4 | | 📊 |
 
@@ -42,7 +43,7 @@ Status key: ✅ ready · 🛠 to make · 📊 review
 |---|---|---|---|---|
 | Tue Jan 12 | **LONG** | Rent vs. Buy in 2027: The Real Math Nobody Shows You | "Renting isn't throwing money away. Sometimes it's the smarter move." | 🛠 |
 | Thu Jan 14 | Short | Rent vs. Buy in 30 Seconds | "Here's the one number that decides it." | 🛠 |
-| Sat Jan 16 | Short | City series #1: The Real House Payment in Austin, TX | "A typical Austin home costs ___ a month, all in." | 🛠 needs city data |
+| Sat Jan 16 | Short | City series #2: the city viewers pick (Phoenix, Tampa, Dallas or Charlotte) | a surprising local number | 🛠 needs city data |
 | Sun Jan 17 | 📊 + Production | Check Video 2 at 19 days · Make Video 6 | | 📊 |
 
 ## Week 5 · Jan 18–19
