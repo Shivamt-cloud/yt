@@ -37,7 +37,19 @@ async def one(scene):
 
 
 async def main():
-    res = [await one(s) for s in scenes]
+    sem = asyncio.Semaphore(3)  # a few lines at once; the free service sometimes drops a connection, so retry
+
+    async def safe(s):
+        for k in range(5):
+            try:
+                async with sem:
+                    return await one(s)
+            except Exception as e:
+                if k == 4:
+                    raise
+                print("retry", s["id"], type(e).__name__)
+                await asyncio.sleep(2 * (k + 1))
+    res = await asyncio.gather(*(safe(s) for s in scenes))
     json.dump(res, open(out_dir / "timings.json", "w"), indent=1)
     for r in res:
         print(f"{r['id']:12s} {r['duration']:6.2f}s  {len(r['words'])} words")

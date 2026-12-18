@@ -26,6 +26,7 @@ Status key: ✅ ready · 🛠 to make · 📊 review
 | Date (ET) | Type | Title / topic | Hook | Status |
 |---|---|---|---|---|
 | Tue Dec 29 | **LONG** | The Housing Market Is FROZEN. Here's Who Wins in 2027 | "Home sales just hit their lowest level since 2010." | ✅ posted early, Dec 17 |
+| Tue Dec 29 | **LONG** | Las Vegas, NV vs Chicago, IL: $73,000 Apart, SAME House Payment?! (8 cities ranked) | "Las Vegas, Nevada. Chicago, Illinois." | ✅ |
 | Wed Dec 30 | Short | Why Nobody Is Selling Their House (49% Have a Mortgage Under 4%) | "Half of homeowners would pay $689 more a month to move." | ✅ posted early, Dec 17 |
 | Sat Jan 2 | Short | The Housing Market Is FROZEN 🥶 Who Wins in 2027? | | ✅ |
 | Sun Jan 3 | 📊 + Production | Check Video 1 at 12 days: CTR, retention, top comments · Make Video 4 | | 📊 |

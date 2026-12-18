@@ -1,0 +1,36 @@
+months 2025-11-30 2026-11-30
+Detroit, MI          now    73,939 yr ago    78,785  -6.2% diff    -4,846 | P&I    386 ->    400
+Seattle, WA          now   805,572 yr ago   833,621  -3.4% diff   -28,049 | P&I  4,089 ->  4,353
+Las Vegas, NV        now   409,479 yr ago   421,483  -2.8% diff   -12,004 | P&I  2,067 ->  2,213
+Austin, TX           now   483,245 yr ago   497,171  -2.8% diff   -13,926 | P&I  2,439 ->  2,611
+Boston, MA           now   769,845 yr ago   790,514  -2.6% diff   -20,669 | P&I  3,877 ->  4,160
+Denver, CO           now   509,559 yr ago   523,083  -2.6% diff   -13,524 | P&I  2,566 ->  2,753
+Nashville, TN        now   418,899 yr ago   429,858  -2.5% diff   -10,960 | P&I  2,108 ->  2,263
+San Antonio, TX      now   240,900 yr ago   246,675  -2.3% diff    -5,775 | P&I  1,210 ->  1,302
+Atlanta, GA          now   373,428 yr ago   382,211  -2.3% diff    -8,783 | P&I  1,875 ->  2,018
+Raleigh, NC          now   417,950 yr ago   426,691  -2.0% diff    -8,741 | P&I  2,093 ->  2,258
+Houston, TX          now   256,081 yr ago   261,378  -2.0% diff    -5,297 | P&I  1,282 ->  1,384
+Charlotte, NC        now   382,689 yr ago   390,137  -1.9% diff    -7,448 | P&I  1,914 ->  2,068
+Dallas, TX           now   298,462 yr ago   302,660  -1.4% diff    -4,198 | P&I  1,485 ->  1,613
+Phoenix, AZ          now   397,796 yr ago   402,966  -1.3% diff    -5,171 | P&I  1,977 ->  2,149
+Columbus, OH         now   238,101 yr ago   241,119  -1.3% diff    -3,018 | P&I  1,183 ->  1,287
+Los Angeles, CA      now   918,304 yr ago   929,622  -1.2% diff   -11,318 | P&I  4,560 ->  4,962
+Indianapolis, IN     now   223,556 yr ago   225,908  -1.0% diff    -2,352 | P&I  1,108 ->  1,208
+Orlando, FL          now   366,355 yr ago   369,638  -0.9% diff    -3,283 | P&I  1,813 ->  1,980
+Pittsburgh, PA       now   230,295 yr ago   231,916  -0.7% diff    -1,621 | P&I  1,138 ->  1,244
+Philadelphia, PA     now   226,172 yr ago   227,158  -0.4% diff      -986 | P&I  1,114 ->  1,222
+Portland, OR         now   513,171 yr ago   513,638  -0.1% diff      -467 | P&I  2,519 ->  2,773
+New Orleans, LA      now   238,438 yr ago   238,546  -0.0% diff      -108 | P&I  1,170 ->  1,288
+Cleveland, OH        now   114,928 yr ago   114,960  -0.0% diff       -32 | P&I    564 ->    621
+San Diego, CA        now   968,560 yr ago   968,632  -0.0% diff       -72 | P&I  4,751 ->  5,233
+Jacksonville, FL     now   281,057 yr ago   280,709  +0.1% diff      +348 | P&I  1,377 ->  1,519
+Oklahoma City, OK    now   202,191 yr ago   201,916  +0.1% diff      +274 | P&I    990 ->  1,092
+Minneapolis, MN      now   325,390 yr ago   322,817  +0.8% diff    +2,573 | P&I  1,583 ->  1,758
+Tampa, FL            now   372,463 yr ago   369,387  +0.8% diff    +3,076 | P&I  1,812 ->  2,013
+Salt Lake City, UT   now   555,244 yr ago   549,496  +1.0% diff    +5,748 | P&I  2,695 ->  3,000
+Miami, FL            now   579,498 yr ago   569,775  +1.7% diff    +9,723 | P&I  2,795 ->  3,131
+Buffalo, NY          now   237,643 yr ago   233,083  +2.0% diff    +4,560 | P&I  1,143 ->  1,284
+Kansas City, MO      now   248,060 yr ago   243,004  +2.1% diff    +5,056 | P&I  1,192 ->  1,340
+Milwaukee, WI        now   218,826 yr ago   213,599  +2.4% diff    +5,228 | P&I  1,048 ->  1,182
+New York, NY         now   823,148 yr ago   797,028  +3.3% diff   +26,121 | P&I  3,909 ->  4,448
+Chicago, IL          now   336,790 yr ago   317,619  +6.0% diff   +19,170 | P&I  1,558 ->  1,820
