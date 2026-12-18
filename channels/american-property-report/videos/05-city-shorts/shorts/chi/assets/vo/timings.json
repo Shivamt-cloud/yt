@@ -1,0 +1,472 @@
+[
+ {
+  "id": "s1",
+  "file": "s1.mp3",
+  "duration": 7.66,
+  "words": [
+   {
+    "w": "Chicago, Illinois",
+    "start": 0.1,
+    "end": 1.386
+   },
+   {
+    "w": "I",
+    "start": 1.733,
+    "end": 1.889
+   },
+   {
+    "w": "checked",
+    "start": 1.901,
+    "end": 2.201
+   },
+   {
+    "w": "thirty-five",
+    "start": 2.213,
+    "end": 2.838
+   },
+   {
+    "w": "big",
+    "start": 2.85,
+    "end": 3.031
+   },
+   {
+    "w": "cities",
+    "start": 3.043,
+    "end": 3.584
+   },
+   {
+    "w": "and",
+    "start": 3.716,
+    "end": 3.812
+   },
+   {
+    "w": "home",
+    "start": 3.824,
+    "end": 4.112
+   },
+   {
+    "w": "values",
+    "start": 4.125,
+    "end": 4.569
+   },
+   {
+    "w": "dropped",
+    "start": 4.581,
+    "end": 4.906
+   },
+   {
+    "w": "in",
+    "start": 4.918,
+    "end": 5.002
+   },
+   {
+    "w": "twenty-one",
+    "start": 5.014,
+    "end": 5.435
+   },
+   {
+    "w": "of",
+    "start": 5.447,
+    "end": 5.531
+   },
+   {
+    "w": "them",
+    "start": 5.543,
+    "end": 5.699
+   },
+   {
+    "w": "Chicago",
+    "start": 6.048,
+    "end": 6.624
+   },
+   {
+    "w": "went",
+    "start": 6.637,
+    "end": 6.757
+   },
+   {
+    "w": "the",
+    "start": 6.769,
+    "end": 6.865
+   },
+   {
+    "w": "other",
+    "start": 6.877,
+    "end": 7.105
+   },
+   {
+    "w": "way",
+    "start": 7.117,
+    "end": 7.322
+   }
+  ]
+ },
+ {
+  "id": "s2",
+  "file": "s2.mp3",
+  "duration": 3.84,
+  "words": [
+   {
+    "w": "Up",
+    "start": 0.1,
+    "end": 0.292
+   },
+   {
+    "w": "six",
+    "start": 0.304,
+    "end": 0.533
+   },
+   {
+    "w": "percent",
+    "start": 0.545,
+    "end": 0.893
+   },
+   {
+    "w": "in",
+    "start": 0.905,
+    "end": 0.989
+   },
+   {
+    "w": "one",
+    "start": 1.001,
+    "end": 1.194
+   },
+   {
+    "w": "year",
+    "start": 1.206,
+    "end": 1.494
+   },
+   {
+    "w": "The",
+    "start": 1.841,
+    "end": 2.021
+   },
+   {
+    "w": "fastest",
+    "start": 2.033,
+    "end": 2.514
+   },
+   {
+    "w": "of",
+    "start": 2.526,
+    "end": 2.61
+   },
+   {
+    "w": "all",
+    "start": 2.622,
+    "end": 2.802
+   },
+   {
+    "w": "thirty-five",
+    "start": 2.814,
+    "end": 3.475
+   }
+  ]
+ },
+ {
+  "id": "s3",
+  "file": "s3.mp3",
+  "duration": 6.07,
+  "words": [
+   {
+    "w": "Add",
+    "start": 0.1,
+    "end": 0.28
+   },
+   {
+    "w": "higher",
+    "start": 0.292,
+    "end": 0.569
+   },
+   {
+    "w": "mortgage",
+    "start": 0.581,
+    "end": 0.941
+   },
+   {
+    "w": "rates",
+    "start": 0.953,
+    "end": 1.338
+   },
+   {
+    "w": "and",
+    "start": 1.578,
+    "end": 1.675
+   },
+   {
+    "w": "the",
+    "start": 1.687,
+    "end": 1.771
+   },
+   {
+    "w": "loan",
+    "start": 1.783,
+    "end": 2.047
+   },
+   {
+    "w": "payment",
+    "start": 2.059,
+    "end": 2.456
+   },
+   {
+    "w": "on",
+    "start": 2.468,
+    "end": 2.576
+   },
+   {
+    "w": "a",
+    "start": 2.588,
+    "end": 2.648
+   },
+   {
+    "w": "typical",
+    "start": 2.66,
+    "end": 3.021
+   },
+   {
+    "w": "home",
+    "start": 3.033,
+    "end": 3.357
+   },
+   {
+    "w": "jumped",
+    "start": 3.405,
+    "end": 3.718
+   },
+   {
+    "w": "two",
+    "start": 3.73,
+    "end": 3.91
+   },
+   {
+    "w": "hundred",
+    "start": 3.922,
+    "end": 4.259
+   },
+   {
+    "w": "sixty-two",
+    "start": 4.271,
+    "end": 4.848
+   },
+   {
+    "w": "dollars",
+    "start": 4.86,
+    "end": 5.196
+   },
+   {
+    "w": "a",
+    "start": 5.22,
+    "end": 5.256
+   },
+   {
+    "w": "month",
+    "start": 5.268,
+    "end": 5.713
+   }
+  ]
+ },
+ {
+  "id": "s4",
+  "file": "s4.mp3",
+  "duration": 9.98,
+  "words": [
+   {
+    "w": "But",
+    "start": 0.1,
+    "end": 0.28
+   },
+   {
+    "w": "here's",
+    "start": 0.292,
+    "end": 0.497
+   },
+   {
+    "w": "the",
+    "start": 0.509,
+    "end": 0.593
+   },
+   {
+    "w": "twist",
+    "start": 0.605,
+    "end": 1.049
+   },
+   {
+    "w": "The",
+    "start": 1.396,
+    "end": 1.576
+   },
+   {
+    "w": "typical",
+    "start": 1.588,
+    "end": 1.961
+   },
+   {
+    "w": "home",
+    "start": 1.973,
+    "end": 2.262
+   },
+   {
+    "w": "is",
+    "start": 2.334,
+    "end": 2.43
+   },
+   {
+    "w": "still",
+    "start": 2.442,
+    "end": 2.718
+   },
+   {
+    "w": "only",
+    "start": 2.73,
+    "end": 2.959
+   },
+   {
+    "w": "three",
+    "start": 2.971,
+    "end": 3.199
+   },
+   {
+    "w": "hundred",
+    "start": 3.211,
+    "end": 3.548
+   },
+   {
+    "w": "thirty-seven",
+    "start": 3.56,
+    "end": 4.149
+   },
+   {
+    "w": "thousand",
+    "start": 4.161,
+    "end": 4.521
+   },
+   {
+    "w": "dollars",
+    "start": 4.533,
+    "end": 5.002
+   },
+   {
+    "w": "Cheaper",
+    "start": 5.351,
+    "end": 5.735
+   },
+   {
+    "w": "than",
+    "start": 5.747,
+    "end": 5.867
+   },
+   {
+    "w": "Charlotte",
+    "start": 5.879,
+    "end": 6.348
+   },
+   {
+    "w": "Phoenix",
+    "start": 6.661,
+    "end": 7.201
+   },
+   {
+    "w": "or",
+    "start": 7.358,
+    "end": 7.442
+   },
+   {
+    "w": "Denver",
+    "start": 7.454,
+    "end": 7.838
+   },
+   {
+    "w": "Just",
+    "start": 8.187,
+    "end": 8.451
+   },
+   {
+    "w": "watch",
+    "start": 8.463,
+    "end": 8.632
+   },
+   {
+    "w": "the",
+    "start": 8.644,
+    "end": 8.74
+   },
+   {
+    "w": "property",
+    "start": 8.752,
+    "end": 9.173
+   },
+   {
+    "w": "tax",
+    "start": 9.185,
+    "end": 9.641
+   }
+  ]
+ },
+ {
+  "id": "s5",
+  "file": "s5.mp3",
+  "duration": 4.1,
+  "words": [
+   {
+    "w": "So",
+    "start": 0.1,
+    "end": 0.376
+   },
+   {
+    "w": "is",
+    "start": 0.388,
+    "end": 0.449
+   },
+   {
+    "w": "Chicago",
+    "start": 0.461,
+    "end": 0.905
+   },
+   {
+    "w": "still",
+    "start": 0.917,
+    "end": 1.122
+   },
+   {
+    "w": "a",
+    "start": 1.134,
+    "end": 1.182
+   },
+   {
+    "w": "bargain",
+    "start": 1.194,
+    "end": 1.578
+   },
+   {
+    "w": "Yes",
+    "start": 1.925,
+    "end": 2.346
+   },
+   {
+    "w": "or",
+    "start": 2.358,
+    "end": 2.442
+   },
+   {
+    "w": "no",
+    "start": 2.454,
+    "end": 2.754
+   },
+   {
+    "w": "Tell",
+    "start": 3.103,
+    "end": 3.295
+   },
+   {
+    "w": "me",
+    "start": 3.307,
+    "end": 3.379
+   },
+   {
+    "w": "below",
+    "start": 3.391,
+    "end": 3.764
+   }
+  ]
+ }
+]

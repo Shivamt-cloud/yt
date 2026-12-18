@@ -1,0 +1,502 @@
+[
+ {
+  "id": "s1",
+  "file": "s1.mp3",
+  "duration": 6.55,
+  "words": [
+   {
+    "w": "Houston, Texas",
+    "start": 0.1,
+    "end": 1.242
+   },
+   {
+    "w": "Imagine",
+    "start": 1.588,
+    "end": 2.081
+   },
+   {
+    "w": "you",
+    "start": 2.093,
+    "end": 2.153
+   },
+   {
+    "w": "just",
+    "start": 2.165,
+    "end": 2.382
+   },
+   {
+    "w": "paid",
+    "start": 2.394,
+    "end": 2.598
+   },
+   {
+    "w": "off",
+    "start": 2.61,
+    "end": 2.754
+   },
+   {
+    "w": "your",
+    "start": 2.766,
+    "end": 2.887
+   },
+   {
+    "w": "house",
+    "start": 2.899,
+    "end": 3.367
+   },
+   {
+    "w": "No",
+    "start": 3.716,
+    "end": 3.956
+   },
+   {
+    "w": "more",
+    "start": 3.968,
+    "end": 4.124
+   },
+   {
+    "w": "mortgage",
+    "start": 4.137,
+    "end": 4.593
+   },
+   {
+    "w": "You're",
+    "start": 4.942,
+    "end": 5.158
+   },
+   {
+    "w": "free",
+    "start": 5.17,
+    "end": 5.555
+   },
+   {
+    "w": "right",
+    "start": 5.987,
+    "end": 6.216
+   }
+  ]
+ },
+ {
+  "id": "s2",
+  "file": "s2.mp3",
+  "duration": 6.07,
+  "words": [
+   {
+    "w": "Not",
+    "start": 0.1,
+    "end": 0.352
+   },
+   {
+    "w": "quite",
+    "start": 0.364,
+    "end": 0.737
+   },
+   {
+    "w": "You",
+    "start": 1.084,
+    "end": 1.264
+   },
+   {
+    "w": "still",
+    "start": 1.276,
+    "end": 1.528
+   },
+   {
+    "w": "owe",
+    "start": 1.54,
+    "end": 1.6
+   },
+   {
+    "w": "about",
+    "start": 1.613,
+    "end": 1.841
+   },
+   {
+    "w": "six",
+    "start": 1.853,
+    "end": 2.129
+   },
+   {
+    "w": "hundred",
+    "start": 2.141,
+    "end": 2.418
+   },
+   {
+    "w": "eighty-three",
+    "start": 2.454,
+    "end": 2.838
+   },
+   {
+    "w": "dollars",
+    "start": 2.85,
+    "end": 3.355
+   },
+   {
+    "w": "every",
+    "start": 3.596,
+    "end": 3.8
+   },
+   {
+    "w": "single",
+    "start": 3.812,
+    "end": 4.112
+   },
+   {
+    "w": "month",
+    "start": 4.125,
+    "end": 4.437
+   },
+   {
+    "w": "for",
+    "start": 4.701,
+    "end": 4.822
+   },
+   {
+    "w": "as",
+    "start": 4.834,
+    "end": 4.93
+   },
+   {
+    "w": "long",
+    "start": 4.942,
+    "end": 5.182
+   },
+   {
+    "w": "as",
+    "start": 5.194,
+    "end": 5.266
+   },
+   {
+    "w": "you",
+    "start": 5.278,
+    "end": 5.387
+   },
+   {
+    "w": "own",
+    "start": 5.399,
+    "end": 5.579
+   },
+   {
+    "w": "it",
+    "start": 5.603,
+    "end": 5.723
+   }
+  ]
+ },
+ {
+  "id": "s3",
+  "file": "s3.mp3",
+  "duration": 8.62,
+  "words": [
+   {
+    "w": "About",
+    "start": 0.1,
+    "end": 0.437
+   },
+   {
+    "w": "three",
+    "start": 0.449,
+    "end": 0.665
+   },
+   {
+    "w": "hundred",
+    "start": 0.677,
+    "end": 1.025
+   },
+   {
+    "w": "is",
+    "start": 1.098,
+    "end": 1.206
+   },
+   {
+    "w": "property",
+    "start": 1.218,
+    "end": 1.675
+   },
+   {
+    "w": "tax",
+    "start": 1.687,
+    "end": 2.179
+   },
+   {
+    "w": "About",
+    "start": 2.526,
+    "end": 2.874
+   },
+   {
+    "w": "three",
+    "start": 2.887,
+    "end": 3.139
+   },
+   {
+    "w": "hundred",
+    "start": 3.151,
+    "end": 3.475
+   },
+   {
+    "w": "eighty",
+    "start": 3.499,
+    "end": 3.776
+   },
+   {
+    "w": "is",
+    "start": 3.788,
+    "end": 3.884
+   },
+   {
+    "w": "insurance",
+    "start": 3.896,
+    "end": 4.569
+   },
+   {
+    "w": "because",
+    "start": 4.726,
+    "end": 5.038
+   },
+   {
+    "w": "this",
+    "start": 5.05,
+    "end": 5.206
+   },
+   {
+    "w": "is",
+    "start": 5.218,
+    "end": 5.326
+   },
+   {
+    "w": "hurricane",
+    "start": 5.338,
+    "end": 5.915
+   },
+   {
+    "w": "country",
+    "start": 5.927,
+    "end": 6.396
+   },
+   {
+    "w": "And",
+    "start": 6.745,
+    "end": 6.937
+   },
+   {
+    "w": "flood",
+    "start": 6.949,
+    "end": 7.237
+   },
+   {
+    "w": "insurance",
+    "start": 7.25,
+    "end": 7.682
+   },
+   {
+    "w": "is",
+    "start": 7.694,
+    "end": 7.826
+   },
+   {
+    "w": "extra",
+    "start": 7.838,
+    "end": 8.271
+   }
+  ]
+ },
+ {
+  "id": "s4",
+  "file": "s4.mp3",
+  "duration": 8.83,
+  "words": [
+   {
+    "w": "That's",
+    "start": 0.1,
+    "end": 0.328
+   },
+   {
+    "w": "around",
+    "start": 0.34,
+    "end": 0.629
+   },
+   {
+    "w": "eighty-two",
+    "start": 0.677,
+    "end": 1.074
+   },
+   {
+    "w": "hundred",
+    "start": 1.086,
+    "end": 1.35
+   },
+   {
+    "w": "dollars",
+    "start": 1.362,
+    "end": 1.687
+   },
+   {
+    "w": "a",
+    "start": 1.699,
+    "end": 1.735
+   },
+   {
+    "w": "year",
+    "start": 1.747,
+    "end": 2.119
+   },
+   {
+    "w": "on",
+    "start": 2.396,
+    "end": 2.456
+   },
+   {
+    "w": "a",
+    "start": 2.468,
+    "end": 2.492
+   },
+   {
+    "w": "house",
+    "start": 2.504,
+    "end": 2.804
+   },
+   {
+    "w": "you",
+    "start": 2.816,
+    "end": 2.912
+   },
+   {
+    "w": "already",
+    "start": 2.925,
+    "end": 3.345
+   },
+   {
+    "w": "own",
+    "start": 3.357,
+    "end": 3.622
+   },
+   {
+    "w": "So",
+    "start": 3.968,
+    "end": 4.209
+   },
+   {
+    "w": "in",
+    "start": 4.221,
+    "end": 4.317
+   },
+   {
+    "w": "Texas",
+    "start": 4.329,
+    "end": 4.882
+   },
+   {
+    "w": "file",
+    "start": 4.966,
+    "end": 5.206
+   },
+   {
+    "w": "your",
+    "start": 5.218,
+    "end": 5.326
+   },
+   {
+    "w": "homestead",
+    "start": 5.338,
+    "end": 5.747
+   },
+   {
+    "w": "exemption",
+    "start": 5.759,
+    "end": 6.24
+   },
+   {
+    "w": "It's",
+    "start": 6.588,
+    "end": 6.805
+   },
+   {
+    "w": "free",
+    "start": 6.817,
+    "end": 7.177
+   },
+   {
+    "w": "and",
+    "start": 7.43,
+    "end": 7.526
+   },
+   {
+    "w": "it",
+    "start": 7.538,
+    "end": 7.61
+   },
+   {
+    "w": "cuts",
+    "start": 7.622,
+    "end": 7.85
+   },
+   {
+    "w": "your",
+    "start": 7.862,
+    "end": 7.947
+   },
+   {
+    "w": "tax",
+    "start": 7.959,
+    "end": 8.475
+   }
+  ]
+ },
+ {
+  "id": "s5",
+  "file": "s5.mp3",
+  "duration": 2.83,
+  "words": [
+   {
+    "w": "What's",
+    "start": 0.1,
+    "end": 0.316
+   },
+   {
+    "w": "your",
+    "start": 0.328,
+    "end": 0.412
+   },
+   {
+    "w": "hidden",
+    "start": 0.424,
+    "end": 0.653
+   },
+   {
+    "w": "bill",
+    "start": 0.665,
+    "end": 0.941
+   },
+   {
+    "w": "Tell",
+    "start": 1.288,
+    "end": 1.48
+   },
+   {
+    "w": "me",
+    "start": 1.492,
+    "end": 1.54
+   },
+   {
+    "w": "your",
+    "start": 1.552,
+    "end": 1.661
+   },
+   {
+    "w": "city",
+    "start": 1.673,
+    "end": 1.985
+   },
+   {
+    "w": "and",
+    "start": 1.997,
+    "end": 2.069
+   },
+   {
+    "w": "state",
+    "start": 2.081,
+    "end": 2.478
+   }
+  ]
+ }
+]

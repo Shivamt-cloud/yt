@@ -1,0 +1,487 @@
+[
+ {
+  "id": "s1",
+  "file": "s1.mp3",
+  "duration": 5.71,
+  "words": [
+   {
+    "w": "Charlotte, North Carolina",
+    "start": 0.1,
+    "end": 1.663
+   },
+   {
+    "w": "How",
+    "start": 2.009,
+    "end": 2.189
+   },
+   {
+    "w": "much",
+    "start": 2.201,
+    "end": 2.394
+   },
+   {
+    "w": "do",
+    "start": 2.406,
+    "end": 2.466
+   },
+   {
+    "w": "you",
+    "start": 2.478,
+    "end": 2.562
+   },
+   {
+    "w": "have",
+    "start": 2.574,
+    "end": 2.766
+   },
+   {
+    "w": "to",
+    "start": 2.778,
+    "end": 2.862
+   },
+   {
+    "w": "earn",
+    "start": 2.874,
+    "end": 3.067
+   },
+   {
+    "w": "to",
+    "start": 3.079,
+    "end": 3.151
+   },
+   {
+    "w": "buy",
+    "start": 3.163,
+    "end": 3.307
+   },
+   {
+    "w": "a",
+    "start": 3.319,
+    "end": 3.379
+   },
+   {
+    "w": "typical",
+    "start": 3.391,
+    "end": 3.752
+   },
+   {
+    "w": "home",
+    "start": 3.764,
+    "end": 4.016
+   },
+   {
+    "w": "here",
+    "start": 4.028,
+    "end": 4.293
+   },
+   {
+    "w": "Take",
+    "start": 4.641,
+    "end": 4.87
+   },
+   {
+    "w": "a",
+    "start": 4.882,
+    "end": 4.918
+   },
+   {
+    "w": "guess",
+    "start": 4.93,
+    "end": 5.35
+   }
+  ]
+ },
+ {
+  "id": "s2",
+  "file": "s2.mp3",
+  "duration": 7.3,
+  "words": [
+   {
+    "w": "The",
+    "start": 0.1,
+    "end": 0.268
+   },
+   {
+    "w": "home",
+    "start": 0.28,
+    "end": 0.533
+   },
+   {
+    "w": "is",
+    "start": 0.557,
+    "end": 0.665
+   },
+   {
+    "w": "about",
+    "start": 0.677,
+    "end": 0.905
+   },
+   {
+    "w": "three",
+    "start": 0.917,
+    "end": 1.194
+   },
+   {
+    "w": "hundred",
+    "start": 1.206,
+    "end": 1.53
+   },
+   {
+    "w": "eighty-three",
+    "start": 1.566,
+    "end": 1.987
+   },
+   {
+    "w": "thousand",
+    "start": 1.999,
+    "end": 2.384
+   },
+   {
+    "w": "dollars",
+    "start": 2.396,
+    "end": 2.852
+   },
+   {
+    "w": "With",
+    "start": 3.199,
+    "end": 3.391
+   },
+   {
+    "w": "twenty",
+    "start": 3.403,
+    "end": 3.656
+   },
+   {
+    "w": "percent",
+    "start": 3.668,
+    "end": 4.052
+   },
+   {
+    "w": "down",
+    "start": 4.064,
+    "end": 4.377
+   },
+   {
+    "w": "the",
+    "start": 4.497,
+    "end": 4.581
+   },
+   {
+    "w": "full",
+    "start": 4.593,
+    "end": 4.846
+   },
+   {
+    "w": "payment",
+    "start": 4.858,
+    "end": 5.266
+   },
+   {
+    "w": "is",
+    "start": 5.29,
+    "end": 5.387
+   },
+   {
+    "w": "around",
+    "start": 5.399,
+    "end": 5.687
+   },
+   {
+    "w": "twenty-four",
+    "start": 5.699,
+    "end": 6.228
+   },
+   {
+    "w": "hundred",
+    "start": 6.24,
+    "end": 6.48
+   },
+   {
+    "w": "a",
+    "start": 6.492,
+    "end": 6.516
+   },
+   {
+    "w": "month",
+    "start": 6.528,
+    "end": 6.937
+   }
+  ]
+ },
+ {
+  "id": "s3",
+  "file": "s3.mp3",
+  "duration": 6.24,
+  "words": [
+   {
+    "w": "A",
+    "start": 0.1,
+    "end": 0.268
+   },
+   {
+    "w": "common",
+    "start": 0.28,
+    "end": 0.617
+   },
+   {
+    "w": "rule",
+    "start": 0.629,
+    "end": 0.833
+   },
+   {
+    "w": "says",
+    "start": 0.845,
+    "end": 1.074
+   },
+   {
+    "w": "keep",
+    "start": 1.086,
+    "end": 1.302
+   },
+   {
+    "w": "that",
+    "start": 1.314,
+    "end": 1.446
+   },
+   {
+    "w": "under",
+    "start": 1.458,
+    "end": 1.674
+   },
+   {
+    "w": "twenty-eight",
+    "start": 1.687,
+    "end": 2.071
+   },
+   {
+    "w": "percent",
+    "start": 2.083,
+    "end": 2.42
+   },
+   {
+    "w": "of",
+    "start": 2.432,
+    "end": 2.492
+   },
+   {
+    "w": "your",
+    "start": 2.504,
+    "end": 2.636
+   },
+   {
+    "w": "income",
+    "start": 2.648,
+    "end": 3.057
+   },
+   {
+    "w": "So",
+    "start": 3.403,
+    "end": 3.62
+   },
+   {
+    "w": "you",
+    "start": 3.632,
+    "end": 3.728
+   },
+   {
+    "w": "need",
+    "start": 3.74,
+    "end": 3.872
+   },
+   {
+    "w": "about",
+    "start": 3.884,
+    "end": 4.052
+   },
+   {
+    "w": "a",
+    "start": 4.064,
+    "end": 4.1
+   },
+   {
+    "w": "hundred",
+    "start": 4.112,
+    "end": 4.449
+   },
+   {
+    "w": "four",
+    "start": 4.461,
+    "end": 4.749
+   },
+   {
+    "w": "thousand",
+    "start": 4.762,
+    "end": 5.134
+   },
+   {
+    "w": "dollars",
+    "start": 5.146,
+    "end": 5.471
+   },
+   {
+    "w": "a",
+    "start": 5.483,
+    "end": 5.519
+   },
+   {
+    "w": "year",
+    "start": 5.531,
+    "end": 5.879
+   }
+  ]
+ },
+ {
+  "id": "s4",
+  "file": "s4.mp3",
+  "duration": 5.78,
+  "words": [
+   {
+    "w": "The",
+    "start": 0.1,
+    "end": 0.28
+   },
+   {
+    "w": "typical",
+    "start": 0.292,
+    "end": 0.677
+   },
+   {
+    "w": "household",
+    "start": 0.689,
+    "end": 1.122
+   },
+   {
+    "w": "in",
+    "start": 1.134,
+    "end": 1.194
+   },
+   {
+    "w": "Charlotte",
+    "start": 1.206,
+    "end": 1.614
+   },
+   {
+    "w": "makes",
+    "start": 1.638,
+    "end": 1.843
+   },
+   {
+    "w": "about",
+    "start": 1.855,
+    "end": 2.095
+   },
+   {
+    "w": "eighty-six",
+    "start": 2.155,
+    "end": 2.672
+   },
+   {
+    "w": "thousand",
+    "start": 2.684,
+    "end": 3.117
+   },
+   {
+    "w": "That's",
+    "start": 3.463,
+    "end": 3.692
+   },
+   {
+    "w": "around",
+    "start": 3.704,
+    "end": 3.968
+   },
+   {
+    "w": "eighteen",
+    "start": 4.004,
+    "end": 4.401
+   },
+   {
+    "w": "thousand",
+    "start": 4.413,
+    "end": 4.798
+   },
+   {
+    "w": "dollars",
+    "start": 4.81,
+    "end": 5.098
+   },
+   {
+    "w": "short",
+    "start": 5.11,
+    "end": 5.435
+   }
+  ]
+ },
+ {
+  "id": "s5",
+  "file": "s5.mp3",
+  "duration": 3.1,
+  "words": [
+   {
+    "w": "Could",
+    "start": 0.1,
+    "end": 0.304
+   },
+   {
+    "w": "you",
+    "start": 0.316,
+    "end": 0.364
+   },
+   {
+    "w": "buy",
+    "start": 0.376,
+    "end": 0.521
+   },
+   {
+    "w": "in",
+    "start": 0.533,
+    "end": 0.593
+   },
+   {
+    "w": "your",
+    "start": 0.605,
+    "end": 0.701
+   },
+   {
+    "w": "city",
+    "start": 0.713,
+    "end": 0.905
+   },
+   {
+    "w": "today",
+    "start": 0.917,
+    "end": 1.206
+   },
+   {
+    "w": "Tell",
+    "start": 1.552,
+    "end": 1.745
+   },
+   {
+    "w": "me",
+    "start": 1.757,
+    "end": 1.805
+   },
+   {
+    "w": "your",
+    "start": 1.817,
+    "end": 1.925
+   },
+   {
+    "w": "city",
+    "start": 1.937,
+    "end": 2.25
+   },
+   {
+    "w": "and",
+    "start": 2.262,
+    "end": 2.334
+   },
+   {
+    "w": "state",
+    "start": 2.346,
+    "end": 2.742
+   }
+  ]
+ }
+]

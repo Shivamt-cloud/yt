@@ -66,8 +66,8 @@ def kw(scene, token, n=1):
     raise KeyError(f"{token!r} #{n} not in scene {scene['id']}")
 
 
-def captions(scenes, max_words, top, font_px):
-    """Caption chunks as timed clips plus per-word highlight JS."""
+def captions(scenes, max_words, top, font_px, max_chars=999):
+    """Caption chunks as timed clips plus per-word highlight JS. max_chars keeps long words on one line."""
     html, js, idx = [], [], 0
     for s in scenes:
         chunk = []
@@ -76,7 +76,8 @@ def captions(scenes, max_words, top, font_px):
             chunk.append(w)
             pause = i + 1 < len(words) and words[i + 1]["abs"] - w["absend"] > 0.16
             end_sent = pause and len(chunk) >= 2
-            if len(chunk) >= max_words or end_sent or i == len(words) - 1:
+            too_long = i + 1 < len(words) and len(" ".join(c["w"] for c in chunk + [words[i + 1]])) > max_chars
+            if len(chunk) >= max_words or too_long or end_sent or i == len(words) - 1:
                 st = chunk[0]["abs"]
                 nxt = words[i + 1]["abs"] if i + 1 < len(words) else chunk[-1]["absend"] + 0.25
                 dur = round(max(nxt - st, 0.2), 3)

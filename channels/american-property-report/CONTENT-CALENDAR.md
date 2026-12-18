@@ -28,23 +28,30 @@ Status key: ✅ ready · 🛠 to make · 📊 review
 | Tue Dec 29 | **LONG** | The Housing Market Is FROZEN. Here's Who Wins in 2027 | "Home sales just hit their lowest level since 2010." | ✅ posted early, Dec 17 |
 | Tue Dec 29 | **LONG** | Las Vegas, NV vs Chicago, IL: $73,000 Apart, SAME House Payment?! (8 cities ranked) | "Las Vegas, Nevada. Chicago, Illinois." | ✅ |
 | Wed Dec 30 | Short | Why Nobody Is Selling Their House (49% Have a Mortgage Under 4%) | "Half of homeowners would pay $689 more a month to move." | ✅ posted early, Dec 17 |
+| Wed Dec 30 | Short | City series: Oklahoma City, OK | "$42 of every $100 never touches your loan." | ✅ `05-city-shorts/1` |
+| Fri Jan 1 | Short | City series: Las Vegas, NV | "Homes got $12,000 cheaper. Jackpot, right?" | ✅ `05-city-shorts/2` |
 | Sat Jan 2 | Short | The Housing Market Is FROZEN 🥶 Who Wins in 2027? | | ✅ |
 | Sun Jan 3 | 📊 + Production | Check Video 1 at 12 days: CTR, retention, top comments · Make Video 4 | | 📊 |
 
 ## Week 3 · Jan 4–10
 | Date (ET) | Type | Title / topic | Hook | Status |
 |---|---|---|---|---|
+| Mon Jan 4 | Short | City series: Chicago, IL | "Values dropped in 21 of 35 cities. Chicago went the other way." | ✅ `05-city-shorts/3` |
 | Tue Jan 5 | **LONG** | Should You Wait for Mortgage Rates to Drop? (The Math Says No) | "Everyone's waiting for 6%. Here's what waiting a year actually costs you." | 🛠 |
+| Wed Jan 6 | Short | City series: Houston, TX | "You just paid off your house. You're free, right?" | ✅ `05-city-shorts/4` |
 | Thu Jan 7 | Short | Waiting for 6% Rates? Here's What One Year Costs | "Rates might drop. Prices might rise. Do the math." | 🛠 |
+| Fri Jan 8 | Short | City series: Denver, CO | "Look up. That ice is inside your house payment." | ✅ `05-city-shorts/5` |
 | Sat Jan 9 | Short | This State Pays $8,471 a Year for Home Insurance | "In Florida, insurance alone is $700 a month." | 🛠 cut from Video 1 |
 | Sun Jan 10 | Production | Make Video 5 (rent vs buy) | | 🛠 |
 
 ## Week 4 · Jan 11–17
 | Date (ET) | Type | Title / topic | Hook | Status |
 |---|---|---|---|---|
+| Mon Jan 11 | Short | City series: Phoenix, AZ | "$61,000 more than Chicago, but $12 less a month." | ✅ `05-city-shorts/6` |
 | Tue Jan 12 | **LONG** | Rent vs. Buy in 2027: The Real Math Nobody Shows You | "Renting isn't throwing money away. Sometimes it's the smarter move." | 🛠 |
+| Wed Jan 13 | Short | City series: Charlotte, NC | "How much do you have to earn to buy here?" | ✅ `05-city-shorts/7` |
 | Thu Jan 14 | Short | Rent vs. Buy in 30 Seconds | "Here's the one number that decides it." | 🛠 |
-| Sat Jan 16 | Short | City series #2: the city viewers pick (Phoenix, Tampa, Dallas or Charlotte) | a surprising local number | 🛠 needs city data |
+| Sat Jan 16 | Short | City series: Austin, TX vs Denver, CO | "$26,000 cheaper. $160 more a month." | ✅ `05-city-shorts/8` |
 | Sun Jan 17 | 📊 + Production | Check Video 2 at 19 days · Make Video 6 | | 📊 |
 
 ## Week 5 · Jan 18–19
@@ -55,7 +62,7 @@ Status key: ✅ ready · 🛠 to make · 📊 review
 ---
 
 ## Next after this calendar
-- **City series Shorts:** Phoenix, Miami, Dallas, Atlanta, Charlotte, Tampa (one a week, each researched with current local data).
+- **City series Shorts:** the city viewers ask for most, then Miami, Dallas, Atlanta, Tampa (one a week, each researched with current local data).
 - **Monthly "market report":** when NAR releases December data (late January), make "Home prices just did ___", the same style as Video 2.
 - **Every Thursday:** Freddie Mac publishes the weekly mortgage rate. Use the latest number in any video made that week.
 
