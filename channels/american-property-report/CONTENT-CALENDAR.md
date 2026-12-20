@@ -19,7 +19,7 @@ Status key: ✅ ready · 🛠 to make · 📊 review
 |---|---|---|---|---|
 | Sat Dec 19 | Short | City series #1: Austin, TX (moved up from Jan 16 to reach U.S. viewers) | "Austin homes just got $41,000 cheaper. So why did the payment go up?" | ✅ |
 | Tue Dec 22 | **LONG** | The REAL Cost of Buying a $410K Home in 2026 (It's Not $2,507) | "Your lender says $2,507. The real number is over $3,500." | ✅ scheduled (Wed Dec 23, 12:30 AM IST); custom thumbnail after verification |
-| Sat Dec 26 | Short | Your Lender Says $2,507/mo. It's Actually $3,518 😳 | same | ✅ ready, not uploaded yet (Sat Dec 26, 8:30 PM IST) |
+| Sat Dec 26 | Short | Your Lender Says $2,507/mo. It's Actually $3,518 😳 | same | ✅ remade with a money-pit picture opening; private draft 4y4YVtSbvy4, not scheduled yet (planned Sat Dec 26, 8:30 PM IST). Old draft epZg1qSZCFs not used |
 | Sun Dec 27 | Production | Make Video 3 (rates) + Shorts | | 🛠 |
 
 ## Week 2 · Dec 28 – Jan 3

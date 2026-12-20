@@ -2,7 +2,9 @@
 
 Files in this folder:
 - `real-cost-of-buying-a-home-2026.mp4`: long video, 1920×1080, about 3:17
-- `short-real-house-payment.mp4`: YouTube Short, 1080×1920, about 32 s
+- `short-410k-money-pit.mp4`: **new Short (use this one)**, 1080×1920, 37 s, opens on the cover picture
+- `thumbnail-long-NEW.jpg`, `thumbnail-short-NEW.jpg`: **new house-over-a-money-pit pictures (use these)**
+- `short-real-house-payment.mp4`: old Short, 1080×1920, about 32 s
 - `thumbnail-long-A.jpg`: long-video thumbnail A ("The real cost of a $410K home")
 - `thumbnail-long-B.jpg`: long-video thumbnail B ("+$1,011 every month")
 - `thumbnail-short.jpg`: Short cover, 1080×1920

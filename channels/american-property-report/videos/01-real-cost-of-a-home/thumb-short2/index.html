@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=1080, height=1920" />
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;800;900&family=Inter:wght@400;600;800&display=block" rel="stylesheet">
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+<style>
+:root{--navy:#0A1F44;--navy2:#0F2C5C;--red:#D7263D;--white:#FFFFFF;--gold:#FFC857;--mute:#9FB3D1;--green:#3DDC97}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{margin:0;width:1080px;height:1920px;overflow:hidden;background:var(--navy)}
+#root{position:relative;width:100%;height:100%;font-family:'Inter',sans-serif;color:var(--white);overflow:hidden;
+  background:radial-gradient(ellipse at 30% 20%, #16397A 0%, var(--navy) 55%, #06142E 100%)}
+.clip{position:absolute;inset:0}
+.grid{position:absolute;inset:-200px;opacity:.10;
+  background-image:linear-gradient(#ffffff 1px,transparent 1px),linear-gradient(90deg,#ffffff 1px,transparent 1px);background-size:80px 80px}
+.stripe{position:absolute;left:0;right:0;top:0;height:14px;display:flex}
+.stripe i{flex:1}
+.brand{position:absolute;font-family:'Montserrat';font-weight:800;letter-spacing:.08em;color:var(--mute);text-transform:uppercase}
+.brand b{color:var(--red)}
+.h{font-family:'Montserrat';font-weight:900;letter-spacing:-.02em;line-height:1.02}
+.tag{display:inline-block;background:var(--red);color:#fff;font-family:'Montserrat';font-weight:800;border-radius:10px;text-transform:uppercase;letter-spacing:.04em}
+.card{background:rgba(255,255,255,.06);border:2px solid rgba(255,255,255,.12);border-radius:28px}
+.money{font-family:'Montserrat';font-weight:900;color:var(--gold);font-variant-numeric:tabular-nums}
+.plus{color:var(--green)}
+.cap{position:absolute;left:0;right:0;text-align:center;font-family:'Montserrat';font-weight:800;color:rgba(255,255,255,.55)}
+.cap span{display:inline-block;margin:0 .14em}
+.bar{position:absolute;left:0;top:0;bottom:0;border-radius:12px}
+#grid,.stripe{display:none}#root{background:#020818}.ab{position:absolute}.full{position:absolute;inset:0}
+.f{font-family:Montserrat;font-weight:900;line-height:1;text-align:center;left:0;right:0;white-space:nowrap;letter-spacing:-.03em}
+.o{paint-order:stroke fill;-webkit-text-stroke:24px #060B1E;filter:drop-shadow(0 14px 22px rgba(0,0,0,.8))}
+.sign{display:inline-block;background:#0B6B45;border:8px solid #fff;border-radius:26px;box-shadow:0 0 0 8px #0B6B45,0 18px 40px rgba(0,0,0,.7);padding:14px 38px 16px;color:#fff;letter-spacing:0}
+.stamp{display:inline-block;background:#E01630;border:11px solid #fff;border-radius:26px;padding:18px 42px;color:#fff;box-shadow:0 24px 60px rgba(0,0,0,.75);transform:rotate(-5deg)}
+.x{position:absolute;left:-4%;width:108%;top:44%;height:20px;border-radius:10px;background:#FF2B3F;transform:rotate(-7deg);box-shadow:0 0 0 5px #060B1E}
+.pic{background:url(assets/bg.png) center/cover;filter:saturate(1.2) contrast(1.08)}
+.row{position:absolute;left:90px;width:900px;height:150px;border-radius:30px;background:rgba(6,11,30,.86);border:4px solid #FF7A3D;display:flex;align-items:center;justify-content:space-between;padding:0 46px;font-family:Montserrat;font-weight:900;font-size:60px;box-shadow:0 16px 40px rgba(0,0,0,.6)}
+.row b{color:#FFD21F;font-size:88px}
+.bill{position:absolute;width:96px;height:38px;background:url(assets/bill.png) center/100% 100%;left:0;top:0}
+.cap{text-shadow:0 4px 16px rgba(5,10,35,.95),0 0 4px rgba(5,10,35,.9);color:rgba(255,255,255,.9)!important}
+.note{left:40px;right:40px;top:1850px;text-align:center;font-size:25px;font-weight:600;color:#C9D6EA;text-shadow:0 2px 8px #000}</style>
+</head>
+<body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="1" data-width="1080" data-height="1920">
+<div class="grid" id="grid"></div>
+<div class="stripe"><i style="background:#D7263D"></i><i style="background:#fff"></i><i style="background:#D7263D"></i><i style="background:#fff"></i><i style="background:#2B59C3"></i></div>
+<div class="clip" id="cv" data-start="0" data-duration="1"><div class="full pic"></div><div class="full" style="background:linear-gradient(rgba(2,8,24,.7),rgba(2,8,24,.3) 38%,rgba(2,8,24,0) 46%,rgba(2,8,24,0) 72%,rgba(2,8,24,.75))"></div><div class="ab f" style="top:185px"><span class="sign" style="font-size:62px">TYPICAL $410K U.S. HOME</span></div>
+<div class="ab f" id="h1" style="top:345px;font-size:150px;color:#fff"><span style="position:relative;display:inline-block"><span class="o">$2,507</span><i class="x"></i></span></div>
+<div class="ab f o" id="h2" style="top:500px;font-size:265px;letter-spacing:-.03em;color:#FFD21F">$3,518</div>
+<div class="ab f" id="h3" style="top:1225px"><span class="stamp" style="font-size:88px">+$1,011 HIDDEN!</span></div></div>
+</div>
+<script>
+
+const tl = gsap.timeline({ paused: true });
+const $ = s => document.querySelector(s);
+const usd = v => '$' + Math.round(v).toLocaleString('en-US');
+function count(sel, from, to, t, dur, fmt){ fmt = fmt || usd; const el=$(sel); const o={v:from}; el.textContent=fmt(from);
+  tl.to(o,{v:to,duration:dur,ease:'power2.out',onUpdate:()=>{el.textContent=fmt(o.v)}},t); }
+function pop(sel, t, d){ tl.fromTo(sel,{opacity:0,y:40,scale:.96},{opacity:1,y:0,scale:1,duration:d||.5,ease:'back.out(1.6)'},t); }
+function fade(sel, t, d){ tl.fromTo(sel,{opacity:0},{opacity:1,duration:d||.4,ease:'power1.out'},t); }
+function grow(sel, t, w, d){ tl.fromTo(sel,{width:0},{width:w,duration:d||.8,ease:'power3.out'},t); }
+
+tl.fromTo('#grid',{x:0,y:0},{x:-80,y:-80,duration:1,ease:'none'},0);
+
+window.__timelines = window.__timelines || {};
+window.__timelines["main"] = tl;
+tl.seek(0);
+</script>
+</body>
+</html>
