@@ -2,7 +2,7 @@
 Files: `hidden-bill-8-cities.mp4` (3:45, 1920×1080) · `thumbnail-a.jpg` · `thumbnail-b.jpg`
 
 ## When to post
-**Tue, Dec 29, 2:00 PM ET = Wed, Dec 30, 12:30 AM IST.** Schedule it in YouTube Studio.
+**Tue, Dec 29, 2:00 PM ET = Wed, Dec 30, 12:30 AM IST.** Scheduled Dec 20 as a new HD upload (WtQ7v1A0Gxs), AI use: Yes, not a Premiere.
 
 ## Title (pick one; city and state come first)
 ```
@@ -13,7 +13,7 @@ Oklahoma City, OK Homes Cost $202K. The Hidden Bill Is 42% (8 Cities Ranked)
 ```
 
 ## Thumbnail
-**Live since Dec 20:** `thumbnail-NEW.jpg` (built by `../../thumbs-v2/build.py`, picture made with ElevenLabs).
+**To add to the HD upload once YouTube verification is approved:** `thumbnail-NEW.jpg` (built by `../../thumbs-v2/build.py`, picture made with ElevenLabs).
 
 Use **Test & compare** in Studio with both files. A goes with title 1, B with title 2.
 
