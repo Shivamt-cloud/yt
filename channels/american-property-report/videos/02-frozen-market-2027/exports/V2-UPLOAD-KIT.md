@@ -29,7 +29,7 @@ Files:
 - **C.** Should You Buy a House in 2027? The Market Is Frozen (Here's Why)
 
 ### Thumbnail
-**Live since Dec 20:** `v2-thumbnail-long-NEW.jpg` (built by `../../thumbs-v2/build.py`, picture made with ElevenLabs).
+**To upload once the channel verification is approved** (YouTube refused it on Dec 20): `v2-thumbnail-long-NEW.jpg` (built by `../../thumbs-v2/build.py`, picture made with ElevenLabs).
 
 Upload **A** and **B** in **Test & Compare**. If that option isn't available, use **A**.
 
