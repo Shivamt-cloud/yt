@@ -1,0 +1,567 @@
+[
+ {
+  "id": "s1",
+  "file": "s1.mp3",
+  "duration": 8.14,
+  "words": [
+   {
+    "w": "Las",
+    "start": 0.1,
+    "end": 0.463
+   },
+   {
+    "w": "Vegas",
+    "start": 0.475,
+    "end": 0.825
+   },
+   {
+    "w": "versus",
+    "start": 0.838,
+    "end": 1.175
+   },
+   {
+    "w": "Austin, Texas",
+    "start": 1.188,
+    "end": 2.2
+   },
+   {
+    "w": "Both",
+    "start": 2.562,
+    "end": 2.862
+   },
+   {
+    "w": "have",
+    "start": 2.875,
+    "end": 3.062
+   },
+   {
+    "w": "zero",
+    "start": 3.075,
+    "end": 3.413
+   },
+   {
+    "w": "state",
+    "start": 3.425,
+    "end": 3.737
+   },
+   {
+    "w": "income",
+    "start": 3.75,
+    "end": 4.125
+   },
+   {
+    "w": "tax",
+    "start": 4.138,
+    "end": 4.6
+   },
+   {
+    "w": "So",
+    "start": 4.963,
+    "end": 5.225
+   },
+   {
+    "w": "why",
+    "start": 5.237,
+    "end": 5.412
+   },
+   {
+    "w": "is",
+    "start": 5.425,
+    "end": 5.55
+   },
+   {
+    "w": "Austin's",
+    "start": 5.562,
+    "end": 6.025
+   },
+   {
+    "w": "property",
+    "start": 6.037,
+    "end": 6.5
+   },
+   {
+    "w": "tax",
+    "start": 6.513,
+    "end": 6.85
+   },
+   {
+    "w": "four",
+    "start": 6.862,
+    "end": 7.037
+   },
+   {
+    "w": "times",
+    "start": 7.05,
+    "end": 7.375
+   },
+   {
+    "w": "bigger",
+    "start": 7.388,
+    "end": 7.763
+   }
+  ]
+ },
+ {
+  "id": "s2",
+  "file": "s2.mp3",
+  "duration": 7.2,
+  "words": [
+   {
+    "w": "A",
+    "start": 0.1,
+    "end": 0.287
+   },
+   {
+    "w": "typical",
+    "start": 0.3,
+    "end": 0.712
+   },
+   {
+    "w": "Las",
+    "start": 0.725,
+    "end": 1.012
+   },
+   {
+    "w": "Vegas",
+    "start": 1.025,
+    "end": 1.375
+   },
+   {
+    "w": "home",
+    "start": 1.387,
+    "end": 1.675
+   },
+   {
+    "w": "pays",
+    "start": 1.688,
+    "end": 1.95
+   },
+   {
+    "w": "about",
+    "start": 1.962,
+    "end": 2.163
+   },
+   {
+    "w": "a",
+    "start": 2.175,
+    "end": 2.212
+   },
+   {
+    "w": "hundred",
+    "start": 2.225,
+    "end": 2.638
+   },
+   {
+    "w": "sixty-six",
+    "start": 2.65,
+    "end": 3.337
+   },
+   {
+    "w": "dollars",
+    "start": 3.35,
+    "end": 3.738
+   },
+   {
+    "w": "a",
+    "start": 3.763,
+    "end": 3.8
+   },
+   {
+    "w": "month",
+    "start": 3.812,
+    "end": 4.237
+   },
+   {
+    "w": "In",
+    "start": 4.6,
+    "end": 4.775
+   },
+   {
+    "w": "Austin",
+    "start": 4.787,
+    "end": 5.212
+   },
+   {
+    "w": "Six",
+    "start": 5.575,
+    "end": 5.95
+   },
+   {
+    "w": "hundred",
+    "start": 5.963,
+    "end": 6.225
+   },
+   {
+    "w": "fifty-eight",
+    "start": 6.237,
+    "end": 6.825
+   }
+  ]
+ },
+ {
+  "id": "s3",
+  "file": "s3.mp3",
+  "duration": 8.62,
+  "words": [
+   {
+    "w": "Here's",
+    "start": 0.1,
+    "end": 0.375
+   },
+   {
+    "w": "the",
+    "start": 0.388,
+    "end": 0.463
+   },
+   {
+    "w": "trick",
+    "start": 0.475,
+    "end": 0.85
+   },
+   {
+    "w": "In",
+    "start": 1.212,
+    "end": 1.387
+   },
+   {
+    "w": "Nevada",
+    "start": 1.4,
+    "end": 1.862
+   },
+   {
+    "w": "casinos",
+    "start": 1.988,
+    "end": 2.587
+   },
+   {
+    "w": "and",
+    "start": 2.6,
+    "end": 2.675
+   },
+   {
+    "w": "shoppers",
+    "start": 2.688,
+    "end": 3.188
+   },
+   {
+    "w": "help",
+    "start": 3.2,
+    "end": 3.438
+   },
+   {
+    "w": "pay",
+    "start": 3.45,
+    "end": 3.625
+   },
+   {
+    "w": "the",
+    "start": 3.638,
+    "end": 3.713
+   },
+   {
+    "w": "state's",
+    "start": 3.725,
+    "end": 4.075
+   },
+   {
+    "w": "bills",
+    "start": 4.088,
+    "end": 4.488
+   },
+   {
+    "w": "And",
+    "start": 4.85,
+    "end": 5.037
+   },
+   {
+    "w": "the",
+    "start": 5.05,
+    "end": 5.125
+   },
+   {
+    "w": "tax",
+    "start": 5.138,
+    "end": 5.463
+   },
+   {
+    "w": "bill",
+    "start": 5.475,
+    "end": 5.662
+   },
+   {
+    "w": "on",
+    "start": 5.675,
+    "end": 5.763
+   },
+   {
+    "w": "your",
+    "start": 5.775,
+    "end": 5.925
+   },
+   {
+    "w": "own",
+    "start": 5.938,
+    "end": 6.125
+   },
+   {
+    "w": "home",
+    "start": 6.138,
+    "end": 6.487
+   },
+   {
+    "w": "can",
+    "start": 6.513,
+    "end": 6.675
+   },
+   {
+    "w": "only",
+    "start": 6.688,
+    "end": 6.938
+   },
+   {
+    "w": "go",
+    "start": 6.95,
+    "end": 7.15
+   },
+   {
+    "w": "up",
+    "start": 7.162,
+    "end": 7.262
+   },
+   {
+    "w": "three",
+    "start": 7.275,
+    "end": 7.5
+   },
+   {
+    "w": "percent",
+    "start": 7.513,
+    "end": 7.838
+   },
+   {
+    "w": "a",
+    "start": 7.85,
+    "end": 7.875
+   },
+   {
+    "w": "year",
+    "start": 7.888,
+    "end": 8.238
+   }
+  ]
+ },
+ {
+  "id": "s4",
+  "file": "s4.mp3",
+  "duration": 9.67,
+  "words": [
+   {
+    "w": "But",
+    "start": 0.1,
+    "end": 0.287
+   },
+   {
+    "w": "Vegas",
+    "start": 0.3,
+    "end": 0.675
+   },
+   {
+    "w": "isn't",
+    "start": 0.7,
+    "end": 0.912
+   },
+   {
+    "w": "a",
+    "start": 0.925,
+    "end": 0.963
+   },
+   {
+    "w": "free",
+    "start": 0.975,
+    "end": 1.2
+   },
+   {
+    "w": "win",
+    "start": 1.212,
+    "end": 1.512
+   },
+   {
+    "w": "Homes",
+    "start": 1.875,
+    "end": 2.212
+   },
+   {
+    "w": "got",
+    "start": 2.225,
+    "end": 2.4
+   },
+   {
+    "w": "twelve",
+    "start": 2.413,
+    "end": 2.688
+   },
+   {
+    "w": "thousand",
+    "start": 2.7,
+    "end": 3.075
+   },
+   {
+    "w": "dollars",
+    "start": 3.087,
+    "end": 3.413
+   },
+   {
+    "w": "cheaper",
+    "start": 3.425,
+    "end": 3.787
+   },
+   {
+    "w": "this",
+    "start": 3.8,
+    "end": 3.987
+   },
+   {
+    "w": "year",
+    "start": 4.0,
+    "end": 4.287
+   },
+   {
+    "w": "and",
+    "start": 4.575,
+    "end": 4.625
+   },
+   {
+    "w": "the",
+    "start": 4.638,
+    "end": 4.725
+   },
+   {
+    "w": "loan",
+    "start": 4.737,
+    "end": 5.0
+   },
+   {
+    "w": "payment",
+    "start": 5.013,
+    "end": 5.362
+   },
+   {
+    "w": "still",
+    "start": 5.375,
+    "end": 5.675
+   },
+   {
+    "w": "went",
+    "start": 5.688,
+    "end": 5.812
+   },
+   {
+    "w": "up",
+    "start": 5.825,
+    "end": 5.913
+   },
+   {
+    "w": "a",
+    "start": 5.925,
+    "end": 5.962
+   },
+   {
+    "w": "hundred",
+    "start": 5.975,
+    "end": 6.362
+   },
+   {
+    "w": "forty-six",
+    "start": 6.375,
+    "end": 6.987
+   },
+   {
+    "w": "dollars",
+    "start": 7.0,
+    "end": 7.362
+   },
+   {
+    "w": "a",
+    "start": 7.375,
+    "end": 7.4
+   },
+   {
+    "w": "month",
+    "start": 7.412,
+    "end": 7.812
+   },
+   {
+    "w": "Blame",
+    "start": 8.175,
+    "end": 8.5
+   },
+   {
+    "w": "mortgage",
+    "start": 8.512,
+    "end": 8.875
+   },
+   {
+    "w": "rates",
+    "start": 8.887,
+    "end": 9.3
+   }
+  ]
+ },
+ {
+  "id": "s5",
+  "file": "s5.mp3",
+  "duration": 4.46,
+  "words": [
+   {
+    "w": "So",
+    "start": 0.1,
+    "end": 0.35
+   },
+   {
+    "w": "which",
+    "start": 0.362,
+    "end": 0.512
+   },
+   {
+    "w": "one",
+    "start": 0.525,
+    "end": 0.688
+   },
+   {
+    "w": "wins",
+    "start": 0.7,
+    "end": 1.125
+   },
+   {
+    "w": "Las",
+    "start": 1.488,
+    "end": 1.837
+   },
+   {
+    "w": "Vegas",
+    "start": 1.85,
+    "end": 2.337
+   },
+   {
+    "w": "or",
+    "start": 2.513,
+    "end": 2.663
+   },
+   {
+    "w": "Austin",
+    "start": 2.675,
+    "end": 3.075
+   },
+   {
+    "w": "Vote",
+    "start": 3.438,
+    "end": 3.7
+   },
+   {
+    "w": "below",
+    "start": 3.712,
+    "end": 4.1
+   }
+  ]
+ }
+]

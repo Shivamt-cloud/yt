@@ -9,6 +9,8 @@ C = dict(hou=("HOUSTON", "TEXAS", "$683", 370, "A MONTH", "PAID OFF?!", 1400), o
          lv=("LAS VEGAS", "NEVADA", "$12K", 370, "CHEAPER", "YOU PAY MORE", 1440), chi=("CHICAGO", "ILLINOIS", "+6%", 390, "HOME PRICES", "#1 OF 35 CITIES", 1500),
          den=("DENVER", "COLORADO", "$346", 370, "A MONTH", "HOME INSURANCE", 1460), phx=("PHOENIX", "ARIZONA", "$61K", 370, "PRICIER HOME", "SMALLER PAYMENT", 1500),
          clt=("CHARLOTTE", "NORTH CAROLINA", "$104K", 310, "SALARY NEEDED", "CAN YOU BUY?", 1520), aus=("AUSTIN vs DENVER", "TEXAS vs COLORADO", "$26K", 370, "CHEAPER", "COSTS MORE?!", 1500))
+C["okc-vs"] = ("OKLAHOMA CITY vs LAS VEGAS", "OKLAHOMA vs NEVADA", "HALF", 340, "THE PRICE", "+$482 HIDDEN BILL", 1480)
+C["lv-vs"] = ("LAS VEGAS vs AUSTIN", "NEVADA vs TEXAS", "$0", 390, "INCOME TAX", "4X PROPERTY TAX", 1480)
 DOWN = dict(clt=345, chi=190)      # move the picture down so the house clears the words (the sky above is mirrored)
 fit = lambda txt, top, wide: min(top, round(wide / (len(txt) * .76)))
 CSS = """.ab{position:absolute}.f{font-family:Montserrat;font-weight:900;line-height:1;text-align:center;left:0;right:0;white-space:nowrap}

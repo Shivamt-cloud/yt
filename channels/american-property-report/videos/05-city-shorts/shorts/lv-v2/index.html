@@ -174,7 +174,7 @@ function count2(sel,from,to,t,dur,fmt){fmt=fmt||usd;const el=$(sel);const o={v:f
 function fly(sel,a,b,t,dur){const el=$(sel);const o={k:0};const put=()=>{const z=Math.exp(Math.log(a[2])*(1-o.k)+Math.log(b[2])*o.k);const q=Math.abs(b[2]-a[2])<1e-6?o.k:(1/a[2]-1/z)/(1/a[2]-1/b[2]);const x=a[0]+(b[0]-a[0])*q,y=a[1]+(b[1]-a[1])*q;const cy=a[3]+(b[3]-a[3])*o.k;el.setAttribute('transform',`translate(540,${cy}) scale(${z}) translate(${-x},${-y})`)};put();tl.to(o,{k:1,duration:dur,ease:'power2.inOut',onUpdate:put},t);}
 tl.fromTo('#ctwh',{rotation:0,svgOrigin:'880 560'},{rotation:518,duration:37.03,ease:'none'},0.00);tl.fromTo('.ctbl',{opacity:.25},{opacity:1,duration:.4,yoyo:true,repeat:92,stagger:{each:.05,repeat:92,yoyo:true}},0.00);
 tl.to('#hook',{opacity:0,duration:.2},6.79);
-gsap.set('#dim',{opacity:0.35});gsap.set('#sign',{scale:.8});tl.to('#sign',{scale:.56,duration:.4,ease:'power3.inOut'},6.69);
+gsap.set('#dim',{opacity:0.35});gsap.set('#sign',{scale:0.8});tl.to('#sign',{scale:0.56,duration:.4,ease:'power3.inOut'},6.69);
 tl.fromTo('#hbg',{scale:1.02,transformOrigin:'50% 68%'},{scale:1.24,duration:6.99,ease:'none'},0);tl.fromTo('#h1',{scale:1.16},{scale:1,duration:.3,ease:'power3.out'},0);
 tl.to('#h1',{scale:1.15,duration:.13,yoyo:true,repeat:3},3.97);
 tl.to('#h3',{scale:1.15,duration:.13,yoyo:true,repeat:3},5.55);

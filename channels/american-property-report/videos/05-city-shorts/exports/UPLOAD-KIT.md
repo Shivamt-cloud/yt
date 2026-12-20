@@ -6,8 +6,8 @@ Each Short has its own story, so viewers (and YouTube) don't see eight copies of
 
 | # | File | Post (U.S. Eastern) | Post (India) |
 |---|---|---|---|
-| 1 | `1-oklahoma-city.mp4` | Wed, Dec 30, 7:00 PM | **Thu, Dec 31, 5:30 AM** |
-| 2 | `2-las-vegas.mp4` | Fri, Jan 1, 7:00 PM | **Sat, Jan 2, 5:30 AM** |
+| 1 | `1-oklahoma-city-vs-las-vegas.mp4` | Wed, Dec 30, 7:00 PM | **Thu, Dec 31, 5:30 AM** |
+| 2 | `2-las-vegas-vs-austin.mp4` | Fri, Jan 1, 7:00 PM | **Sat, Jan 2, 5:30 AM** |
 | 3 | `3-chicago.mp4` | Mon, Jan 4, 7:00 PM | **Tue, Jan 5, 5:30 AM** |
 | 4 | `4-houston.mp4` | Wed, Jan 6, 7:00 PM | **Thu, Jan 7, 5:30 AM** |
 | 5 | `5-denver.mp4` | Fri, Jan 8, 7:00 PM | **Sat, Jan 9, 5:30 AM** |
@@ -20,43 +20,48 @@ Each Short has its own story, so viewers (and YouTube) don't see eight copies of
 
 ## New look (Dec 20, 2026)
 - **Covers:** use the `-cover-NEW.jpg` files. Pictures made with ElevenLabs, text added by `covers-v2/build.py`.
-- **Videos:** for Oklahoma City, Las Vegas and Houston, post the `-NEW-opening.mp4` files. The city, the number and the twist show from the first frame, so frame 1 is also the cover.
+- **Videos:** for Oklahoma City, Las Vegas and Houston, post the `-NEW-opening.mp4` files (Oklahoma City and Las Vegas are now replaced by the city-vs-city versions, see sections 1 and 2). The city, the number and the twist show from the first frame, so frame 1 is also the cover.
 - **Why:** the old opening kept only 23.8% of viewers on Austin vs Denver (first 3 hours, 42 shown).
 - The long video is live since Dec 19, so keep the "Full ranking of 8 U.S. cities" line and set it as the **Related video** on every city Short.
 
 ---
 
-## 1. Oklahoma City, Oklahoma
+## 1. Oklahoma City vs Las Vegas
+Files: `1-oklahoma-city-vs-las-vegas.mp4` (or the smaller `-upload.mp4`), cover `1-oklahoma-city-vs-las-vegas-cover.jpg`.
+**Why city vs city:** on Dec 20, Austin vs Denver kept 49% of viewers and Phoenix (vs Chicago) 24%; single-city Charlotte and Denver kept 13%. Small numbers, so an early sign only.
+
 **Title**
 ```
-Oklahoma City, OK: $42 of Every $100 Never Touches Your Loan 🌪️
+Oklahoma City vs Las Vegas: HALF the Price, $482 More in Hidden Bills 🌪️
 ```
 **Description**
 ```
-A typical Oklahoma City home is just $202,191. But insurance (about $558 a month) and property tax (about $218) take 42% of the payment. Get the insurance quote before you fall in love with the house.
+Typical home: Oklahoma City $202,191, Las Vegas $409,479. But property tax and insurance take about $776 a month in Oklahoma City and $294 in Las Vegas. The full payment is still lower in Oklahoma City ($1,868 vs $2,507). Get the insurance quote before you fall in love with the house.
 Full ranking of 8 U.S. cities: see the related video.
 
-Sources: Zillow Home Value Index (Nov 2026), Freddie Mac (7.15%, Dec 17, 2026), Oklahoma County 2025 tax rates, LendingTree 2026 insurance rates. Estimates: 20% down, 30 years. For education only, not financial advice.
-#oklahomacity #homeinsurance #housingmarket
+Sources: Zillow Home Value Index (Nov 2026), Freddie Mac (7.15%, Dec 17, 2026), Oklahoma County 2025 tax rates, U.S. Census ACS 2024, LendingTree 2026 insurance rates. Estimates: 20% down, 30 years. For education only, not financial advice.
+#oklahomacity #lasvegas #homeinsurance
 ```
 **Pinned comment**
-> What do you pay for home insurance, and in which city and state? 👇
+> Oklahoma 🌪️ or Nevada 🎰? Vote and tell me why 👇
 
-## 2. Las Vegas, Nevada
+## 2. Las Vegas vs Austin
+Files: `2-las-vegas-vs-austin.mp4` (or the smaller `-upload.mp4`), cover `2-las-vegas-vs-austin-cover.jpg`.
+
 **Title**
 ```
-Las Vegas, NV Homes Are $12,004 Cheaper. You Still Pay MORE 🎰
+Las Vegas vs Austin, TX: Both $0 Income Tax. One Pays 4X Property Tax 🎰
 ```
 **Description**
 ```
-The typical Las Vegas home went from $421,483 to $409,479 in a year. But rates went from 6.21% to 7.15%, so the loan payment rose $146 a month. The good card: tax and insurance are only about $294 a month.
+Nevada and Texas both have no state income tax. But property tax on a typical home is about $166 a month in Las Vegas and $658 in Austin. Nevada also collects from casinos and sales tax, and caps yearly tax bill increases at 3% on the home you live in. The catch: Las Vegas homes got $12,004 cheaper in a year, yet the loan payment rose $146 a month.
 Full ranking of 8 U.S. cities: see the related video.
 
-Sources: Zillow Home Value Index (Nov 2025, Nov 2026), Freddie Mac (Dec 18, 2025 and Dec 17, 2026), U.S. Census ACS 2024, LendingTree 2026. Estimates: 20% down, 30 years. For education only, not financial advice.
-#lasvegas #mortgagerates #housingmarket
+Sources: Zillow Home Value Index (Nov 2025, Nov 2026), Freddie Mac (6.21% Dec 18, 2025; 7.15% Dec 17, 2026), U.S. Census ACS 2024, 2026 adopted Austin tax rates with homestead exemption, Clark County Assessor (3% tax cap). Estimates: 20% down, 30 years. For education only, not financial advice.
+#lasvegas #austin #propertytax
 ```
 **Pinned comment**
-> Would you buy in Las Vegas now, or wait? 👇
+> Las Vegas 🎰 or Austin 🤠? Vote and tell me why 👇
 
 ## 3. Chicago, Illinois
 **Title**
@@ -165,4 +170,4 @@ Sources: Zillow Home Value Index (Nov 2026), Freddie Mac (7.15%, Dec 17, 2026), 
 Rates change every Thursday. The videos show the date (Dec 17, 2026). If the rate has moved more than about a quarter point by a post date, say so in the pinned comment.
 
 ## Working
-All numbers come from `../../04-hidden-bill-8-cities/` (method and links in its upload kit). `numbers_2026.py` recalculates them and checks every figure spoken in `script.json`. Charlotte household income: Census ACS 2024 table B19013, https://censusreporter.org
+All numbers come from `../../04-hidden-bill-8-cities/` (method and links in its upload kit). `numbers_2026.py` recalculates them and checks every figure spoken in `script.json`. Nevada 3% cap: https://www.clarkcountynv.gov/government/assessor/general_information/tax-abatement. Charlotte household income: Census ACS 2024 table B19013, https://censusreporter.org

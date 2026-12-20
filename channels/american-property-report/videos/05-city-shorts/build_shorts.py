@@ -120,23 +120,30 @@ DIM2 = dict(lv=.35, okc=.15)
 HOOK = dict(hou=("$683", "A MONTH", "PAID OFF?!", ("paid", "six")), lv=("$12K", "CHEAPER", "YOU PAY MORE", ("cheaper", "more")), okc=("$42", "OF EVERY $100", "GONE!", ("forty", "never")))
 
 
+# v3: city vs city (sign, states, number, line, stamp, words to hit on, size of the number)
+VS = dict(okc=("OKLAHOMA CITY vs LAS VEGAS", "Oklahoma vs Nevada", "HALF", "THE PRICE", "+$482 HIDDEN BILL", ("half", "four"), 300),
+          lv=("LAS VEGAS vs AUSTIN", "Nevada vs Texas", "$0", "INCOME TAX", "4X PROPERTY TAX", ("zero", "four"), 350))
+
+
 def cine(s, dim):
     """City, state, number and twist are all readable in frame 0; the picture pushes in and the words hit with the voice."""
     import shutil
-    shutil.copy(HERE / "covers-v2" / s.k / "assets/bg.png", s.root / "assets/bg.png")
-    s.backdrop(); d = s.d; e = s.t("s2"); num, sub, stamp, (w1, w2) = HOOK[s.k]
+    v3 = s.ver == "-v3"
+    shutil.copy(HERE / "covers-v2" / (s.k + "-vs" if v3 else s.k) / "assets/bg.png", s.root / "assets/bg.png")
+    s.backdrop(); d = s.d; e = s.t("s2"); num, sub, stamp, (w1, w2) = VS[s.k][2:6] if v3 else HOOK[s.k]
     fit = lambda txt, top, wide: min(top, round(wide / (len(txt) * .76)))
     sh = "-webkit-text-stroke:{}px #060B1E;paint-order:stroke fill;filter:drop-shadow(0 14px 22px rgba(0,0,0,.75))"
-    up = -215 if s.k == "okc" else 0      # lift the picture so the stamp does not cover the house (ground below is mirrored)
+    up = (-150 if v3 else -215) if s.k == "okc" else 0      # lift the picture so the stamp does not cover the house (ground below is mirrored)
     s.clip("hook", 0, e, f'''<div class="full" style="overflow:hidden;background:#020818"><div class="full" id="hbg">{"".join(f'<div class="ab" style="background:url(assets/bg.png) center/cover;left:0;top:{y}px;width:1080px;height:1920px;transform:scaleY({f});filter:saturate(1.2) contrast(1.08)"></div>' for y, f in ((up + 1919, -1), (up, 1)))}</div><div class="full" style="background:linear-gradient(rgba(2,8,24,.82),rgba(2,8,24,.5) 34%,rgba(2,8,24,0) 48%,rgba(2,8,24,0) 68%,rgba(2,8,24,.72))"></div><div class="full" id="hfl" style="background:#DCEBFF;opacity:0"></div></div>
-<div class="c big" id="h1" style="left:0;right:0;top:470px;font-size:350px;letter-spacing:-.045em;color:#FFD21F;{sh.format(26)}">{num}</div>
+<div class="c big" id="h1" style="left:0;right:0;top:470px;font-size:{VS[s.k][6] if v3 else 350}px;letter-spacing:-.045em;color:#FFD21F;{sh.format(26)}">{num}</div>
 <div class="c big" id="h2" style="left:0;right:0;top:815px;white-space:nowrap;font-size:{fit(sub, 120, 960)}px;color:#fff;{sh.format(18)}">{sub}</div>
 <div class="c" id="h3" style="top:1265px"><span class="big" style="display:inline-block;transform:rotate(-6deg);background:#E01630;border:11px solid #fff;border-radius:26px;padding:18px 42px;font-size:{fit(stamp, 124, 830)}px;color:#fff;white-space:nowrap;box-shadow:0 24px 60px rgba(0,0,0,.75)">{stamp}</span></div>''')
     fs = {"okc": 102, "lv": 140}.get(s.k, 150)
     s.signhtml = f'<div class="n" style="font-size:{fs}px">{d["city"]}</div><div class="s">{d["full"]}</div>'
+    if v3: s.signhtml = f'<div class="n" style="font-size:{fit(VS[s.k][0], 96, 1010)}px;padding:8px 0">{VS[s.k][0]}</div><div class="s" style="font-size:56px">{VS[s.k][1]}</div>'
     s.body.append(f'<div class="clip" id="sgc" data-start="0" data-duration="{s.T}"><div class="sign" id="sign">{s.signhtml}</div></div>')
     a, b = s.kw("s1", w1), s.kw("s1", w2)
-    s.add(f"gsap.set('#dim',{{opacity:{dim}}});gsap.set('#sign',{{scale:.8}});tl.to('#sign',{{scale:.56,duration:.4,ease:'power3.inOut'}},{e - .3:.2f});")
+    s.add(f"gsap.set('#dim',{{opacity:{dim}}});gsap.set('#sign',{{scale:{1 if v3 else .8}}});tl.to('#sign',{{scale:{.7 if v3 else .56},duration:.4,ease:'power3.inOut'}},{e - .3:.2f});")
     s.add(f"tl.fromTo('#hbg',{{scale:1.02,transformOrigin:'50% 68%'}},{{scale:1.24,duration:{e:.2f},ease:'none'}},0);tl.fromTo('#h1',{{scale:1.16}},{{scale:1,duration:.3,ease:'power3.out'}},0);")
     for sel, w in (("#h1", a if s.k != "hou" else b), ("#h3", b if s.k != "hou" else a)):
         s.add(f"tl.to('{sel}',{{scale:1.15,duration:.13,yoyo:true,repeat:3}},{w:.2f});"); s.fx("thud", w)
@@ -145,15 +152,9 @@ def cine(s, dim):
 
 
 # ===================================================== Las Vegas: the slot machine
-def lv(s):
-    d = s.d; old = OLDV["lv"]; p0, p1 = round(pi(old * .8, RATE_OLD)), d["loan"]
-    if s.ver: cine(s, DIM2["lv"])
-    else:
-        s.start(.35)
-        s.scene("s1", f'<div class="c big sh" id="a1" style="top:460px;font-size:88px">Homes got</div><div class="c big sh" id="a2" style="top:560px;font-size:220px;color:{COL["green"]}">$12,004</div><div class="c big sh" id="a3" style="top:800px;font-size:88px">cheaper</div><div class="c" id="a4" style="top:960px"><span class="tag" style="background:{COL["gold"]};color:#3A0A50;font-size:96px;padding:16px 44px;border-radius:24px">Jackpot?</span></div>', frm=s.mapend)
-        s.pop("#a1", s.mapend + .1); s.slam("#a2", s.kw("s1", "twelve") - .2); s.pop("#a3", s.kw("s1", "cheaper")); s.slam("#a4", s.kw("s1", "jackpot") - .1)
+def slot(s, a, b, stops, spin, hw, line, p0, p1):
+    """the machine: price down, rate up, payment up. Runs from scene a to scene b"""
     reels = [("▼", "$12,004", COL["green"], "PRICE"), ("▲", "7.15%", COL["hot"], "RATE"), ("▲", f"+${p1 - p0}", COL["hot"], "LOAN / MO")]
-    stops = [s.kw("s2", "down"), s.kw("s2", "seven"), s.kw("s2", "forty") - .5]; spin = s.kw("s2", "spin")
     deco = ["7", "★", "$", "♦", "♣", "7", "★", "♥", "$", "♦"]; cols = ["#D7263D", "#FFB238", "#1FA36A", "#2B59C3"]
     g = ""
     for i, (ar, val, c, lab) in enumerate(reels):
@@ -165,15 +166,26 @@ def lv(s):
     mach = f'''<g id="mach"><g id="lev"><rect x="925" y="640" width="20" height="170" rx="10" fill="#DCE3F0"/><circle cx="935" cy="630" r="40" fill="#FF5468"/></g><rect x="885" y="780" width="70" height="60" rx="14" fill="#B8871F"/>
 <path d="M85,1190 V560 Q85,440 205,440 H775 Q895,440 895,560 V1190 Z" fill="#B3122B" stroke="#FFC857" stroke-width="12"/>{bulbs}{T(490, 588, 64, "PRICE vs PAYMENT", "#FFC857")}{g}
 <rect x="60" y="1180" width="860" height="66" rx="20" fill="#7A0A1C" stroke="#FFC857" stroke-width="8"/><rect x="250" y="1035" width="480" height="100" rx="18" fill="#3A0510"/></g>'''
-    s.clip("slot", s.t("s2"), s.e("s3"), svg(mach) + f'<div class="ab big" id="tray" style="left:250px;width:480px;top:1048px;text-align:center;font-size:56px;color:#FFE7A3">SPIN</div><div class="ab big" id="tray2" style="left:250px;width:480px;top:1050px;text-align:center;font-size:54px;color:#FF8A96">YOU PAY MORE</div><div class="c" id="hw" style="top:1225px"><span class="tag" style="font-size:60px;padding:18px 34px;border-radius:22px;background:{COL["gold"]};color:#3A0510;box-shadow:0 20px 50px rgba(0,0,0,.6)">The house always wins</span></div>')
-    s.fx("whoosh", s.t("s2"))
-    s.ft("#mach", "y:900", "y:0", s.t("s2"), .5, "back.out(1.2)"); s.ft("#lev", "rotation:0,svgOrigin:'935 810'", "rotation:165,yoyo:true,repeat:1", spin, .3)
+    s.clip("slot", s.t(a), s.e(b), svg(mach) + f'<div class="ab big" id="tray" style="left:250px;width:480px;top:1048px;text-align:center;font-size:56px;color:#FFE7A3">SPIN</div><div class="ab big" id="tray2" style="left:250px;width:480px;top:1050px;text-align:center;font-size:54px;color:#FF8A96">YOU PAY MORE</div><div class="c" id="hw" style="top:1225px"><span class="tag" style="font-size:60px;padding:18px 34px;border-radius:22px;background:{COL["gold"]};color:#3A0510;box-shadow:0 20px 50px rgba(0,0,0,.6)">{line}</span></div>')
+    s.fx("whoosh", s.t(a))
+    s.ft("#mach", "y:900", "y:0", s.t(a), .5, "back.out(1.2)"); s.ft("#lev", "rotation:0,svgOrigin:'935 810'", "rotation:165,yoyo:true,repeat:1", spin, .3)
     for i, st in enumerate(stops):
         s.add(f"tl.fromTo('#rl{i}',{{y:4200}},{{y:0,duration:{st - spin:.2f},ease:'power2.out'}},{spin + .1:.2f});"); s.fx("thud", st + .05)
         for q in range(int((st - spin) / .22)): s.fx("tick", spin + .1 + q * .22) if i == 2 else None
-    s.ft(".bb", "opacity:.2", f"opacity:1,yoyo:true,repeat:{int((s.e('s3') - s.t('s2')) / .25)},stagger:.02", s.t("s2"), .25)
+    s.ft(".bb", "opacity:.2", f"opacity:1,yoyo:true,repeat:{int((s.e(b) - s.t(a)) / .25)},stagger:.02", s.t(a), .25)
     s.ft("#tray", "opacity:1", "opacity:0", spin, .2)
-    s.ft("#tray2", "opacity:0", "opacity:1,yoyo:true,repeat:6", stops[2] + .3, .3); s.slam("#hw", s.kw("s3", "house"))
+    s.ft("#tray2", "opacity:0", "opacity:1,yoyo:true,repeat:6", stops[2] + .3, .3); s.slam("#hw", hw)
+
+
+def lv(s):
+    d = s.d; old = OLDV["lv"]; p0, p1 = round(pi(old * .8, RATE_OLD)), d["loan"]
+    if s.ver == "-v3": return lv_vs(s, p0, p1)
+    if s.ver: cine(s, DIM2["lv"])
+    else:
+        s.start(.35)
+        s.scene("s1", f'<div class="c big sh" id="a1" style="top:460px;font-size:88px">Homes got</div><div class="c big sh" id="a2" style="top:560px;font-size:220px;color:{COL["green"]}">$12,004</div><div class="c big sh" id="a3" style="top:800px;font-size:88px">cheaper</div><div class="c" id="a4" style="top:960px"><span class="tag" style="background:{COL["gold"]};color:#3A0A50;font-size:96px;padding:16px 44px;border-radius:24px">Jackpot?</span></div>', frm=s.mapend)
+        s.pop("#a1", s.mapend + .1); s.slam("#a2", s.kw("s1", "twelve") - .2); s.pop("#a3", s.kw("s1", "cheaper")); s.slam("#a4", s.kw("s1", "jackpot") - .1)
+    slot(s, "s2", "s3", [s.kw("s2", "down"), s.kw("s2", "seven"), s.kw("s2", "forty") - .5], s.kw("s2", "spin"), s.kw("s3", "house"), "The house always wins", p0, p1)
     s.scene("s4", f"""<div class="ab paper" id="card" style="left:220px;top:420px;width:640px;height:800px;border:10px solid {COL['gold']};text-align:center"><div style="position:absolute;left:34px;top:18px;font-size:90px;color:{COL['red']}">♥</div><div style="position:absolute;right:34px;bottom:18px;font-size:90px;color:{COL['red']};transform:rotate(180deg)">♥</div>
 <div style="margin-top:120px;font-size:50px">Tax + insurance</div><div class="big" style="font-size:210px;color:#1FA36A">$294</div><div style="font-size:50px">a month</div>
 <div style="margin:56px 56px 0;height:96px;border-radius:20px;background:{COL['blue']};position:relative;overflow:hidden"><div id="sl" style="position:absolute;right:0;top:0;bottom:0;width:0;background:{COL['red']}"></div><span style="position:absolute;left:24px;top:22px;color:#fff;font-size:40px">Loan 88%</span></div><div id="pc" style="text-align:right;margin:10px 140px 0 56px;font-size:46px;color:{COL['red']}">only 12%</div></div>
@@ -181,6 +193,30 @@ def lv(s):
     s.ft("#card", "rotationY:180,scale:.6,opacity:0", "rotationY:0,scale:1,opacity:1", s.t("s4") + .1, .6, "back.out(1.3)"); s.ft("#sl", "width:'0%'", "width:'12%'", s.kw("s4", "ninety"), .5); s.pop("#pc", s.kw("s4", "ninety") + .3)
     s.slam("#sm", s.kw("s4", "smallest") - .1); s.fx("ding", s.kw("s4", "lucky"))
     s.ask("Which city<br>is the worst?", "8 cities ranked in the full video:", "Full video: link below ▼")
+
+
+def lv_vs(s, p0, p1):
+    """Las Vegas vs Austin: no income tax in either, four times the property tax in one."""
+    a, b = D["lv"], D["aus"]; cine(s, .88)
+    unit = a["tax"] / 4; nb = round(b["tax"] / unit); w0, w1 = s.kw("s2", "hundred"), s.kw("s2", "six", 2)      # one casino chip = a quarter of the Vegas bill
+    chip = lambda gid, x, y, c: f'<g class="{gid}"><ellipse cx="{x}" cy="{y + 30}" rx="150" ry="44" fill="#060B1E" opacity=".55"/><path d="M{x - 150},{y} v26 a150,44 0 0 0 300,0 v-26 Z" fill="{c}"/>' + "".join(f'<path d="M{x + q},{y + 30 + h} v26" stroke="#fff" stroke-width="26"/>' for q, h in ((-95, 4), (0, 14), (95, 4))) + f'<ellipse cx="{x}" cy="{y}" rx="150" ry="44" fill="{c}" stroke="#fff" stroke-width="6"/><ellipse cx="{x}" cy="{y}" rx="88" ry="25" fill="none" stroke="#fff" stroke-width="5" stroke-dasharray="20 12"/></g>'
+    st = lambda gid, x, n, c: "".join(chip(gid, x, 1260 - i * 34, c) for i in range(n))
+    s.scene("s2", svg(st("ca", 290, 4, "#1FA36A") + st("cb", 790, nb, COL["red"])) + f'<div class="c big sh" style="top:425px;font-size:66px">Property tax a month</div><div class="ab big sh" id="y0" style="left:50px;width:480px;top:{1260 - 4 * 34 - 190}px;text-align:center;font-size:140px;color:{COL["green"]}">${a["tax"]}</div><div class="ab big sh" id="y1" style="left:550px;width:480px;top:{1260 - nb * 34 - 190}px;text-align:center;font-size:150px;color:#FF8A96">${b["tax"]}</div><div class="ab big sh" style="left:50px;width:480px;top:1350px;text-align:center;font-size:56px">Las Vegas, NV</div><div class="ab big sh" style="left:550px;width:480px;top:1350px;text-align:center;font-size:56px">Austin, TX</div>')
+    for g, w, n, y in (("ca", w0, 4, "#y0"), ("cb", w1 - .5, nb, "#y1")):
+        s.add(f"tl.fromTo('.{g}',{{y:-500,opacity:0}},{{y:0,opacity:1,duration:.28,stagger:.07,ease:'power2.in'}},{w - .2:.2f});"); s.pop(y, w + .15 + n * .05)
+        for i in range(n): s.fx("tick", w + .05 + i * .07)
+        s.fx("thud", w + n * .07 + .05)
+    # why: visitors share the state's bill, and the home-tax bill has a speed limit
+    ca, sh, ow, up, th = s.kw("s3", "casinos"), s.kw("s3", "shoppers"), s.kw("s3", "tax"), s.kw("s3", "up"), s.kw("s3", "three")
+    card = lambda gid, x, icon, t1, t2: f'<div class="ab paper" id="{gid}" style="left:{x}px;top:540px;width:430px;height:270px;text-align:center"><svg width="150" height="130" viewBox="0 0 150 130" style="margin-top:22px">{icon}</svg><div class="big" style="font-size:54px">{t1}</div><div style="font-size:36px;color:#1FA36A">{t2}</div></div>'
+    dice = '<rect x="10" y="20" width="84" height="84" rx="16" fill="#D7263D" transform="rotate(-10 52 62)"/><g fill="#fff"><circle cx="32" cy="46" r="8"/><circle cx="54" cy="62" r="8"/><circle cx="74" cy="80" r="8"/></g><rect x="78" y="44" width="62" height="62" rx="12" fill="#0A1F44" transform="rotate(12 109 75)"/><g fill="#fff"><circle cx="98" cy="64" r="6"/><circle cx="120" cy="86" r="6"/></g>'
+    bag = '<path d="M28,44 H122 L132,124 H18 Z" fill="#FFB238"/><path d="M52,58 V36 a23,23 0 0 1 46,0 V58" fill="none" stroke="#0A1F44" stroke-width="9"/>' + T(75, 108, 46, "$", "#0A1F44")
+    yrs = "".join(f'<g class="bar"><rect x="{170 + i * 190}" y="{1240 - 110 - i * 12}" width="150" height="{110 + i * 12}" rx="12" fill="#3DDC97"/>' + T(245 + i * 190, 1205, 42, f"Yr {i + 1}", "#0A1F44") + "</g>" for i in range(4))
+    s.scene("s3", f'<div class="c big sh" style="top:425px;font-size:72px">How Nevada does it</div>' + card("k0", 90, dice, "Casinos", "pay in") + card("k1", 560, bag, "Shoppers", "pay in") + f'<div class="c big sh" id="cp" style="top:865px;font-size:58px">Tax bill on your own home</div><div class="c" id="cq" style="top:960px"><span class="tag" style="background:#1FA36A;font-size:64px;padding:12px 34px;border-radius:20px">Max +3% a year</span></div>' + svg(yrs + '<rect x="130" y="1240" width="820" height="10" rx="5" fill="#fff"/>') + '<div class="c sh" id="cr" style="top:1275px;font-size:34px;font-weight:700">Only for the home you live in. Claim it with the county.</div>')
+    s.pop("#k0", ca - .1); s.pop("#k1", sh - .1); s.pop("#cp", ow); s.slam("#cq", th - .15); s.pop("#cr", th + .5); s.fx("ding", ca); s.fx("ding", sh)
+    s.add(f"tl.fromTo('.bar',{{scaleY:0,transformOrigin:'50% 100%'}},{{scaleY:1,duration:.3,stagger:.22,ease:'back.out(1.5)'}},{up - .9:.2f});")
+    slot(s, "s4", "s4", [s.kw("s4", "twelve"), s.kw("s4", "still"), s.kw("s4", "forty") - .4], s.kw("s4", "free"), s.kw("s4", "blame"), "Blame mortgage rates", p0, p1)
+    s.ask("<span style='color:#FFC857'>Las Vegas</span> or<br><span style='color:#FF8A96'>Austin?</span>", "8 cities ranked in the full video:", "Vote below ▼")
 
 
 # ===================================================== Phoenix: the thermometer
@@ -378,10 +414,14 @@ def okc(s):
     s.ft("#st0", "y:-500", "y:0", s.t("s2"), .4, "back.out(1.3)"); s.ft("#st1", "y:-500", "y:0", s.t("s2"), .4, "back.out(1.3)"); s.ft("#st2", "y:-500", "y:0", s.t("s2"), .4, "back.out(1.3)"); s.fx("whoosh", s.t("s2"))
     s.slam("#b42", ft - .1); s.to("#st1", "x:12,y:30,rotation:3,transformOrigin:'0% 0%'", ft, .4, "back.out(2)"); s.to("#st2", "x:20,y:-26,rotation:-4,transformOrigin:'0% 100%'", ft, .4, "back.out(2)")
     for i, w in ((0, s.kw("s2", "loan")), (1, th), (2, tw)): s.to(f"#ti{i}", "opacity:.55", w, .3); s.pop(f"#la{i}", w); s.fx("tick", w)
+    if s.ver == "-v3":
+        s.clip("lvb", s.kw("s2", "vegas"), s.e("s2"), f'<div class="c" id="lv12" style="top:1365px"><span class="tag" style="background:#1FA36A;font-size:52px;padding:14px 34px;border-radius:22px">Las Vegas: only ${D["lv"]["pct"]}</span></div>'); s.slam("#lv12", s.kw("s2", "twelve") - .15)
+        pw = s.kw("s4", "full"); s.clip("pay", pw - .1, s.kw("s4", "quote") - .15, f'<div class="c" id="pf" style="top:1250px"><div class="paper" style="margin:0 60px;padding:16px 0 20px;font-size:40px">Full payment a month<div class="big" style="font-size:52px;white-space:nowrap"><span style="color:#1FA36A">{usd(d["tot"])}</span> OKC &nbsp;vs&nbsp; <span style="color:{COL["red"]}">{usd(D["lv"]["tot"])}</span> Vegas</div></div></div>'); s.pop("#pf", pw)
     l, half, q = s.kw("s4", "five"), s.kw("s4", "half"), s.kw("s4", "quote"); HH = 560; hi = round(HH * d["ins"] / d["loan"])
     s.scene("s4", svg(f'<rect id="j0" x="130" y="{1130 - HH}" width="340" height="{HH}" rx="18" fill="{COL["blue"]}"/><rect id="j1" x="610" y="{1130 - hi}" width="340" height="{hi}" rx="18" fill="{COL["amber"]}"/><path id="hl" d="M110,{1130 - HH / 2} H970" stroke="#fff" stroke-width="7" stroke-dasharray="22 16"/><rect x="80" y="1130" width="920" height="10" rx="5" fill="#fff"/>')
             + f'<div class="ab big sh" id="i0" style="left:80px;width:440px;top:{1130 - HH + 30}px;text-align:center;font-size:104px">{usd(d["loan"])}</div><div class="ab big sh" id="i1" style="left:560px;width:440px;top:{1130 - hi - 190}px;text-align:center;font-size:150px;color:{COL["amber"]}">${d["ins"]}</div><div class="ab big sh" style="left:80px;width:440px;top:1155px;text-align:center;font-size:54px">Loan</div><div class="ab big sh" style="left:560px;width:440px;top:1155px;text-align:center;font-size:54px">Insurance</div><div class="c big sh" style="top:410px;font-size:70px">A month in Oklahoma City</div><div class="c" id="qt" style="top:1270px"><span class="tag" style="background:#1FA36A;font-size:60px;padding:16px 38px;border-radius:22px">Get the quote first ✓</span></div>')
     s.ft("#j0", "scaleY:0,transformOrigin:'50% 100%'", "scaleY:1", s.t("s4") + .1, .5); s.pop("#i0", s.t("s4") + .3); s.ft("#j1", "scaleY:0,transformOrigin:'50% 100%'", "scaleY:1", l - .3, .6, "back.out(1.2)"); s.slam("#i1", l - .1); s.ft("#hl", "opacity:0", "opacity:1", half - .1, .3); s.slam("#qt", q - .1)
+    if s.ver == "-v3": return s.ask("<span style='color:#FFC857'>Oklahoma</span> or<br><span style='color:#9FC0FF'>Nevada?</span>", "8 cities ranked in the full video:", "Vote below ▼")
     s.ask("Can your city<br>beat that?", "Not on the list? Tell me your city!")
 
 

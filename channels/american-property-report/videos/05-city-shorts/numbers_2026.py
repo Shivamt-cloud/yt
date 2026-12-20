@@ -24,5 +24,8 @@ assert round((g("den", "v") - g("aus", "v")) / 1000) == 26 and abs(g("aus", "tot
 assert len(DOWN) == 21 and len(FLAT) == 3 and max(HOME35, key=lambda r: r[2] / r[1])[0] == "Chicago" and loan_up("chi") == 262 and round(g("chi", "v") / 1000) == 337 and g("chi", "v") < min(g(k, "v") for k in ("clt", "phx", "den"))
 assert g("hou", "hid") == 683 and round(g("hou", "hid") * 12, -2) == 8200 and abs(g("hou", "tax") - 300) < 5 and abs(g("hou", "ins") - 380) < 5
 assert round(g("okc", "ins") / g("okc", "tot") * 100) == 30 and round(g("okc", "tax") / g("okc", "tot") * 100) == 12 and abs(g("okc", "ins") - 560) < 5 and .49 < g("okc", "ins") / g("okc", "loan") < .53
+# v3, city vs city
+assert .48 < g("okc", "v") / g("lv", "v") < .51 and g("okc", "hid") - g("lv", "hid") == 482 and g("okc", "pct") == 42 and g("okc", "tot") < g("lv", "tot")
+assert 3.9 < g("aus", "tax") / g("lv", "tax") < 4.1 and g("lv", "tax") == 166 and g("aus", "tax") == 658
 if __name__ == "__main__":
     for k in D: print(k, {f: D[k][f] for f in ("v", "loan", "tax", "ins", "hid", "tot", "pct", "inc")}, "loan change", loan_up(k))
