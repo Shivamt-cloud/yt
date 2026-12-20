@@ -22,7 +22,7 @@ Each Short has its own story, so viewers (and YouTube) don't see eight copies of
 - **Covers:** use the `-cover-NEW.jpg` files. Pictures made with ElevenLabs, text added by `covers-v2/build.py`.
 - **Videos:** for Oklahoma City, Las Vegas and Houston, post the `-NEW-opening.mp4` files. The city, the number and the twist show from the first frame, so frame 1 is also the cover.
 - **Why:** the old opening kept only 23.8% of viewers on Austin vs Denver (first 3 hours, 42 shown).
-- Leave out "Full ranking of 8 U.S. cities" until the long video is live.
+- The long video is live since Dec 19, so keep the "Full ranking of 8 U.S. cities" line and set it as the **Related video** on every city Short.
 
 ---
 
