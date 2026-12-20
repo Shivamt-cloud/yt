@@ -13,6 +13,8 @@ Oklahoma City, OK Homes Cost $202K. The Hidden Bill Is 42% (8 Cities Ranked)
 ```
 
 ## Thumbnail
+**Live since Dec 20:** `thumbnail-NEW.jpg` (built by `../../thumbs-v2/build.py`, picture made with ElevenLabs).
+
 Use **Test & compare** in Studio with both files. A goes with title 1, B with title 2.
 
 ## Description

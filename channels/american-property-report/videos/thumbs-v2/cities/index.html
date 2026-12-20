@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=1920, height=1080" />
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;800;900&family=Inter:wght@400;600;800&display=block" rel="stylesheet">
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+<style>
+:root{--navy:#0A1F44;--navy2:#0F2C5C;--red:#D7263D;--white:#FFFFFF;--gold:#FFC857;--mute:#9FB3D1;--green:#3DDC97}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{margin:0;width:1920px;height:1080px;overflow:hidden;background:var(--navy)}
+#root{position:relative;width:100%;height:100%;font-family:'Inter',sans-serif;color:var(--white);overflow:hidden;
+  background:radial-gradient(ellipse at 30% 20%, #16397A 0%, var(--navy) 55%, #06142E 100%)}
+.clip{position:absolute;inset:0}
+.grid{position:absolute;inset:-200px;opacity:.10;
+  background-image:linear-gradient(#ffffff 1px,transparent 1px),linear-gradient(90deg,#ffffff 1px,transparent 1px);background-size:80px 80px}
+.stripe{position:absolute;left:0;right:0;top:0;height:14px;display:flex}
+.stripe i{flex:1}
+.brand{position:absolute;font-family:'Montserrat';font-weight:800;letter-spacing:.08em;color:var(--mute);text-transform:uppercase}
+.brand b{color:var(--red)}
+.h{font-family:'Montserrat';font-weight:900;letter-spacing:-.02em;line-height:1.02}
+.tag{display:inline-block;background:var(--red);color:#fff;font-family:'Montserrat';font-weight:800;border-radius:10px;text-transform:uppercase;letter-spacing:.04em}
+.card{background:rgba(255,255,255,.06);border:2px solid rgba(255,255,255,.12);border-radius:28px}
+.money{font-family:'Montserrat';font-weight:900;color:var(--gold);font-variant-numeric:tabular-nums}
+.plus{color:var(--green)}
+.cap{position:absolute;left:0;right:0;text-align:center;font-family:'Montserrat';font-weight:800;color:rgba(255,255,255,.55)}
+.cap span{display:inline-block;margin:0 .14em}
+.bar{position:absolute;left:0;top:0;bottom:0;border-radius:12px}
+.ab{position:absolute}.f{font-family:Montserrat;font-weight:900;line-height:1;white-space:nowrap}#grid{display:none}
+.o{paint-order:stroke fill;filter:drop-shadow(0 14px 22px rgba(0,0,0,.8))}
+.bg{inset:0;background:url(assets/bg.png) center/cover;filter:saturate(1.2) contrast(1.08)}
+.sign{display:inline-block;background:#0B6B45;border:8px solid #fff;border-radius:26px;box-shadow:0 0 0 8px #0B6B45,0 18px 40px rgba(0,0,0,.7);padding:14px 38px 16px;color:#fff;text-align:center}
+.sign i{font-style:normal;display:block;color:#FFE08A;font-size:38px;letter-spacing:.2em;padding-top:6px}
+.stamp{display:inline-block;background:#E01630;border:12px solid #fff;border-radius:24px;padding:16px 44px 20px;color:#fff;box-shadow:0 24px 60px rgba(0,0,0,.75)}</style>
+</head>
+<body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="1" data-width="1920" data-height="1080">
+<div id="grid"></div>
+<div class="stripe"><i style="background:#D7263D"></i><i style="background:#fff"></i><i style="background:#D7263D"></i><i style="background:#fff"></i><i style="background:#2B59C3"></i></div>
+<div class="clip" id="cv" data-start="0" data-duration="1"><div class="ab bg"></div><div class="ab" style="inset:0;background:linear-gradient(rgba(2,8,24,.35),rgba(2,8,24,.15) 46%,rgba(2,8,24,0) 62%,rgba(2,8,24,.35))"></div><div class="ab f" style="left:0px;width:960px;top:52px;text-align:center"><span class="sign" style="font-size:88px">LAS VEGAS<i>NEVADA</i></span></div>
+<div class="ab f o" style="left:0px;width:960px;top:262px;text-align:center;font-size:226px;letter-spacing:-.05em;color:#FFD21F;-webkit-text-stroke:24px #060B1E">$409K</div><div class="ab f" style="left:960px;width:960px;top:52px;text-align:center"><span class="sign" style="font-size:88px">CHICAGO<i>ILLINOIS</i></span></div>
+<div class="ab f o" style="left:960px;width:960px;top:262px;text-align:center;font-size:226px;letter-spacing:-.05em;color:#6FE6FF;-webkit-text-stroke:24px #060B1E">$337K</div><div class="ab f" style="left:0;width:1920px;top:800px;text-align:center"><span class="stamp" style="font-size:150px;transform:rotate(-4deg)">SAME PAYMENT?!</span></div></div>
+</div>
+<script>
+
+const tl = gsap.timeline({ paused: true });
+const $ = s => document.querySelector(s);
+const usd = v => '$' + Math.round(v).toLocaleString('en-US');
+function count(sel, from, to, t, dur, fmt){ fmt = fmt || usd; const el=$(sel); const o={v:from}; el.textContent=fmt(from);
+  tl.to(o,{v:to,duration:dur,ease:'power2.out',onUpdate:()=>{el.textContent=fmt(o.v)}},t); }
+function pop(sel, t, d){ tl.fromTo(sel,{opacity:0,y:40,scale:.96},{opacity:1,y:0,scale:1,duration:d||.5,ease:'back.out(1.6)'},t); }
+function fade(sel, t, d){ tl.fromTo(sel,{opacity:0},{opacity:1,duration:d||.4,ease:'power1.out'},t); }
+function grow(sel, t, w, d){ tl.fromTo(sel,{width:0},{width:w,duration:d||.8,ease:'power3.out'},t); }
+
+tl.fromTo('#grid',{x:0,y:0},{x:-80,y:-80,duration:1,ease:'none'},0);
+
+window.__timelines = window.__timelines || {};
+window.__timelines["main"] = tl;
+tl.seek(0);
+</script>
+</body>
+</html>
