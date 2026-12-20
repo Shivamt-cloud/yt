@@ -46,5 +46,26 @@
 {"id":"s2","text":"Take every hundred dollars you pay each month. Forty-two of it never touches your loan."},
 {"id":"s3","text":"Thirty dollars goes to insurance, because this is tornado country. And twelve goes to property tax."},
 {"id":"s4","text":"The insurance alone is about five hundred sixty dollars a month. Half the size of the loan itself. So get a quote before you fall in love with the house."},
-{"id":"s5","text":"Can your city beat that? Tell me your city and state."}]
+{"id":"s5","text":"Can your city beat that? Tell me your city and state."}],
+ "hou-v2": [
+  {"id": "s1", "text": "This house in Houston, Texas is paid off. It still costs about six hundred eighty-three dollars a month."},
+  {"id": "s2", "text": "No mortgage. And the bill still comes, every single month, for as long as you own it."},
+  {"id": "s3", "text": "About three hundred is property tax. About three hundred eighty is insurance, because this is hurricane country. And flood insurance is extra."},
+  {"id": "s4", "text": "That's around eighty-two hundred dollars a year, on a house you already own. So in Texas, file your homestead exemption. It's free, and it cuts your tax."},
+  {"id": "s5", "text": "What's your hidden bill? Tell me your city and state."}
+ ],
+ "lv-v2": [
+  {"id": "s1", "text": "The typical Las Vegas, Nevada home just got twelve thousand dollars cheaper. So why do you pay more every month?"},
+  {"id": "s2", "text": "Let's spin. Home price? Down. Mortgage rate? Up, to seven point one five percent. Monthly loan payment? Up, a hundred forty-six dollars."},
+  {"id": "s3", "text": "So you pay more every month, for a cheaper home. The house always wins."},
+  {"id": "s4", "text": "But Vegas holds one lucky card. Property tax and insurance together are only about two hundred ninety-four dollars a month. The smallest share of all eight cities I ranked."},
+  {"id": "s5", "text": "So which city is the worst? The full ranking is on my channel."}
+ ],
+ "okc-v2": [
+  {"id": "s1", "text": "In Oklahoma City, Oklahoma, forty-two of every hundred dollars you pay never touches your loan."},
+  {"id": "s2", "text": "Here's where each hundred goes. Fifty-eight to your loan. The other forty-two? Gone."},
+  {"id": "s3", "text": "Thirty dollars goes to insurance, because this is tornado country. And twelve goes to property tax."},
+  {"id": "s4", "text": "The insurance alone is about five hundred sixty dollars a month. Half the size of the loan itself. So get a quote before you fall in love with the house."},
+  {"id": "s5", "text": "Can your city beat that? Tell me your city and state."}
+ ]
 }

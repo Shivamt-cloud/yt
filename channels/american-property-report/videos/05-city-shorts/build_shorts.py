@@ -31,8 +31,8 @@ COL = dict(red="#D7263D", hot="#FF5468", green="#3DDC97", gold="#FFC857", ice="#
 
 
 class Short:
-    def __init__(s, k):
-        s.k, s.d, s.root = k, D[k], HERE / "shorts" / k
+    def __init__(s, k, ver=""):
+        s.k, s.d, s.root, s.ver = k, D[k], HERE / "shorts" / (k + ver), ver
         s.scenes, s.T = load(s.root / "assets/vo/timings.json")
         s.S = {x["id"]: x for x in s.scenes}; s.body, s.js, s.sfx = [], [], []
         subprocess.run([sys.executable, str(TOOLS / "sfx.py"), str(s.root / "assets/sfx"), str(s.T)], check=True)
@@ -59,10 +59,13 @@ class Short:
     def dim(s, t, o): s.to("#dim", f"opacity:{o}", t, .35)
 
     # ---------- shared: city backdrop, map opening with the road sign, closing question
-    def start(s, dim=.62):
+    def backdrop(s):
         d = s.d; a, j = art.ART[s.k]("ct", 0, s.T)
         s.body.append(f'<div class="clip" id="city" data-start="0" data-duration="{s.T}"><svg class="full" width="1080" height="1920" viewBox="0 0 1080 1920"><g transform="translate(-810,50) scale(1.5)">{a}</g></svg><div class="full" style="background:linear-gradient(rgba(7,22,52,0) 76%,#071634 90%)"></div><div class="full" id="dim" style="background:linear-gradient(rgba(6,12,42,.85),rgba(6,12,42,.8) 72%,rgba(6,12,42,.55));opacity:0"></div></div>')
         s.add(j)
+
+    def start(s, dim=.62):
+        s.backdrop(); d = s.d
         x, y = d["xy"]; paths = "".join(f'<path d="{p}" fill="{"#D7263D" if n == d["full"] else "#24529C"}" stroke="{"#fff" if n == d["full"] else "#0A1F44"}" stroke-width="{.9 if n == d["full"] else .8}"/>' for n, p in sorted(ST.items(), key=lambda q: q[0] == d["full"]))
         s.mapend = 2.0
         s.body.append(f"""<div class="clip" id="map" data-start="0" data-duration="{s.mapend + .4:.2f}"><div class="full" style="background:radial-gradient(circle at 50% 55%,#1B4A9A,#071634 70%)"></div>
@@ -89,7 +92,7 @@ class Short:
         for x in s.scenes: s.body.append(f'<audio id="vo_{x["id"]}" src="assets/vo/{x["file"]}" data-start="{x["start"]}" data-duration="{x["duration"]}" data-volume="1"></audio>')
         s.body.append(f'<audio id="bed" src="assets/sfx/bed.wav" data-start="0" data-duration="{s.T}" data-volume="1"></audio>')
         for i, (n, t) in enumerate(s.sfx): s.body.append(f'<audio id="fx{i}" src="assets/sfx/{n}.wav" data-start="{max(0, t):.2f}" data-duration="1.2" data-volume="1"></audio>')
-        cs = [dict(x, words=x['words'][1:]) if x['id'] == 's1' else x for x in s.scenes]      # the road sign already shows the city name
+        cs = [dict(x, words=x['words'][1:]) if x['id'] == 's1' and not s.ver else x for x in s.scenes]      # the road sign already shows the city name
         h, j = captions(cs, 3, 1500, 76, 23); s.body.append(h); s.add(j)
         s.body.append('<div class="brand sh" style="left:0;right:0;text-align:center;top:118px;font-size:30px;color:#fff">The American <b style="color:#FF8A96">Property</b> Report</div>')
         s.body.append(f'<div class="note">{NOTE[s.k]}</div>')
@@ -112,12 +115,43 @@ svg = lambda inner: f'<svg class="full" width="1080" height="1920" viewBox="0 0 
 T = lambda x, y, size, txt, fill="#fff", anchor="middle", extra="": f'<text x="{x}" y="{y}" text-anchor="{anchor}" font-family="Montserrat" font-weight="900" font-size="{size}" fill="{fill}" {extra}>{txt}</text>'
 
 
+# ===================================================== v2 opening: the cinematic cover picture, live from the first frame
+DIM2 = dict(lv=.35, okc=.15)
+HOOK = dict(hou=("$683", "A MONTH", "PAID OFF?!", ("paid", "six")), lv=("$12K", "CHEAPER", "YOU PAY MORE", ("cheaper", "more")), okc=("$42", "OF EVERY $100", "GONE!", ("forty", "never")))
+
+
+def cine(s, dim):
+    """City, state, number and twist are all readable in frame 0; the picture pushes in and the words hit with the voice."""
+    import shutil
+    shutil.copy(HERE / "covers-v2" / s.k / "assets/bg.png", s.root / "assets/bg.png")
+    s.backdrop(); d = s.d; e = s.t("s2"); num, sub, stamp, (w1, w2) = HOOK[s.k]
+    fit = lambda txt, top, wide: min(top, round(wide / (len(txt) * .76)))
+    sh = "-webkit-text-stroke:{}px #060B1E;paint-order:stroke fill;filter:drop-shadow(0 14px 22px rgba(0,0,0,.75))"
+    up = -215 if s.k == "okc" else 0      # lift the picture so the stamp does not cover the house (ground below is mirrored)
+    s.clip("hook", 0, e, f'''<div class="full" style="overflow:hidden;background:#020818"><div class="full" id="hbg">{"".join(f'<div class="ab" style="background:url(assets/bg.png) center/cover;left:0;top:{y}px;width:1080px;height:1920px;transform:scaleY({f});filter:saturate(1.2) contrast(1.08)"></div>' for y, f in ((up + 1919, -1), (up, 1)))}</div><div class="full" style="background:linear-gradient(rgba(2,8,24,.82),rgba(2,8,24,.5) 34%,rgba(2,8,24,0) 48%,rgba(2,8,24,0) 68%,rgba(2,8,24,.72))"></div><div class="full" id="hfl" style="background:#DCEBFF;opacity:0"></div></div>
+<div class="c big" id="h1" style="left:0;right:0;top:470px;font-size:350px;letter-spacing:-.045em;color:#FFD21F;{sh.format(26)}">{num}</div>
+<div class="c big" id="h2" style="left:0;right:0;top:815px;white-space:nowrap;font-size:{fit(sub, 120, 960)}px;color:#fff;{sh.format(18)}">{sub}</div>
+<div class="c" id="h3" style="top:1265px"><span class="big" style="display:inline-block;transform:rotate(-6deg);background:#E01630;border:11px solid #fff;border-radius:26px;padding:18px 42px;font-size:{fit(stamp, 124, 830)}px;color:#fff;white-space:nowrap;box-shadow:0 24px 60px rgba(0,0,0,.75)">{stamp}</span></div>''')
+    fs = {"okc": 102, "lv": 140}.get(s.k, 150)
+    s.signhtml = f'<div class="n" style="font-size:{fs}px">{d["city"]}</div><div class="s">{d["full"]}</div>'
+    s.body.append(f'<div class="clip" id="sgc" data-start="0" data-duration="{s.T}"><div class="sign" id="sign">{s.signhtml}</div></div>')
+    a, b = s.kw("s1", w1), s.kw("s1", w2)
+    s.add(f"gsap.set('#dim',{{opacity:{dim}}});gsap.set('#sign',{{scale:.8}});tl.to('#sign',{{scale:.56,duration:.4,ease:'power3.inOut'}},{e - .3:.2f});")
+    s.add(f"tl.fromTo('#hbg',{{scale:1.02,transformOrigin:'50% 68%'}},{{scale:1.24,duration:{e:.2f},ease:'none'}},0);tl.fromTo('#h1',{{scale:1.16}},{{scale:1,duration:.3,ease:'power3.out'}},0);")
+    for sel, w in (("#h1", a if s.k != "hou" else b), ("#h3", b if s.k != "hou" else a)):
+        s.add(f"tl.to('{sel}',{{scale:1.15,duration:.13,yoyo:true,repeat:3}},{w:.2f});"); s.fx("thud", w)
+    for f in (.0, a, b): s.add(f"tl.fromTo('#hfl',{{opacity:.4}},{{opacity:0,duration:.35,immediateRender:false}},{max(.04, f):.2f});")
+    s.add(f"tl.to('#hbg',{{x:14,duration:.05,yoyo:true,repeat:7}},{b:.2f});"); s.fx("whoosh", 0)
+
+
 # ===================================================== Las Vegas: the slot machine
 def lv(s):
     d = s.d; old = OLDV["lv"]; p0, p1 = round(pi(old * .8, RATE_OLD)), d["loan"]
-    s.start(.35); t = s.kw("s1", "homes")
-    s.scene("s1", f'<div class="c big sh" id="a1" style="top:460px;font-size:88px">Homes got</div><div class="c big sh" id="a2" style="top:560px;font-size:220px;color:{COL["green"]}">$12,004</div><div class="c big sh" id="a3" style="top:800px;font-size:88px">cheaper</div><div class="c" id="a4" style="top:960px"><span class="tag" style="background:{COL["gold"]};color:#3A0A50;font-size:96px;padding:16px 44px;border-radius:24px">Jackpot?</span></div>', frm=s.mapend)
-    s.pop("#a1", s.mapend + .1); s.slam("#a2", s.kw("s1", "twelve") - .2); s.pop("#a3", s.kw("s1", "cheaper")); s.slam("#a4", s.kw("s1", "jackpot") - .1)
+    if s.ver: cine(s, DIM2["lv"])
+    else:
+        s.start(.35)
+        s.scene("s1", f'<div class="c big sh" id="a1" style="top:460px;font-size:88px">Homes got</div><div class="c big sh" id="a2" style="top:560px;font-size:220px;color:{COL["green"]}">$12,004</div><div class="c big sh" id="a3" style="top:800px;font-size:88px">cheaper</div><div class="c" id="a4" style="top:960px"><span class="tag" style="background:{COL["gold"]};color:#3A0A50;font-size:96px;padding:16px 44px;border-radius:24px">Jackpot?</span></div>', frm=s.mapend)
+        s.pop("#a1", s.mapend + .1); s.slam("#a2", s.kw("s1", "twelve") - .2); s.pop("#a3", s.kw("s1", "cheaper")); s.slam("#a4", s.kw("s1", "jackpot") - .1)
     reels = [("▼", "$12,004", COL["green"], "PRICE"), ("▲", "7.15%", COL["hot"], "RATE"), ("▲", f"+${p1 - p0}", COL["hot"], "LOAN / MO")]
     stops = [s.kw("s2", "down"), s.kw("s2", "seven"), s.kw("s2", "forty") - .5]; spin = s.kw("s2", "spin")
     deco = ["7", "★", "$", "♦", "♣", "7", "★", "♥", "$", "♦"]; cols = ["#D7263D", "#FFB238", "#1FA36A", "#2B59C3"]
@@ -287,14 +321,25 @@ def chi(s):
 
 # ===================================================== Houston: paid off, but never free
 def hou(s):
-    d = s.d; s.start(.45); m = s.mapend; yr = d["hid"] * 12
+    d = s.d; yr = d["hid"] * 12
+    if s.ver: cine(s, .95)
+    else: hou_open(s)
+    hou_rest(s, yr)
+
+
+def hou_open(s):
+    s.start(.45); m = s.mapend
     conf = "".join(f'<rect class="cf" x="{(i * 137) % 1080}" y="-60" width="{16 + i % 3 * 6}" height="28" rx="4" fill="{["#FFC857", "#3DDC97", "#FF5468", "#8FE3FF"][i % 4]}" transform="rotate({i * 40} {(i * 137) % 1080} -46)"/>' for i in range(44))
     po, fr = s.kw("s1", "paid"), s.kw("s1", "free"); nq = s.t("s2")
     s.scene("s1", svg(hut(540, 1330, 1.35)) + f'<div class="ab paper" id="mg" style="left:170px;width:740px;top:400px;height:500px;transform:rotate(-2deg)"><div class="c" style="top:40px;font-size:68px">MORTGAGE</div>' + "".join(f'<div class="ab" style="left:60px;top:{150 + i * 56}px;width:{[620, 560, 600, 420][i]}px;height:18px;border-radius:9px;background:#CBD5E6"></div>' for i in range(4)) + f'</div><div class="c" id="stp" style="top:560px"><span class="big" style="display:inline-block;transform:rotate(-11deg);border:14px solid #1FA36A;border-radius:26px;padding:10px 40px;font-size:130px;color:#1FA36A;background:rgba(255,255,255,.92)">PAID OFF!</span></div>' + svg(conf), frm=m)
     s.pop("#mg", m + .05); s.slam("#stp", po); s.add(f"tl.fromTo('.cf',{{y:0}},{{y:2100,duration:2.2,stagger:.04,ease:'power1.in'}},{po + .2:.2f});"); s.fx("ding", fr)
     s.dim(nq - .1, .95)
-    six = s.kw("s2", "six"); ev = s.kw("s2", "every"); n = 12; ms = "JAN FEB MAR APR MAY JUN JUL AUG SEP OCT NOV DEC".split()
-    s.scene("s2", f'<div class="c big sh" id="b0" style="top:400px;font-size:100px;color:#FF8A96">NOT QUITE</div><div class="c big sh" id="b1" style="top:530px;font-size:250px;color:{COL["gold"]}">${d["hid"]}</div><div class="c big sh" id="b2" style="top:810px;font-size:49px">every month, for as long as you own it</div>' + "".join(f'<div class="ab paper" id="mo{i}" style="left:{85 + i % 4 * 232}px;top:{960 + i // 4 * 150}px;width:212px;height:132px;border-radius:18px;overflow:hidden;text-align:center"><div style="background:{COL["red"]};color:#fff;font-size:30px;line-height:44px">{ms[i]}</div><div style="font-weight:900;font-size:54px;line-height:84px">${d["hid"]}</div></div>' for i in range(12)))
+
+
+def hou_rest(s, yr):
+    d = s.d
+    six = s.kw("s2", "no" if s.ver else "six"); ev = s.kw("s2", "every"); n = 12; ms = "JAN FEB MAR APR MAY JUN JUL AUG SEP OCT NOV DEC".split()
+    s.scene("s2", f'<div class="c big sh" id="b0" style="top:{420 if s.ver else 400}px;font-size:{76 if s.ver else 100}px;color:#FF8A96">{"NO MORTGAGE. STILL:" if s.ver else "NOT QUITE"}</div><div class="c big sh" id="b1" style="top:530px;font-size:250px;color:{COL["gold"]}">${d["hid"]}</div><div class="c big sh" id="b2" style="top:810px;font-size:49px">every month, for as long as you own it</div>' + "".join(f'<div class="ab paper" id="mo{i}" style="left:{85 + i % 4 * 232}px;top:{960 + i // 4 * 150}px;width:212px;height:132px;border-radius:18px;overflow:hidden;text-align:center"><div style="background:{COL["red"]};color:#fff;font-size:30px;line-height:44px">{ms[i]}</div><div style="font-weight:900;font-size:54px;line-height:84px">${d["hid"]}</div></div>' for i in range(12)))
     s.slam("#b0", s.t("s2")); s.slam("#b1", six - .1); s.pop("#b2", ev)
     for i in range(12): tt = ev + i * .16; s.add(f"tl.fromTo('#mo{i}',{{opacity:0,rotationX:-90}},{{opacity:1,rotationX:0,duration:.22}},{tt:.2f});"); s.fx("tick", tt)
     a, b, f = s.kw("s3", "three"), s.kw("s3", "three", 2), s.kw("s3", "flood")
@@ -310,14 +355,17 @@ def hou(s):
 
 # ===================================================== Oklahoma City: the tornado takes your $100
 def okc(s):
-    d = s.d; ins, tax = round(d["ins"] / d["tot"] * 100), round(d["tax"] / d["tot"] * 100); s.start(.15); m = s.mapend
-    tor = "".join(f'<ellipse class="tv" id="tv{i}" cx="540" cy="{470 + i * 37}" rx="{max(26, 330 - i * 13.5):.0f}" ry="{max(14, 54 - i * 1.6):.0f}" fill="{["#39484A", "#566968", "#2C393C"][i % 3]}" opacity=".95"/>' for i in range(24))
-    u = s.kw("s1", "until")
-    s.scene("s1", svg(hut(540, 1380, 1.4, gid="oh")) + f'<div class="c big sh" id="a1" style="top:470px;font-size:72px">A typical home</div><div class="c big sh" id="a2" style="top:560px;font-size:210px;color:{COL["green"]}">{usd(d["v"])}</div><div class="c" id="a3" style="top:810px"><span class="tag" style="background:#1FA36A;font-size:74px;padding:14px 40px;border-radius:20px">A steal?</span></div>' + svg(f'<g id="tor">{tor}</g>'), frm=m)
-    s.pop("#a1", m + .1); s.slam("#a2", s.kw("s1", "two") - .1); s.slam("#a3", s.kw("s1", "steal") - .1)
-    s.ft("#tor", "x:-1100", "x:0", u - .1, 1.1); s.fx("whoosh", u); s.fx("whoosh", u + .5); hit = u + .9
-    s.add(f"tl.to('#oh',{{rotation:540,y:-900,scale:.2,transformOrigin:'50% 50%',duration:1.3,ease:'power1.in'}},{hit:.2f});tl.to(['#a1','#a2','#a3'],{{rotation:-30,x:700,y:-400,opacity:0,duration:.8,stagger:.1,ease:'power2.in'}},{hit - .2:.2f});")
-    for i in range(24): s.add(f"tl.fromTo('#tv{i}',{{x:{-14 - i * 1.3:.0f}}},{{x:{14 + i * 1.3:.0f},duration:.3,yoyo:true,repeat:14,ease:'sine.inOut'}},{u - .1 + i * .03:.2f});")
+    d = s.d; ins, tax = round(d["ins"] / d["tot"] * 100), round(d["tax"] / d["tot"] * 100)
+    if s.ver: cine(s, DIM2["okc"])
+    else:
+        s.start(.15); m = s.mapend
+        tor = "".join(f'<ellipse class="tv" id="tv{i}" cx="540" cy="{470 + i * 37}" rx="{max(26, 330 - i * 13.5):.0f}" ry="{max(14, 54 - i * 1.6):.0f}" fill="{["#39484A", "#566968", "#2C393C"][i % 3]}" opacity=".95"/>' for i in range(24))
+        u = s.kw("s1", "until")
+        s.scene("s1", svg(hut(540, 1380, 1.4, gid="oh")) + f'<div class="c big sh" id="a1" style="top:470px;font-size:72px">A typical home</div><div class="c big sh" id="a2" style="top:560px;font-size:210px;color:{COL["green"]}">{usd(d["v"])}</div><div class="c" id="a3" style="top:810px"><span class="tag" style="background:#1FA36A;font-size:74px;padding:14px 40px;border-radius:20px">A steal?</span></div>' + svg(f'<g id="tor">{tor}</g>'), frm=m)
+        s.pop("#a1", m + .1); s.slam("#a2", s.kw("s1", "two") - .1); s.slam("#a3", s.kw("s1", "steal") - .1)
+        s.ft("#tor", "x:-1100", "x:0", u - .1, 1.1); s.fx("whoosh", u); s.fx("whoosh", u + .5); hit = u + .9
+        s.add(f"tl.to('#oh',{{rotation:540,y:-900,scale:.2,transformOrigin:'50% 50%',duration:1.3,ease:'power1.in'}},{hit:.2f});tl.to(['#a1','#a2','#a3'],{{rotation:-30,x:700,y:-400,opacity:0,duration:.8,stagger:.1,ease:'power2.in'}},{hit - .2:.2f});")
+        for i in range(24): s.add(f"tl.fromTo('#tv{i}',{{x:{-14 - i * 1.3:.0f}}},{{x:{14 + i * 1.3:.0f},duration:.3,yoyo:true,repeat:14,ease:'sine.inOut'}},{u - .1 + i * .03:.2f});")
     # the $100 note in three strips (our own plain design)
     X, W, Y, H = 60, 960, 560, 400; w1, w2, w3 = W * (100 - ins - tax) / 100, W * ins / 100, W * tax / 100
     note = lambda: f'<rect x="{X}" y="{Y}" width="{W}" height="{H}" rx="26" fill="#BFE3C8"/><rect x="{X + 22}" y="{Y + 22}" width="{W - 44}" height="{H - 44}" rx="16" fill="none" stroke="#2B7A4B" stroke-width="8"/><circle cx="{X + W / 2}" cy="{Y + H / 2}" r="130" fill="#8CCB9C"/>' + T(X + W / 2, Y + H / 2 + 52, 150, "$100", "#14522E") + T(X + 110, Y + 110, 64, "100", "#14522E") + T(X + W - 110, Y + H - 62, 64, "100", "#14522E")
@@ -339,5 +387,5 @@ def okc(s):
 
 CITY = dict(lv=lv, phx=phx, clt=clt, den=den, aus=aus, chi=chi, hou=hou, okc=okc)
 if __name__ == "__main__":
-    for k in sys.argv[1:] or CITY:
-        s = Short(k); CITY[k](s); s.save()
+    for a in sys.argv[1:] or CITY:          # "hou-v2" builds the new-opening version
+        k, _, v = a.partition("-"); s = Short(k, v and "-" + v); CITY[k](s); s.save()

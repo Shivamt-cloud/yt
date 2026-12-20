@@ -17,6 +17,13 @@ Each Short has its own story, so viewers (and YouTube) don't see eight copies of
 
 **For every Short:** language English (United States) · recording location = the city in the video · not made for kids · cover = the matching `-cover.jpg` (if your Studio doesn't offer a custom cover for Shorts, pick the frame with the big road sign).
 
+
+## New look (Dec 20, 2026)
+- **Covers:** use the `-cover-NEW.jpg` files. Pictures made with ElevenLabs, text added by `covers-v2/build.py`.
+- **Videos:** for Oklahoma City, Las Vegas and Houston, post the `-NEW-opening.mp4` files. The city, the number and the twist show from the first frame, so frame 1 is also the cover.
+- **Why:** the old opening kept only 23.8% of viewers on Austin vs Denver (first 3 hours, 42 shown).
+- Leave out "Full ranking of 8 U.S. cities" until the long video is live.
+
 ---
 
 ## 1. Oklahoma City, Oklahoma

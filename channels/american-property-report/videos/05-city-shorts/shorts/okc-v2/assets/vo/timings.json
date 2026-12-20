@@ -1,0 +1,452 @@
+[
+ {
+  "id": "s1",
+  "file": "s1.mp3",
+  "duration": 5.54,
+  "words": [
+   {
+    "w": "In",
+    "start": 0.1,
+    "end": 0.279
+   },
+   {
+    "w": "Oklahoma City, Oklahoma",
+    "start": 0.29,
+    "end": 1.886
+   },
+   {
+    "w": "forty-two",
+    "start": 2.183,
+    "end": 2.683
+   },
+   {
+    "w": "of",
+    "start": 2.695,
+    "end": 2.802
+   },
+   {
+    "w": "every",
+    "start": 2.874,
+    "end": 3.076
+   },
+   {
+    "w": "hundred",
+    "start": 3.088,
+    "end": 3.362
+   },
+   {
+    "w": "dollars",
+    "start": 3.374,
+    "end": 3.743
+   },
+   {
+    "w": "you",
+    "start": 3.755,
+    "end": 3.838
+   },
+   {
+    "w": "pay",
+    "start": 3.85,
+    "end": 4.076
+   },
+   {
+    "w": "never",
+    "start": 4.088,
+    "end": 4.362
+   },
+   {
+    "w": "touches",
+    "start": 4.374,
+    "end": 4.695
+   },
+   {
+    "w": "your",
+    "start": 4.707,
+    "end": 4.814
+   },
+   {
+    "w": "loan",
+    "start": 4.826,
+    "end": 5.183
+   }
+  ]
+ },
+ {
+  "id": "s2",
+  "file": "s2.mp3",
+  "duration": 5.16,
+  "words": [
+   {
+    "w": "Here's",
+    "start": 0.1,
+    "end": 0.374
+   },
+   {
+    "w": "where",
+    "start": 0.386,
+    "end": 0.517
+   },
+   {
+    "w": "each",
+    "start": 0.529,
+    "end": 0.683
+   },
+   {
+    "w": "hundred",
+    "start": 0.695,
+    "end": 0.933
+   },
+   {
+    "w": "goes",
+    "start": 0.945,
+    "end": 1.362
+   },
+   {
+    "w": "Fifty-eight",
+    "start": 1.705,
+    "end": 2.181
+   },
+   {
+    "w": "to",
+    "start": 2.193,
+    "end": 2.288
+   },
+   {
+    "w": "your",
+    "start": 2.3,
+    "end": 2.407
+   },
+   {
+    "w": "loan",
+    "start": 2.419,
+    "end": 2.776
+   },
+   {
+    "w": "The",
+    "start": 3.121,
+    "end": 3.312
+   },
+   {
+    "w": "other",
+    "start": 3.324,
+    "end": 3.514
+   },
+   {
+    "w": "forty-two",
+    "start": 3.526,
+    "end": 4.014
+   },
+   {
+    "w": "Gone",
+    "start": 4.36,
+    "end": 4.812
+   }
+  ]
+ },
+ {
+  "id": "s3",
+  "file": "s3.mp3",
+  "duration": 5.86,
+  "words": [
+   {
+    "w": "Thirty",
+    "start": 0.1,
+    "end": 0.433
+   },
+   {
+    "w": "dollars",
+    "start": 0.445,
+    "end": 0.814
+   },
+   {
+    "w": "goes",
+    "start": 0.826,
+    "end": 1.052
+   },
+   {
+    "w": "to",
+    "start": 1.064,
+    "end": 1.16
+   },
+   {
+    "w": "insurance",
+    "start": 1.171,
+    "end": 1.838
+   },
+   {
+    "w": "because",
+    "start": 2.029,
+    "end": 2.302
+   },
+   {
+    "w": "this",
+    "start": 2.314,
+    "end": 2.469
+   },
+   {
+    "w": "is",
+    "start": 2.481,
+    "end": 2.576
+   },
+   {
+    "w": "tornado",
+    "start": 2.588,
+    "end": 3.029
+   },
+   {
+    "w": "country",
+    "start": 3.04,
+    "end": 3.457
+   },
+   {
+    "w": "And",
+    "start": 3.8,
+    "end": 3.99
+   },
+   {
+    "w": "twelve",
+    "start": 4.002,
+    "end": 4.324
+   },
+   {
+    "w": "goes",
+    "start": 4.336,
+    "end": 4.538
+   },
+   {
+    "w": "to",
+    "start": 4.55,
+    "end": 4.633
+   },
+   {
+    "w": "property",
+    "start": 4.645,
+    "end": 5.05
+   },
+   {
+    "w": "tax",
+    "start": 5.062,
+    "end": 5.502
+   }
+  ]
+ },
+ {
+  "id": "s4",
+  "file": "s4.mp3",
+  "duration": 8.21,
+  "words": [
+   {
+    "w": "The",
+    "start": 0.1,
+    "end": 0.255
+   },
+   {
+    "w": "insurance",
+    "start": 0.267,
+    "end": 0.671
+   },
+   {
+    "w": "alone",
+    "start": 0.683,
+    "end": 1.017
+   },
+   {
+    "w": "is",
+    "start": 1.029,
+    "end": 1.171
+   },
+   {
+    "w": "about",
+    "start": 1.183,
+    "end": 1.421
+   },
+   {
+    "w": "five",
+    "start": 1.433,
+    "end": 1.79
+   },
+   {
+    "w": "hundred",
+    "start": 1.802,
+    "end": 2.088
+   },
+   {
+    "w": "sixty",
+    "start": 2.1,
+    "end": 2.493
+   },
+   {
+    "w": "dollars",
+    "start": 2.505,
+    "end": 2.874
+   },
+   {
+    "w": "a",
+    "start": 2.898,
+    "end": 2.933
+   },
+   {
+    "w": "month",
+    "start": 2.945,
+    "end": 3.35
+   },
+   {
+    "w": "Half",
+    "start": 3.693,
+    "end": 3.943
+   },
+   {
+    "w": "the",
+    "start": 3.955,
+    "end": 4.014
+   },
+   {
+    "w": "size",
+    "start": 4.026,
+    "end": 4.36
+   },
+   {
+    "w": "of",
+    "start": 4.371,
+    "end": 4.431
+   },
+   {
+    "w": "the",
+    "start": 4.443,
+    "end": 4.502
+   },
+   {
+    "w": "loan",
+    "start": 4.514,
+    "end": 4.717
+   },
+   {
+    "w": "itself",
+    "start": 4.729,
+    "end": 5.217
+   },
+   {
+    "w": "So",
+    "start": 5.562,
+    "end": 5.776
+   },
+   {
+    "w": "get",
+    "start": 5.788,
+    "end": 5.907
+   },
+   {
+    "w": "a",
+    "start": 5.919,
+    "end": 5.967
+   },
+   {
+    "w": "quote",
+    "start": 5.979,
+    "end": 6.24
+   },
+   {
+    "w": "before",
+    "start": 6.252,
+    "end": 6.538
+   },
+   {
+    "w": "you",
+    "start": 6.55,
+    "end": 6.657
+   },
+   {
+    "w": "fall",
+    "start": 6.669,
+    "end": 6.919
+   },
+   {
+    "w": "in",
+    "start": 6.931,
+    "end": 7.038
+   },
+   {
+    "w": "love",
+    "start": 7.05,
+    "end": 7.205
+   },
+   {
+    "w": "with",
+    "start": 7.217,
+    "end": 7.312
+   },
+   {
+    "w": "the",
+    "start": 7.324,
+    "end": 7.383
+   },
+   {
+    "w": "house",
+    "start": 7.395,
+    "end": 7.86
+   }
+  ]
+ },
+ {
+  "id": "s5",
+  "file": "s5.mp3",
+  "duration": 2.95,
+  "words": [
+   {
+    "w": "Can",
+    "start": 0.1,
+    "end": 0.302
+   },
+   {
+    "w": "your",
+    "start": 0.314,
+    "end": 0.398
+   },
+   {
+    "w": "city",
+    "start": 0.41,
+    "end": 0.636
+   },
+   {
+    "w": "beat",
+    "start": 0.648,
+    "end": 0.826
+   },
+   {
+    "w": "that",
+    "start": 0.838,
+    "end": 1.088
+   },
+   {
+    "w": "Tell",
+    "start": 1.431,
+    "end": 1.621
+   },
+   {
+    "w": "me",
+    "start": 1.633,
+    "end": 1.681
+   },
+   {
+    "w": "your",
+    "start": 1.693,
+    "end": 1.8
+   },
+   {
+    "w": "city",
+    "start": 1.812,
+    "end": 2.121
+   },
+   {
+    "w": "and",
+    "start": 2.133,
+    "end": 2.205
+   },
+   {
+    "w": "state",
+    "start": 2.217,
+    "end": 2.61
+   }
+  ]
+ }
+]

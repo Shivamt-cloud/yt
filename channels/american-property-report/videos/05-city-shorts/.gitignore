@@ -1,3 +1,5 @@
 # rebuilt by build_shorts.py
 shorts/*/assets/sfx/
 __pycache__/
+# copied from covers-v2 by build_shorts.py
+shorts/*/assets/bg.png
