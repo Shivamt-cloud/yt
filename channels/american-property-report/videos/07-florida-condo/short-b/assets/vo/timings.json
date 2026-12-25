@@ -1,0 +1,462 @@
+[
+ {
+  "id": "b1",
+  "file": "b1.mp3",
+  "duration": 8.06,
+  "words": [
+   {
+    "w": "Florida",
+    "start": 0.1,
+    "end": 0.637
+   },
+   {
+    "w": "Two",
+    "start": 1.0,
+    "end": 1.238
+   },
+   {
+    "w": "condos",
+    "start": 1.25,
+    "end": 1.65
+   },
+   {
+    "w": "in",
+    "start": 1.663,
+    "end": 1.725
+   },
+   {
+    "w": "Miami",
+    "start": 1.738,
+    "end": 2.25
+   },
+   {
+    "w": "Which",
+    "start": 2.612,
+    "end": 2.825
+   },
+   {
+    "w": "fee",
+    "start": 2.837,
+    "end": 2.938
+   },
+   {
+    "w": "scares",
+    "start": 2.95,
+    "end": 3.325
+   },
+   {
+    "w": "you",
+    "start": 3.337,
+    "end": 3.4
+   },
+   {
+    "w": "more",
+    "start": 3.413,
+    "end": 3.725
+   },
+   {
+    "w": "Twelve",
+    "start": 4.088,
+    "end": 4.438
+   },
+   {
+    "w": "hundred",
+    "start": 4.45,
+    "end": 4.75
+   },
+   {
+    "w": "and",
+    "start": 4.763,
+    "end": 4.85
+   },
+   {
+    "w": "sixty-five",
+    "start": 4.862,
+    "end": 5.562
+   },
+   {
+    "w": "dollars",
+    "start": 5.575,
+    "end": 6.15
+   },
+   {
+    "w": "or",
+    "start": 6.438,
+    "end": 6.513
+   },
+   {
+    "w": "five",
+    "start": 6.525,
+    "end": 6.825
+   },
+   {
+    "w": "hundred",
+    "start": 6.838,
+    "end": 7.113
+   },
+   {
+    "w": "and",
+    "start": 7.138,
+    "end": 7.237
+   },
+   {
+    "w": "fifty",
+    "start": 7.25,
+    "end": 7.688
+   }
+  ]
+ },
+ {
+  "id": "b2",
+  "file": "b2.mp3",
+  "duration": 7.01,
+  "words": [
+   {
+    "w": "The",
+    "start": 0.1,
+    "end": 0.263
+   },
+   {
+    "w": "high",
+    "start": 0.275,
+    "end": 0.488
+   },
+   {
+    "w": "one",
+    "start": 0.5,
+    "end": 0.725
+   },
+   {
+    "w": "is",
+    "start": 0.738,
+    "end": 0.825
+   },
+   {
+    "w": "the",
+    "start": 0.838,
+    "end": 0.912
+   },
+   {
+    "w": "middle",
+    "start": 0.925,
+    "end": 1.238
+   },
+   {
+    "w": "fee",
+    "start": 1.25,
+    "end": 1.5
+   },
+   {
+    "w": "in",
+    "start": 1.512,
+    "end": 1.637
+   },
+   {
+    "w": "newer",
+    "start": 1.65,
+    "end": 1.912
+   },
+   {
+    "w": "buildings",
+    "start": 1.925,
+    "end": 2.462
+   },
+   {
+    "w": "The",
+    "start": 2.825,
+    "end": 3.0
+   },
+   {
+    "w": "low",
+    "start": 3.013,
+    "end": 3.2
+   },
+   {
+    "w": "one",
+    "start": 3.212,
+    "end": 3.425
+   },
+   {
+    "w": "is",
+    "start": 3.438,
+    "end": 3.525
+   },
+   {
+    "w": "the",
+    "start": 3.538,
+    "end": 3.625
+   },
+   {
+    "w": "middle",
+    "start": 3.638,
+    "end": 3.95
+   },
+   {
+    "w": "fee",
+    "start": 3.962,
+    "end": 4.138
+   },
+   {
+    "w": "in",
+    "start": 4.15,
+    "end": 4.275
+   },
+   {
+    "w": "buildings",
+    "start": 4.287,
+    "end": 4.725
+   },
+   {
+    "w": "from",
+    "start": 4.737,
+    "end": 4.888
+   },
+   {
+    "w": "before",
+    "start": 4.9,
+    "end": 5.288
+   },
+   {
+    "w": "nineteen",
+    "start": 5.3,
+    "end": 5.85
+   },
+   {
+    "w": "ninety-five",
+    "start": 5.862,
+    "end": 6.625
+   }
+  ]
+ },
+ {
+  "id": "b3",
+  "file": "b3.mp3",
+  "duration": 5.9,
+  "words": [
+   {
+    "w": "The",
+    "start": 0.1,
+    "end": 0.312
+   },
+   {
+    "w": "older",
+    "start": 0.325,
+    "end": 0.588
+   },
+   {
+    "w": "building",
+    "start": 0.6,
+    "end": 0.925
+   },
+   {
+    "w": "needs",
+    "start": 0.938,
+    "end": 1.163
+   },
+   {
+    "w": "more",
+    "start": 1.175,
+    "end": 1.45
+   },
+   {
+    "w": "repairs",
+    "start": 1.462,
+    "end": 2.087
+   },
+   {
+    "w": "and",
+    "start": 2.288,
+    "end": 2.4
+   },
+   {
+    "w": "collects",
+    "start": 2.413,
+    "end": 2.837
+   },
+   {
+    "w": "less",
+    "start": 2.85,
+    "end": 3.087
+   },
+   {
+    "w": "than",
+    "start": 3.1,
+    "end": 3.238
+   },
+   {
+    "w": "half",
+    "start": 3.25,
+    "end": 3.513
+   },
+   {
+    "w": "the",
+    "start": 3.525,
+    "end": 3.6
+   },
+   {
+    "w": "money",
+    "start": 3.612,
+    "end": 3.962
+   },
+   {
+    "w": "So",
+    "start": 4.325,
+    "end": 4.562
+   },
+   {
+    "w": "who",
+    "start": 4.575,
+    "end": 4.713
+   },
+   {
+    "w": "pays",
+    "start": 4.725,
+    "end": 5.012
+   },
+   {
+    "w": "for",
+    "start": 5.025,
+    "end": 5.113
+   },
+   {
+    "w": "the",
+    "start": 5.125,
+    "end": 5.213
+   },
+   {
+    "w": "roof",
+    "start": 5.225,
+    "end": 5.537
+   }
+  ]
+ },
+ {
+  "id": "b4",
+  "file": "b4.mp3",
+  "duration": 4.97,
+  "words": [
+   {
+    "w": "You",
+    "start": 0.1,
+    "end": 0.287
+   },
+   {
+    "w": "might",
+    "start": 0.3,
+    "end": 0.625
+   },
+   {
+    "w": "In",
+    "start": 0.988,
+    "end": 1.2
+   },
+   {
+    "w": "one",
+    "start": 1.212,
+    "end": 1.412
+   },
+   {
+    "w": "bill",
+    "start": 1.425,
+    "end": 1.712
+   },
+   {
+    "w": "Low",
+    "start": 2.075,
+    "end": 2.35
+   },
+   {
+    "w": "fee",
+    "start": 2.362,
+    "end": 2.675
+   },
+   {
+    "w": "Ask",
+    "start": 3.038,
+    "end": 3.413
+   },
+   {
+    "w": "what's",
+    "start": 3.425,
+    "end": 3.575
+   },
+   {
+    "w": "in",
+    "start": 3.587,
+    "end": 3.65
+   },
+   {
+    "w": "the",
+    "start": 3.663,
+    "end": 3.725
+   },
+   {
+    "w": "savings",
+    "start": 3.737,
+    "end": 4.2
+   },
+   {
+    "w": "account",
+    "start": 4.213,
+    "end": 4.6
+   }
+  ]
+ },
+ {
+  "id": "b5",
+  "file": "b5.mp3",
+  "duration": 2.88,
+  "words": [
+   {
+    "w": "What's",
+    "start": 0.1,
+    "end": 0.338
+   },
+   {
+    "w": "your",
+    "start": 0.35,
+    "end": 0.438
+   },
+   {
+    "w": "condo",
+    "start": 0.45,
+    "end": 0.812
+   },
+   {
+    "w": "fee",
+    "start": 0.825,
+    "end": 1.137
+   },
+   {
+    "w": "and",
+    "start": 1.425,
+    "end": 1.562
+   },
+   {
+    "w": "what",
+    "start": 1.575,
+    "end": 1.762
+   },
+   {
+    "w": "year",
+    "start": 1.775,
+    "end": 1.938
+   },
+   {
+    "w": "was",
+    "start": 1.95,
+    "end": 2.075
+   },
+   {
+    "w": "it",
+    "start": 2.087,
+    "end": 2.188
+   },
+   {
+    "w": "built",
+    "start": 2.2,
+    "end": 2.5
+   }
+  ]
+ }
+]

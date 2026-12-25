@@ -42,6 +42,11 @@ ffmpeg -y -ss 20 -i out.mp4 -frames:v 1 frame.jpg
 ## Thumbnails
 One-frame HyperFrames projects (see `channels/american-property-report/videos/02-frozen-market-2027/build_thumbs.py`). Snapshot at 0.5 s and convert the PNG to JPG with `ffmpeg -q:v 2`. Long: 1920×1080, 3–5 huge words + one number + the visual. Short cover: 1080×1920.
 
+## Long "Why" videos (8 to 10 minutes, one place, one story)
+Start from `videos/07-florida-condo/`. `tools/film.py` holds the scene engine (`Film`, `shot`, `add`, `rows`, `lines`, `count`), `tools/shorts.py` the one for Shorts. Break the film into 4 parts at scene starts that have no transition, then run `render_long.sh <ABSOLUTE out.mp4>`. Give each video its own idea (07: an elevator going down, one cost per floor), not the same layout with new numbers.
+Put every number in `mathcheck.py` and assert it in the builder. When a refused or paywalled page is the only source for a fact, leave the fact out.
+Pictures: 190 ElevenLabs credits each, 433 when recomposing an existing picture. Check `account_get_usage` first.
+
 ## Kids videos
 `tools/kids_audio.py <out_dir> <seconds>` makes an original music-box loop plus pop/sparkle/boing effects. Voice: edge-tts `en-US-AnaNeural`, rate -8%, GAP 0.7. See `channels/kids-sample/lets-count-balloons/build.py`.
 

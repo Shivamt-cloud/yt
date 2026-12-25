@@ -46,9 +46,9 @@ Every number below still has to be researched before the script is written. If t
 | Mon Dec 28 | Short · scene | Texas: this new home's payment jumped $889 a month | ✅ scheduled: eXGBSuDkfdY |
 | Tue Dec 29 | LONG + Short · scene | 8 cities ranked (HD) + "Same payment, $73,000 apart" cut | ✅ long scheduled · 🛠 Short |
 | Wed Dec 30 | Short · duel | Oklahoma City vs Las Vegas (7 PM ET) | ✅ scheduled |
-| Thu Dec 31 | Short · news | This week's Freddie Mac rate: what it does to one payment | 🛠 |
-| Fri Jan 1 | LONG + Short · duel | Next Texas or California "Why" story (topic to choose) + Las Vegas vs Austin (7 PM ET) | 🛠 long · ✅ Short scheduled |
-| Sat Jan 2 | Short · scene | The Housing Market Is FROZEN: who wins in 2027? | ✅ ready, needs the new opening |
+| Thu Dec 31 | Short · scene | Miami condo fees: $1,265 or $550, which is scarier? (10 AM ET; deadline day for Florida's reserve studies) | ✅ made, not uploaded (`07-florida-condo`) |
+| Fri Jan 1 | LONG + Short · duel | Why a Cheap Florida Condo Can Cost More Than a House (5 PM ET = Sat 3:30 AM IST) + Las Vegas vs Austin (7 PM ET) | ✅ long made, not uploaded (`07-florida-condo`) · ✅ Short scheduled |
+| Sat Jan 2 | Short · scene | Florida condo: a $134,000 bill for each owner (10 AM ET) | ✅ made, not uploaded (`07-florida-condo`) |
 | Sun Jan 3 | Short · funny | Boomer vs first-time buyer: same house, two prices | 🛠 |
 | Mon Jan 4 | Short · funny | The house payment you were quoted vs the one you get | 🛠 |
 | Tue Jan 5 | LONG + Short · news | Should You Wait for Mortgage Rates to Drop? + one-year cost of waiting | 🛠 |
@@ -61,7 +61,7 @@ Every number below still has to be researched before the script is written. If t
 **Decide on Jan 10 by:** share who stayed (not swiped), average view duration, and U.S. viewers. Post count is not the goal.
 
 **Already posted early from the old plan:** Denver, Phoenix, Charlotte, Austin vs Denver, Chicago, Houston.
-**Saved ideas from the old plan:** Dallas vs Houston: where the monthly bill hurts more; Should You Wait for Mortgage Rates to Drop? (The Math Says No); Waiting for 6% Rates? Here's What One Year Costs; This State Pays $8,471 a Year for Home Insurance; Rent vs. Buy in 2027: The Real Math Nobody Shows You; Rent vs. Buy in 30 Seconds; Can the Average American Still Afford the Average Home?.
+**Saved ideas from the old plan:** The Housing Market Is FROZEN: who wins in 2027 (ready, needs the new opening); this week's Freddie Mac rate in one payment; Texas 1.99% builder rate trap; California FAIR Plan +29%; Dallas vs Houston: where the monthly bill hurts more; Should You Wait for Mortgage Rates to Drop? (The Math Says No); Waiting for 6% Rates? Here's What One Year Costs; This State Pays $8,471 a Year for Home Insurance; Rent vs. Buy in 2027: The Real Math Nobody Shows You; Rent vs. Buy in 30 Seconds; Can the Average American Still Afford the Average Home?.
 
 ---
 
