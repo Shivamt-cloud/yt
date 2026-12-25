@@ -1,0 +1,507 @@
+[
+ {
+  "id": "a1",
+  "file": "a1.mp3",
+  "duration": 8.26,
+  "words": [
+   {
+    "w": "Las Vegas, Nevada",
+    "start": 0.1,
+    "end": 1.524
+   },
+   {
+    "w": "or",
+    "start": 1.79,
+    "end": 1.894
+   },
+   {
+    "w": "Chicago, Illinois",
+    "start": 1.906,
+    "end": 3.167
+   },
+   {
+    "w": "One",
+    "start": 3.499,
+    "end": 3.754
+   },
+   {
+    "w": "home",
+    "start": 3.765,
+    "end": 4.008
+   },
+   {
+    "w": "is",
+    "start": 4.043,
+    "end": 4.136
+   },
+   {
+    "w": "seventy-three",
+    "start": 4.147,
+    "end": 4.714
+   },
+   {
+    "w": "thousand",
+    "start": 4.726,
+    "end": 5.108
+   },
+   {
+    "w": "dollars",
+    "start": 5.119,
+    "end": 5.42
+   },
+   {
+    "w": "cheaper",
+    "start": 5.432,
+    "end": 5.849
+   },
+   {
+    "w": "Guess",
+    "start": 6.184,
+    "end": 6.439
+   },
+   {
+    "w": "which",
+    "start": 6.45,
+    "end": 6.589
+   },
+   {
+    "w": "one",
+    "start": 6.601,
+    "end": 6.786
+   },
+   {
+    "w": "costs",
+    "start": 6.798,
+    "end": 7.156
+   },
+   {
+    "w": "less",
+    "start": 7.168,
+    "end": 7.365
+   },
+   {
+    "w": "every",
+    "start": 7.376,
+    "end": 7.527
+   },
+   {
+    "w": "month",
+    "start": 7.538,
+    "end": 7.92
+   }
+  ]
+ },
+ {
+  "id": "a2",
+  "file": "a2.mp3",
+  "duration": 6.65,
+  "words": [
+   {
+    "w": "Chicago",
+    "start": 0.1,
+    "end": 0.76
+   },
+   {
+    "w": "is",
+    "start": 0.771,
+    "end": 0.887
+   },
+   {
+    "w": "the",
+    "start": 0.899,
+    "end": 0.957
+   },
+   {
+    "w": "cheaper",
+    "start": 0.968,
+    "end": 1.315
+   },
+   {
+    "w": "home",
+    "start": 1.327,
+    "end": 1.57
+   },
+   {
+    "w": "So",
+    "start": 1.902,
+    "end": 2.11
+   },
+   {
+    "w": "the",
+    "start": 2.122,
+    "end": 2.203
+   },
+   {
+    "w": "loan",
+    "start": 2.214,
+    "end": 2.457
+   },
+   {
+    "w": "is",
+    "start": 2.469,
+    "end": 2.608
+   },
+   {
+    "w": "three",
+    "start": 2.619,
+    "end": 2.816
+   },
+   {
+    "w": "hundred",
+    "start": 2.828,
+    "end": 3.14
+   },
+   {
+    "w": "ninety-three",
+    "start": 3.152,
+    "end": 3.649
+   },
+   {
+    "w": "dollars",
+    "start": 3.661,
+    "end": 4.055
+   },
+   {
+    "w": "less",
+    "start": 4.066,
+    "end": 4.263
+   },
+   {
+    "w": "a",
+    "start": 4.275,
+    "end": 4.309
+   },
+   {
+    "w": "month",
+    "start": 4.321,
+    "end": 4.68
+   },
+   {
+    "w": "Easy",
+    "start": 5.015,
+    "end": 5.374
+   },
+   {
+    "w": "win",
+    "start": 5.386,
+    "end": 5.698
+   },
+   {
+    "w": "right",
+    "start": 6.057,
+    "end": 6.312
+   }
+  ]
+ },
+ {
+  "id": "a3",
+  "file": "a3.mp3",
+  "duration": 7.18,
+  "words": [
+   {
+    "w": "Wait",
+    "start": 0.1,
+    "end": 0.47
+   },
+   {
+    "w": "Now",
+    "start": 0.802,
+    "end": 1.092
+   },
+   {
+    "w": "add",
+    "start": 1.103,
+    "end": 1.242
+   },
+   {
+    "w": "property",
+    "start": 1.254,
+    "end": 1.67
+   },
+   {
+    "w": "tax",
+    "start": 1.682,
+    "end": 2.041
+   },
+   {
+    "w": "and",
+    "start": 2.052,
+    "end": 2.133
+   },
+   {
+    "w": "insurance",
+    "start": 2.145,
+    "end": 2.747
+   },
+   {
+    "w": "Chicago",
+    "start": 3.082,
+    "end": 3.615
+   },
+   {
+    "w": "pays",
+    "start": 3.626,
+    "end": 3.974
+   },
+   {
+    "w": "three",
+    "start": 3.985,
+    "end": 4.17
+   },
+   {
+    "w": "hundred",
+    "start": 4.182,
+    "end": 4.46
+   },
+   {
+    "w": "fifty-nine",
+    "start": 4.471,
+    "end": 5.027
+   },
+   {
+    "w": "dollars",
+    "start": 5.038,
+    "end": 5.374
+   },
+   {
+    "w": "more",
+    "start": 5.386,
+    "end": 5.698
+   },
+   {
+    "w": "There",
+    "start": 6.034,
+    "end": 6.242
+   },
+   {
+    "w": "goes",
+    "start": 6.254,
+    "end": 6.474
+   },
+   {
+    "w": "the",
+    "start": 6.485,
+    "end": 6.578
+   },
+   {
+    "w": "win",
+    "start": 6.589,
+    "end": 6.844
+   }
+  ]
+ },
+ {
+  "id": "a4",
+  "file": "a4.mp3",
+  "duration": 7.7,
+  "words": [
+   {
+    "w": "Final",
+    "start": 0.1,
+    "end": 0.47
+   },
+   {
+    "w": "score",
+    "start": 0.482,
+    "end": 0.864
+   },
+   {
+    "w": "Las",
+    "start": 1.196,
+    "end": 1.52
+   },
+   {
+    "w": "Vegas",
+    "start": 1.532,
+    "end": 1.983
+   },
+   {
+    "w": "twenty-five",
+    "start": 2.099,
+    "end": 2.515
+   },
+   {
+    "w": "hundred",
+    "start": 2.527,
+    "end": 2.781
+   },
+   {
+    "w": "and",
+    "start": 2.793,
+    "end": 2.886
+   },
+   {
+    "w": "seven",
+    "start": 2.897,
+    "end": 3.268
+   },
+   {
+    "w": "Chicago",
+    "start": 3.603,
+    "end": 4.228
+   },
+   {
+    "w": "twenty-four",
+    "start": 4.437,
+    "end": 4.888
+   },
+   {
+    "w": "seventy-three",
+    "start": 4.9,
+    "end": 5.559
+   },
+   {
+    "w": "Just",
+    "start": 5.895,
+    "end": 6.15
+   },
+   {
+    "w": "thirty-four",
+    "start": 6.161,
+    "end": 6.624
+   },
+   {
+    "w": "dollars",
+    "start": 6.636,
+    "end": 6.971
+   },
+   {
+    "w": "apart",
+    "start": 6.983,
+    "end": 7.365
+   }
+  ]
+ },
+ {
+  "id": "a5",
+  "file": "a5.mp3",
+  "duration": 7.99,
+  "words": [
+   {
+    "w": "And",
+    "start": 0.1,
+    "end": 0.285
+   },
+   {
+    "w": "after",
+    "start": 0.297,
+    "end": 0.505
+   },
+   {
+    "w": "the",
+    "start": 0.517,
+    "end": 0.598
+   },
+   {
+    "w": "loan",
+    "start": 0.609,
+    "end": 0.818
+   },
+   {
+    "w": "is",
+    "start": 0.829,
+    "end": 0.922
+   },
+   {
+    "w": "paid",
+    "start": 0.933,
+    "end": 1.176
+   },
+   {
+    "w": "off",
+    "start": 1.188,
+    "end": 1.489
+   },
+   {
+    "w": "Las",
+    "start": 1.821,
+    "end": 2.156
+   },
+   {
+    "w": "Vegas",
+    "start": 2.168,
+    "end": 2.481
+   },
+   {
+    "w": "still",
+    "start": 2.492,
+    "end": 2.712
+   },
+   {
+    "w": "pays",
+    "start": 2.724,
+    "end": 3.048
+   },
+   {
+    "w": "two",
+    "start": 3.059,
+    "end": 3.244
+   },
+   {
+    "w": "ninety-four",
+    "start": 3.256,
+    "end": 3.765
+   },
+   {
+    "w": "a",
+    "start": 3.777,
+    "end": 3.812
+   },
+   {
+    "w": "month",
+    "start": 3.823,
+    "end": 4.205
+   },
+   {
+    "w": "Chicago",
+    "start": 4.541,
+    "end": 5.108
+   },
+   {
+    "w": "pays",
+    "start": 5.119,
+    "end": 5.432
+   },
+   {
+    "w": "six",
+    "start": 5.444,
+    "end": 5.698
+   },
+   {
+    "w": "fifty-three",
+    "start": 5.71,
+    "end": 6.3
+   },
+   {
+    "w": "So",
+    "start": 6.636,
+    "end": 6.867
+   },
+   {
+    "w": "which",
+    "start": 6.879,
+    "end": 7.029
+   },
+   {
+    "w": "one",
+    "start": 7.041,
+    "end": 7.145
+   },
+   {
+    "w": "would",
+    "start": 7.157,
+    "end": 7.249
+   },
+   {
+    "w": "you",
+    "start": 7.261,
+    "end": 7.307
+   },
+   {
+    "w": "pick",
+    "start": 7.319,
+    "end": 7.654
+   }
+  ]
+ }
+]

@@ -44,7 +44,7 @@ Every number below still has to be researched before the script is written. If t
 |---|---|---|---|
 | Sun Dec 27 | LONG + Short · duel | Why a New Texas Home Can Suddenly Cost $889 More a Month (5 PM ET = Mon 3:30 AM IST) + Same $400K Texas house, $440 a month apart (10 AM ET = 8:30 PM IST) | ✅ scheduled: long K0Lao8KqgwU, Short kLb1-d7uNCI (`06-texas-year-two`) |
 | Mon Dec 28 | Short · scene | Texas: this new home's payment jumped $889 a month | ✅ scheduled: eXGBSuDkfdY |
-| Tue Dec 29 | LONG + Short · scene | 8 cities ranked (HD) + "Same payment, $73,000 apart" cut | ✅ long scheduled · 🛠 Short |
+| Tue Dec 29 | LONG + Short · scene | 8 cities ranked (HD) + "Same payment, $73,000 apart" cut | ✅ both scheduled (Short GRbJ_Gaqnck, 10 AM ET, `08-vegas-vs-chicago`) |
 | Wed Dec 30 | Short · duel | Oklahoma City vs Las Vegas (7 PM ET) | ✅ scheduled |
 | Thu Dec 31 | Short · scene | Miami condo fees: $1,265 or $550, which is scarier? (10 AM ET; deadline day for Florida's reserve studies) | ✅ scheduled (`07-florida-condo`) |
 | Fri Jan 1 | LONG + Short · duel | Why a Cheap Florida Condo Can Cost More Than a House (5 PM ET = Sat 3:30 AM IST) + Las Vegas vs Austin (7 PM ET) | ✅ long scheduled (`07-florida-condo`) · ✅ Short scheduled |
