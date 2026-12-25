@@ -17,3 +17,22 @@ def make(n, img, sign, num, size, top, tag, ts):
 
 make("a", "couple", "FLORIDA CONDO", "$134,000", 208, 370, "EACH OWNER!", 104)
 make("b", "facade", "$295K FLORIDA CONDO", "NOT CHEAP", 180, 380, "WHY?!", 150)
+
+
+def raw(n, h):
+    (H / f"thumb-{n}/index.html").write_text(page(1920, 1080, 1, f'<div class="clip" id="cv" data-start="0" data-duration="1">{h}</div>', "", CSS))
+
+
+# c: the condo is the bait on a mousetrap
+raw("c", '''<div class="full" style="background:url(assets/trap.jpg) center/cover;filter:saturate(1.15) contrast(1.05)"></div>
+<div class="full" style="background:linear-gradient(90deg,rgba(0,60,170,.45),transparent 48%)"></div>
+<div class="t" style="left:60px;top:70px;font-size:142px;color:#fff;paint-order:stroke fill;-webkit-text-stroke:22px #060B1E">FLORIDA</div>
+<div class="t num" style="left:48px;top:235px;font-size:216px">CHEAP?</div>
+<div class="t tag" style="left:60px;top:540px;font-size:150px">OR BAIT?</div>''')
+# d: the bait on the left, the owners' faces on the right
+raw("d", '''<div class="full" style="background:url(assets/trap.jpg);background-size:1920px;background-position:-660px 0;filter:saturate(1.15)"></div>
+<div class="full" style="clip-path:polygon(53% 0,100% 0,100% 100%,45% 100%);background:#fff"></div>
+<div class="full" style="clip-path:polygon(54% 0,100% 0,100% 100%,46% 100%);background:url(assets/couple.jpg);background-size:2208px;background-position:-200px -70px;filter:brightness(1.55) saturate(1.2) contrast(1.05)"></div>
+<div class="t sign" style="left:50px;top:50px;font-size:78px">FLORIDA CONDO</div>
+<div class="t num" style="left:36px;top:800px;font-size:250px">$134,000</div>
+<div class="t tag" style="left:1290px;top:850px;font-size:120px">BILL?!</div>''')

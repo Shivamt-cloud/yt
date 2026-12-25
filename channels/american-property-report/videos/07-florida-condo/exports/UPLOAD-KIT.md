@@ -2,7 +2,7 @@
 
 ## Long video: `florida-condo-long.mp4`
 **When:** Fri Jan 1, 2027, 5:00 PM ET = Sat Jan 2, 3:30 AM IST
-**Thumbnail:** `thumbnail-long-a.jpg` (the couple). Spare for an A/B test: `thumbnail-long-b.jpg`
+**Thumbnail:** `thumbnail-long-c.jpg` (condo on a mousetrap). For an A/B test: `thumbnail-long-d.jpg` (trap + couple). Older versions: a, b
 
 **Title:** Why a Cheap Florida Condo Can Cost More Than a House
 
