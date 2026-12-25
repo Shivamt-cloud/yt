@@ -42,8 +42,8 @@ Every number below still has to be researched before the script is written. If t
 
 | Date (ET) | Type | Topic | Status |
 |---|---|---|---|
-| Sun Dec 27 | LONG + Short · duel | Why a New Texas Home Can Suddenly Cost $889 More a Month (5 PM ET = Mon 3:30 AM IST) + Same $400K Texas house, $440 a month apart (10 AM ET = 8:30 PM IST) | 🎬 made, not uploaded (`06-texas-year-two`) |
-| Mon Dec 28 | Short · scene | Texas: this new home's payment jumped $889 a month | 🎬 made, not uploaded |
+| Sun Dec 27 | LONG + Short · duel | Why a New Texas Home Can Suddenly Cost $889 More a Month (5 PM ET = Mon 3:30 AM IST) + Same $400K Texas house, $440 a month apart (10 AM ET = 8:30 PM IST) | ✅ scheduled: long K0Lao8KqgwU, Short kLb1-d7uNCI (`06-texas-year-two`) |
+| Mon Dec 28 | Short · scene | Texas: this new home's payment jumped $889 a month | ✅ scheduled: eXGBSuDkfdY |
 | Tue Dec 29 | LONG + Short · scene | 8 cities ranked (HD) + "Same payment, $73,000 apart" cut | ✅ long scheduled · 🛠 Short |
 | Wed Dec 30 | Short · duel | Oklahoma City vs Las Vegas (7 PM ET) | ✅ scheduled |
 | Thu Dec 31 | Short · news | This week's Freddie Mac rate: what it does to one payment | 🛠 |

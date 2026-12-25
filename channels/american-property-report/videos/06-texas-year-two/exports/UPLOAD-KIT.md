@@ -3,7 +3,7 @@
 ## 1. Long video (8:08)
 **Post:** Sun Dec 27, 5:00 PM ET = Mon Dec 28, 3:30 AM IST (Property Ticker posts between 3:07 and 6:41 PM ET)
 **Title:** Why a New Texas Home Can Suddenly Cost $889 More a Month
-**Thumbnail:** thumbnail-long.jpg
+**Thumbnail:** thumbnail-long-b.jpg (the couple, chosen Dec 26)
 
 **Description:**
 A brand new $400,000 house near Katy, Texas can come with a payment that jumps $889 a month in year two. The price didn't change. The rate didn't change. Here is why, and four questions to ask before you sign.
