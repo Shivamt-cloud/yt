@@ -1,7 +1,7 @@
 # Upload kit: the Texas year-two story
 
 ## 1. Long video (8:08)
-**Post:** Fri Jan 1, 2:00 PM ET = Sat Jan 2, 12:30 AM IST
+**Post:** Sun Dec 27, 5:00 PM ET = Mon Dec 28, 3:30 AM IST (Property Ticker posts between 3:07 and 6:41 PM ET)
 **Title:** Why a New Texas Home Can Suddenly Cost $889 More a Month
 **Thumbnail:** thumbnail-long.jpg
 
@@ -43,11 +43,13 @@ For education only. Not financial, tax or legal advice. Pictures are AI-made ill
 **YouTube's AI question:** the pictures look real and are AI-made, so answer Yes if YouTube asks about realistic altered or synthetic content.
 
 ## 2. Short A: short-year-two.mp4 (32 s)
-**Post:** Mon Jan 4, 10:00 AM ET = 8:30 PM IST. Related video: the long video above.
+**Cover:** cover-short-year-two.jpg (same as the opening second)
+**Post:** Mon Dec 28, 10:00 AM ET = 8:30 PM IST. Related video: the long video above.
 **Title:** Texas: This New Home's Payment Jumped $889 a Month 😳 #shorts
 **Description:** The first tax bill was for the dirt, not the house. Worked example, see the full video. #Texas #RealEstate #HomeBuying
 
 ## 3. Short B: short-mud-tax.mp4 (28 s)
-**Post:** Mon Dec 28, 10:00 AM ET = 8:30 PM IST
+**Cover:** cover-short-mud-tax.jpg (same as the opening second)
+**Post:** Sun Dec 27, 10:00 AM ET = 8:30 PM IST
 **Title:** Texas: Same $400K House, $440 a Month Apart 🤯 #shorts
 **Description:** Fort Bend County, Texas: one MUD charges 18 cents per $100, the highest charge $1.50. Would you check before you buy? #Texas #PropertyTax #HomeBuying

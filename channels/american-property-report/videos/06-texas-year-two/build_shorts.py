@@ -8,6 +8,9 @@ CSS = """#grid,.stripe{display:none}#root{background:#050C1C}.full{position:abso
 .l{font-family:Montserrat;font-weight:800;line-height:1.15;text-shadow:0 4px 18px rgba(0,0,0,.85)}
 .y{color:#FFC857}.r{color:#FF6B73}.g{color:#5BE3A6}.red{display:inline-block;background:#D7263D;color:#fff;border-radius:20px;padding:18px 44px 22px;text-shadow:none}
 .pic{position:absolute;inset:0;background-size:cover;background-position:center}.band{position:absolute;left:0;top:640px;width:1080px;height:608px;overflow:hidden;box-shadow:0 0 90px #000;border-top:6px solid #fff;border-bottom:6px solid #fff}
+.o{paint-order:stroke fill;-webkit-text-stroke:22px #060B1E;filter:drop-shadow(0 12px 22px rgba(0,0,0,.7));text-shadow:none}
+.sign{display:inline-block;background:#0B6B45;border:8px solid #fff;border-radius:26px;padding:16px 38px 20px;color:#fff;letter-spacing:-.01em;box-shadow:0 14px 40px rgba(0,0,0,.6);text-shadow:none}
+.wb{background:#fff;border-top:14px solid #D7263D;color:#0A1F44;padding:28px 0 38px;letter-spacing:-.04em;text-shadow:none}
 .cap{text-shadow:0 4px 16px #000,0 0 6px #000;color:#fff!important}"""
 
 
@@ -46,7 +49,7 @@ def make(name, plan, tail_note):
 
 def a(k, st, T, bg, tx, js, body):
     bg(0, st("a2"), "sinkv", (1.0, 1.14), .15)
-    tx(0, st("a2"), 220, 78, "NEW TEXAS HOME", "l"); tx(0, st("a2"), 330, 290, '<span class="y">+$889</span>'); tx(0, st("a2"), 630, 76, "A MONTH IN YEAR 2", "l")
+    tx(0, st("a2"), 300, 88, '<span class="sign">NEW TEXAS HOME</span>'); tx(0, st("a2"), 480, 300, "+$889", "f o y"); tx(0, st("a2"), 1235, 132, '<div class="wb">A MONTH?!</div>')
     q = k("a2", "On"); bg(st("a2"), q, "house", (1.0, 1.1), .3, "house"); tx(st("a2") + .1, q, 260, 76, "YEAR 1 PROPERTY TAX", "l", "tick"); tx(k("a2", "fiftyone"), q, 370, 230, '<span class="g">$151</span>'); tx(k("a2", "why"), q, 1290, 90, "WHY SO LOW?")
     bg(q, st("a3"), "dirt", (1.0, 1.1), .3, "dirt"); tx(k("a2", "January"), st("a3"), 260, 130, "JANUARY 1"); tx(k("a2", "dirt"), st("a3"), 410, 190, '<span class="y">DIRT</span>')
     i = bg(st("a3"), st("a4"), "dirt", (1.0, 1.0), .3, "house"); js.append(f"tl.fromTo('#{i}w',{{clipPath:'inset(100% 0 0 0)'}},{{clipPath:'inset(0% 0 0 0)',duration:1.6,ease:'power1.inOut'}},{st('a3')+.3:.2f});")
@@ -59,7 +62,8 @@ def b(k, st, T, bg, tx, js, body):
     def split(l, r, y=640):
         return f'<div style="position:relative;height:260px"><span class="g" style="position:absolute;left:0;width:540px">{l}</span><span class="r" style="position:absolute;left:540px;width:540px">{r}</span></div>'
     bg(0, st("b2"), "streetv", (1.0, 1.08), .12)
-    tx(0, st("b2"), 215, 70, "FORT BEND COUNTY, TEXAS", "l"); tx(0, st("b2"), 320, 96, "SAME $400K HOUSE"); tx(k("b1", "One"), st("b2"), 1130, 104, '<span class="red">+$440 A MONTH</span>')
+    tx(0, st("b2"), 215, 54, "FORT BEND COUNTY, TEXAS", "l"); tx(0, st("b2"), 310, 74, '<span class="sign">SAME $400K HOUSE</span>'); tx(0, st("b2"), 530, 178, split("$60", "$500"), "f o")
+    tx(0, k("b1", "One"), 1235, 132, '<div class="wb">A MONTH?!</div>'); tx(k("b1", "One"), st("b2"), 1235, 132, '<div class="wb">$440 APART!</div>')
     bg(st("b2"), st("b3"), "streetv", (1.08, 1.2), .3); tx(st("b2") + .05, st("b3"), 270, 100, '<s style="opacity:.8">SCHOOL</s>', "f", "tick", "pop"); tx(k("b2", "county"), st("b3"), 400, 100, '<s style="opacity:.8">COUNTY</s>', "f", "tick", "pop"); tx(k("b2", "MUD"), st("b3"), 550, 300, '<span class="y">MUD</span>')
     q = k("b3", "This"); bg(st("b3"), q, "pipes", (1.0, 1.18), .3, "pipes"); tx(st("b3") + .1, q, 260, 88, "THE TAX FOR THE<br>PIPES UNDER YOU", "l", "tick"); tx(k("b3", "water"), q, 1290, 84, "WATER + SEWER", "l", "tick")
     bg(q, st("b5"), "streetv", (1.0, 1.1), .12); tx(q, k("b4", "Thats"), 215, 70, "MUD TAX PER $100", "l", "tick"); tx(k("b4", "Thats"), st("b5"), 215, 70, "ON A $400K HOUSE", "l", "tick"); tx(k("b3", "eighteen"), k("b4", "Thats"), 320, 180, split("18&cent;", "")); tx(k("b3", "fifty"), k("b4", "Thats"), 320, 180, split("", "$1.50"))
