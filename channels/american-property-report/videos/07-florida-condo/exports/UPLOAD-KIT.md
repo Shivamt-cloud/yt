@@ -1,5 +1,7 @@
 # Upload kit: Florida condo (video 07)
 
+**On YouTube as private drafts since Dec 26 (not scheduled):** long `_v4R6H8IudM` (end screen to the Texas video is set) · Short A `3bpfggzZGh0` · Short B `Sv0DBKTz8Nc`. After the long video is public, link both Shorts to it as Related video.
+
 ## Long video: `florida-condo-long.mp4`
 **When:** Fri Jan 1, 2027, 5:00 PM ET = Sat Jan 2, 3:30 AM IST
 **Thumbnail (chosen Dec 26):** `thumbnail-long-d.jpg` (trap + couple). For an A/B test: `thumbnail-long-c.jpg` (condo on a mousetrap). Older versions: a, b
@@ -55,7 +57,7 @@ People and buildings shown are illustrations, not the real owners or the real bu
 **Cover:** `cover-short-134k-bill.jpg`
 **Title:** Florida Condo: A $134,000 Bill for EACH Owner 😳 #shorts
 **Description:** North Miami, Florida. One bayfront condo building, about $30 million of work, roughly $134,000 per owner. One unit was listed at $350,000 and sold for $110,000. Before you buy a condo, ask for the reserve study. Would you still buy the view?
-Sources: The Wall Street Journal, Axios Miami, Yahoo Finance (2024). People shown are illustrations. For education only.
+Sources: The Wall Street Journal, Axios Miami, Yahoo Finance (2024). People and buildings shown are illustrations. For education only.
 #floridarealestate #condo #miami
 
 ## Short B: `short-miami-fees.mp4`
