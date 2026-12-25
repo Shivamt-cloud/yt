@@ -25,3 +25,10 @@ The user is in India and the audience is in the U.S.: always give post times in 
 ## Monetization rules to remember (as of Dec 2026)
 - YouTube Partner Program from **Feb 1, 2027**: 1,000 subscribers + 8,000 watch hours in 12 months, or 20M Shorts views in 90 days.
 - "Inauthentic content" policy (July 15, 2026): mass-produced, templated or repetitive videos aren't paid. Make each video original.
+
+## Reference channel for The American Property Report: Property Ticker
+Use https://www.youtube.com/channel/UCLUaFgsiRuBZh5hLZo2NoCw as the style reference for every long video and the Shorts cut from it.
+- One story about one place. Title starts with "Why ...". 9 to 13 minutes. Texas and California do best there.
+- Thumbnail: one real-looking photo, 2 to 3 words in one bold bar. No crowd of numbers.
+- Follow the format only. Never copy its scripts, titles, pictures or logo; do our own research.
+- No AI-made human host. YouTube does not monetize AI personas that present themselves as experts on finance. Narrator voice over scenes, maps and charts instead.

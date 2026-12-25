@@ -22,3 +22,11 @@ reference-repos/
 *api_key*
 
 .DS_Store
+
+# Generated render folders for split long videos
+channels/*/videos/*/part[0-9]/
+.list.txt
+.graph.txt
+
+# Generated sound for this video (43 MB; render_long.sh makes it again)
+channels/american-property-report/videos/06-texas-year-two/*/assets/sfx/

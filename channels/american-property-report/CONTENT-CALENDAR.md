@@ -35,6 +35,7 @@ Status key: ✅ ready · 🛠 to make · 📊 review
 
 ## New pace from Dec 27: 1 Short a day + 2 long videos a week (two-week test)
 **Slots:** Shorts daily 10 AM ET (8:30 PM IST). Long videos Tue and Fri 2 PM ET (Wed and Sat 12:30 AM IST).
+**Reference channel:** Property Ticker (format only, never copied; no AI host).
 **Long videos change:** 8 to 10 minutes, one story about one place, "Why ..." title, 2 to 3 word thumbnail. Texas first.
 **Shorts change:** rotate four types so they never look like one template: city duel · funny homebuyer moment · one scene from the long video · this week's news.
 Every number below still has to be researched before the script is written. If the research does not support a title, change the title.
@@ -42,14 +43,14 @@ Every number below still has to be researched before the script is written. If t
 | Date (ET) | Type | Topic | Status |
 |---|---|---|---|
 | Sun Dec 27 | Short · funny | The house payment you were quoted vs the one you get | 🛠 |
-| Mon Dec 28 | Short · duel | Dallas vs Houston: where the monthly bill hurts more | 🛠 |
+| Mon Dec 28 | Short · duel | Same $400K Texas house, $440 a month apart (MUD tax) | 🎬 made, not uploaded (`06-texas-year-two`) |
 | Tue Dec 29 | LONG + Short · scene | 8 cities ranked (HD) + "Same payment, $73,000 apart" cut | ✅ long scheduled · 🛠 Short |
 | Wed Dec 30 | Short · duel | Oklahoma City vs Las Vegas (7 PM ET) | ✅ scheduled |
 | Thu Dec 31 | Short · news | This week's Freddie Mac rate: what it does to one payment | 🛠 |
-| Fri Jan 1 | LONG + Short · duel | Why Texas homeowners still pay so much after prices fell + Las Vegas vs Austin (7 PM ET) | 🛠 long · ✅ Short scheduled |
+| Fri Jan 1 | LONG + Short · duel | Why a New Texas Home Can Suddenly Cost $889 More a Month + Las Vegas vs Austin (7 PM ET) | 🎬 long made, not uploaded · ✅ Short scheduled |
 | Sat Jan 2 | Short · scene | The Housing Market Is FROZEN: who wins in 2027? | ✅ ready, needs the new opening |
 | Sun Jan 3 | Short · funny | Boomer vs first-time buyer: same house, two prices | 🛠 |
-| Mon Jan 4 | Short · scene | One scene from the Texas video | 🛠 |
+| Mon Jan 4 | Short · scene | Texas: this new home's payment jumped $889 a month | 🎬 made, not uploaded |
 | Tue Jan 5 | LONG + Short · news | Should You Wait for Mortgage Rates to Drop? + one-year cost of waiting | 🛠 |
 | Wed Jan 6 | Short · duel | Miami vs Tampa: home insurance | 🛠 |
 | Thu Jan 7 | Short · news | This week's mortgage rate, one city | 🛠 |
@@ -60,7 +61,7 @@ Every number below still has to be researched before the script is written. If t
 **Decide on Jan 10 by:** share who stayed (not swiped), average view duration, and U.S. viewers. Post count is not the goal.
 
 **Already posted early from the old plan:** Denver, Phoenix, Charlotte, Austin vs Denver, Chicago, Houston.
-**Saved ideas from the old plan:** Should You Wait for Mortgage Rates to Drop? (The Math Says No); Waiting for 6% Rates? Here's What One Year Costs; This State Pays $8,471 a Year for Home Insurance; Rent vs. Buy in 2027: The Real Math Nobody Shows You; Rent vs. Buy in 30 Seconds; Can the Average American Still Afford the Average Home?.
+**Saved ideas from the old plan:** Dallas vs Houston: where the monthly bill hurts more; Should You Wait for Mortgage Rates to Drop? (The Math Says No); Waiting for 6% Rates? Here's What One Year Costs; This State Pays $8,471 a Year for Home Insurance; Rent vs. Buy in 2027: The Real Math Nobody Shows You; Rent vs. Buy in 30 Seconds; Can the Average American Still Afford the Average Home?.
 
 ---
 

@@ -1,0 +1,377 @@
+[
+ {
+  "id": "b1",
+  "file": "b1.mp3",
+  "duration": 8.02,
+  "words": [
+   {
+    "w": "Fort",
+    "start": 0.1,
+    "end": 0.425
+   },
+   {
+    "w": "Bend",
+    "start": 0.438,
+    "end": 0.6
+   },
+   {
+    "w": "County",
+    "start": 0.613,
+    "end": 1.038
+   },
+   {
+    "w": "Texas",
+    "start": 1.15,
+    "end": 1.7
+   },
+   {
+    "w": "Same",
+    "start": 2.062,
+    "end": 2.4
+   },
+   {
+    "w": "four",
+    "start": 2.413,
+    "end": 2.638
+   },
+   {
+    "w": "hundred",
+    "start": 2.65,
+    "end": 2.913
+   },
+   {
+    "w": "thousand",
+    "start": 2.925,
+    "end": 3.275
+   },
+   {
+    "w": "dollar",
+    "start": 3.288,
+    "end": 3.575
+   },
+   {
+    "w": "house",
+    "start": 3.587,
+    "end": 4.0
+   },
+   {
+    "w": "One",
+    "start": 4.362,
+    "end": 4.65
+   },
+   {
+    "w": "costs",
+    "start": 4.662,
+    "end": 5.012
+   },
+   {
+    "w": "four",
+    "start": 5.025,
+    "end": 5.263
+   },
+   {
+    "w": "hundred",
+    "start": 5.275,
+    "end": 5.6
+   },
+   {
+    "w": "and",
+    "start": 5.612,
+    "end": 5.688
+   },
+   {
+    "w": "forty",
+    "start": 5.7,
+    "end": 6.025
+   },
+   {
+    "w": "dollars",
+    "start": 6.037,
+    "end": 6.375
+   },
+   {
+    "w": "more",
+    "start": 6.388,
+    "end": 6.725
+   },
+   {
+    "w": "every",
+    "start": 7.062,
+    "end": 7.237
+   },
+   {
+    "w": "month",
+    "start": 7.25,
+    "end": 7.65
+   }
+  ]
+ },
+ {
+  "id": "b2",
+  "file": "b2.mp3",
+  "duration": 3.98,
+  "words": [
+   {
+    "w": "It",
+    "start": 0.1,
+    "end": 0.287
+   },
+   {
+    "w": "isn't",
+    "start": 0.3,
+    "end": 0.525
+   },
+   {
+    "w": "the",
+    "start": 0.537,
+    "end": 0.6
+   },
+   {
+    "w": "school",
+    "start": 0.613,
+    "end": 1.038
+   },
+   {
+    "w": "It",
+    "start": 1.4,
+    "end": 1.587
+   },
+   {
+    "w": "isn't",
+    "start": 1.6,
+    "end": 1.825
+   },
+   {
+    "w": "the",
+    "start": 1.837,
+    "end": 1.912
+   },
+   {
+    "w": "county",
+    "start": 1.925,
+    "end": 2.362
+   },
+   {
+    "w": "It's",
+    "start": 2.725,
+    "end": 2.962
+   },
+   {
+    "w": "the",
+    "start": 2.975,
+    "end": 3.075
+   },
+   {
+    "w": "MUD",
+    "start": 3.087,
+    "end": 3.612
+   }
+  ]
+ },
+ {
+  "id": "b3",
+  "file": "b3.mp3",
+  "duration": 7.87,
+  "words": [
+   {
+    "w": "That's",
+    "start": 0.1,
+    "end": 0.35
+   },
+   {
+    "w": "a",
+    "start": 0.362,
+    "end": 0.412
+   },
+   {
+    "w": "tax",
+    "start": 0.425,
+    "end": 0.762
+   },
+   {
+    "w": "that",
+    "start": 0.775,
+    "end": 0.925
+   },
+   {
+    "w": "pays",
+    "start": 0.938,
+    "end": 1.275
+   },
+   {
+    "w": "for",
+    "start": 1.288,
+    "end": 1.413
+   },
+   {
+    "w": "the",
+    "start": 1.425,
+    "end": 1.525
+   },
+   {
+    "w": "water",
+    "start": 1.538,
+    "end": 1.975
+   },
+   {
+    "w": "and",
+    "start": 2.025,
+    "end": 2.112
+   },
+   {
+    "w": "sewer",
+    "start": 2.125,
+    "end": 2.475
+   },
+   {
+    "w": "pipes",
+    "start": 2.487,
+    "end": 2.925
+   },
+   {
+    "w": "This",
+    "start": 3.288,
+    "end": 3.562
+   },
+   {
+    "w": "district",
+    "start": 3.575,
+    "end": 3.95
+   },
+   {
+    "w": "charges",
+    "start": 3.962,
+    "end": 4.412
+   },
+   {
+    "w": "eighteen",
+    "start": 4.438,
+    "end": 4.888
+   },
+   {
+    "w": "cents",
+    "start": 4.9,
+    "end": 5.413
+   },
+   {
+    "w": "This",
+    "start": 5.775,
+    "end": 6.038
+   },
+   {
+    "w": "one",
+    "start": 6.05,
+    "end": 6.275
+   },
+   {
+    "w": "a",
+    "start": 6.7,
+    "end": 6.737
+   },
+   {
+    "w": "dollar",
+    "start": 6.75,
+    "end": 7.075
+   },
+   {
+    "w": "fifty",
+    "start": 7.088,
+    "end": 7.5
+   }
+  ]
+ },
+ {
+  "id": "b4",
+  "file": "b4.mp3",
+  "duration": 3.12,
+  "words": [
+   {
+    "w": "That's",
+    "start": 0.1,
+    "end": 0.35
+   },
+   {
+    "w": "sixty",
+    "start": 0.362,
+    "end": 0.712
+   },
+   {
+    "w": "dollars",
+    "start": 0.725,
+    "end": 1.038
+   },
+   {
+    "w": "a",
+    "start": 1.05,
+    "end": 1.088
+   },
+   {
+    "w": "month",
+    "start": 1.1,
+    "end": 1.513
+   },
+   {
+    "w": "against",
+    "start": 1.8,
+    "end": 2.112
+   },
+   {
+    "w": "five",
+    "start": 2.125,
+    "end": 2.375
+   },
+   {
+    "w": "hundred",
+    "start": 2.388,
+    "end": 2.738
+   }
+  ]
+ },
+ {
+  "id": "b5",
+  "file": "b5.mp3",
+  "duration": 2.14,
+  "words": [
+   {
+    "w": "Would",
+    "start": 0.1,
+    "end": 0.3
+   },
+   {
+    "w": "you",
+    "start": 0.312,
+    "end": 0.362
+   },
+   {
+    "w": "check",
+    "start": 0.375,
+    "end": 0.588
+   },
+   {
+    "w": "the",
+    "start": 0.6,
+    "end": 0.688
+   },
+   {
+    "w": "pipes",
+    "start": 0.7,
+    "end": 0.987
+   },
+   {
+    "w": "before",
+    "start": 1.0,
+    "end": 1.275
+   },
+   {
+    "w": "the",
+    "start": 1.288,
+    "end": 1.363
+   },
+   {
+    "w": "kitchen",
+    "start": 1.375,
+    "end": 1.762
+   }
+  ]
+ }
+]
