@@ -46,9 +46,9 @@ Every number below still has to be researched before the script is written. If t
 | Mon Dec 28 | Short · scene | Texas: this new home's payment jumped $889 a month | ✅ scheduled: eXGBSuDkfdY |
 | Tue Dec 29 | LONG + Short · scene | 8 cities ranked (HD) + "Same payment, $73,000 apart" cut | ✅ long scheduled · 🛠 Short |
 | Wed Dec 30 | Short · duel | Oklahoma City vs Las Vegas (7 PM ET) | ✅ scheduled |
-| Thu Dec 31 | Short · scene | Miami condo fees: $1,265 or $550, which is scarier? (10 AM ET; deadline day for Florida's reserve studies) | ✅ private draft on YouTube, not scheduled (`07-florida-condo`) |
-| Fri Jan 1 | LONG + Short · duel | Why a Cheap Florida Condo Can Cost More Than a House (5 PM ET = Sat 3:30 AM IST) + Las Vegas vs Austin (7 PM ET) | ✅ long private draft on YouTube, not scheduled (`07-florida-condo`) · ✅ Short scheduled |
-| Sat Jan 2 | Short · scene | Florida condo: a $134,000 bill for each owner (10 AM ET) | ✅ private draft on YouTube, not scheduled (`07-florida-condo`) |
+| Thu Dec 31 | Short · scene | Miami condo fees: $1,265 or $550, which is scarier? (10 AM ET; deadline day for Florida's reserve studies) | ✅ scheduled (`07-florida-condo`) |
+| Fri Jan 1 | LONG + Short · duel | Why a Cheap Florida Condo Can Cost More Than a House (5 PM ET = Sat 3:30 AM IST) + Las Vegas vs Austin (7 PM ET) | ✅ long scheduled (`07-florida-condo`) · ✅ Short scheduled |
+| Sat Jan 2 | Short · scene | Florida condo: a $134,000 bill for each owner (10 AM ET) | ✅ scheduled (`07-florida-condo`) |
 | Sun Jan 3 | Short · funny | Boomer vs first-time buyer: same house, two prices | 🛠 |
 | Mon Jan 4 | Short · funny | The house payment you were quoted vs the one you get | 🛠 |
 | Tue Jan 5 | LONG + Short · news | Should You Wait for Mortgage Rates to Drop? + one-year cost of waiting | 🛠 |

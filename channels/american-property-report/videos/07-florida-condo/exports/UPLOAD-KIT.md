@@ -1,6 +1,6 @@
 # Upload kit: Florida condo (video 07)
 
-**On YouTube as private drafts since Dec 26 (not scheduled):** long `_v4R6H8IudM` (end screen to the Texas video is set) · Short A `3bpfggzZGh0` · Short B `Sv0DBKTz8Nc`. After the long video is public, link both Shorts to it as Related video.
+**Scheduled on YouTube on Dec 26 at the times below:** long `_v4R6H8IudM` (end screen to the Texas video is set) · Short A `3bpfggzZGh0` · Short B `Sv0DBKTz8Nc`. After the long video is public, link both Shorts to it as Related video.
 
 ## Long video: `florida-condo-long.mp4`
 **When:** Fri Jan 1, 2027, 5:00 PM ET = Sat Jan 2, 3:30 AM IST
