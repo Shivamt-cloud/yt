@@ -1,5 +1,5 @@
 # The American Property Report: 30-day content calendar
-**Dec 21, 2026 – Jan 19, 2027** · Audience: U.S. home buyers · Goal: 1 long video + 2 Shorts a week
+**Dec 21, 2026 – Jan 19, 2027** · Audience: U.S. home buyers · Goal from Dec 27: 2 long videos a week + 1 Short a day
 
 **Posting slots** (schedule in YouTube Studio; India time is 10 h 30 min ahead of U.S. Eastern)
 | Slot | U.S. Eastern (ET) | India (IST) |
@@ -33,31 +33,34 @@ Status key: ✅ ready · 🛠 to make · 📊 review
 | Sat Jan 2 | Short | The Housing Market Is FROZEN 🥶 Who Wins in 2027? | | ✅ |
 | Sun Jan 3 | 📊 + Production | Check Video 1 at 12 days: CTR, retention, top comments · Make Video 4 | | 📊 |
 
-## Week 3 · Jan 4–10
-| Date (ET) | Type | Title / topic | Hook | Status |
-|---|---|---|---|---|
-| Mon Jan 4 | Short | City series: Chicago, IL | "Values dropped in 21 of 35 cities. Chicago went the other way." | ✅ moved up: scheduled Mon Dec 21, 10 AM ET (8:30 PM IST) |
-| Tue Jan 5 | **LONG** | Should You Wait for Mortgage Rates to Drop? (The Math Says No) | "Everyone's waiting for 6%. Here's what waiting a year actually costs you." | 🛠 |
-| Wed Jan 6 | Short | City series: Houston, TX | "You just paid off your house. You're free, right?" | ✅ moved up: scheduled Tue Dec 22, 10 AM ET (8:30 PM IST), new opening |
-| Thu Jan 7 | Short | Waiting for 6% Rates? Here's What One Year Costs | "Rates might drop. Prices might rise. Do the math." | 🛠 |
-| Fri Jan 8 | Short | City series: Denver, CO | "Look up. That ice is inside your house payment." | ✅ posted early, Dec 20 |
-| Sat Jan 9 | Short | This State Pays $8,471 a Year for Home Insurance | "In Florida, insurance alone is $700 a month." | 🛠 cut from Video 1 |
-| Sun Jan 10 | Production | Make Video 5 (rent vs buy) | | 🛠 |
+## New pace from Dec 27: 1 Short a day + 2 long videos a week (two-week test)
+**Slots:** Shorts daily 10 AM ET (8:30 PM IST). Long videos Tue and Fri 2 PM ET (Wed and Sat 12:30 AM IST).
+**Long videos change:** 8 to 10 minutes, one story about one place, "Why ..." title, 2 to 3 word thumbnail. Texas first.
+**Shorts change:** rotate four types so they never look like one template: city duel · funny homebuyer moment · one scene from the long video · this week's news.
+Every number below still has to be researched before the script is written. If the research does not support a title, change the title.
 
-## Week 4 · Jan 11–17
-| Date (ET) | Type | Title / topic | Hook | Status |
-|---|---|---|---|---|
-| Mon Jan 11 | Short | City series: Phoenix, AZ | "$61,000 more than Chicago, but $12 less a month." | ✅ moved up: scheduled Sun Dec 20, 10 AM ET (8:30 PM IST) |
-| Tue Jan 12 | **LONG** | Rent vs. Buy in 2027: The Real Math Nobody Shows You | "Renting isn't throwing money away. Sometimes it's the smarter move." | 🛠 |
-| Wed Jan 13 | Short | City series: Charlotte, NC | "How much do you have to earn to buy here?" | ✅ posted early, Dec 19 |
-| Thu Jan 14 | Short | Rent vs. Buy in 30 Seconds | "Here's the one number that decides it." | 🛠 |
-| Sat Jan 16 | Short | City series: Austin, TX vs Denver, CO | "$26,000 cheaper. $160 more a month." | ✅ posted early, Dec 18 |
-| Sun Jan 17 | 📊 + Production | Check Video 2 at 19 days · Make Video 6 | | 📊 |
+| Date (ET) | Type | Topic | Status |
+|---|---|---|---|
+| Sun Dec 27 | Short · funny | The house payment you were quoted vs the one you get | 🛠 |
+| Mon Dec 28 | Short · duel | Dallas vs Houston: where the monthly bill hurts more | 🛠 |
+| Tue Dec 29 | LONG + Short · scene | 8 cities ranked (HD) + "Same payment, $73,000 apart" cut | ✅ long scheduled · 🛠 Short |
+| Wed Dec 30 | Short · duel | Oklahoma City vs Las Vegas (7 PM ET) | ✅ scheduled |
+| Thu Dec 31 | Short · news | This week's Freddie Mac rate: what it does to one payment | 🛠 |
+| Fri Jan 1 | LONG + Short · duel | Why Texas homeowners still pay so much after prices fell + Las Vegas vs Austin (7 PM ET) | 🛠 long · ✅ Short scheduled |
+| Sat Jan 2 | Short · scene | The Housing Market Is FROZEN: who wins in 2027? | ✅ ready, needs the new opening |
+| Sun Jan 3 | Short · funny | Boomer vs first-time buyer: same house, two prices | 🛠 |
+| Mon Jan 4 | Short · scene | One scene from the Texas video | 🛠 |
+| Tue Jan 5 | LONG + Short · news | Should You Wait for Mortgage Rates to Drop? + one-year cost of waiting | 🛠 |
+| Wed Jan 6 | Short · duel | Miami vs Tampa: home insurance | 🛠 |
+| Thu Jan 7 | Short · news | This week's mortgage rate, one city | 🛠 |
+| Fri Jan 8 | LONG + Short · scene | Why Florida home insurance changes who can buy + one scene | 🛠 |
+| Sat Jan 9 | Short · funny | You paid it off. The bills did not get the memo | 🛠 |
+| Sun Jan 10 | 📊 Review | Compare the four Short types and the longer videos; keep what worked | 📊 |
 
-## Week 5 · Jan 18–19
-| Date (ET) | Type | Title / topic | Hook | Status |
-|---|---|---|---|---|
-| Tue Jan 19 | **LONG** | Can the Average American Still Afford the Average Home? | "You need about $136,000 a year to afford a typical home." | 🛠 |
+**Decide on Jan 10 by:** share who stayed (not swiped), average view duration, and U.S. viewers. Post count is not the goal.
+
+**Already posted early from the old plan:** Denver, Phoenix, Charlotte, Austin vs Denver, Chicago, Houston.
+**Saved ideas from the old plan:** Should You Wait for Mortgage Rates to Drop? (The Math Says No); Waiting for 6% Rates? Here's What One Year Costs; This State Pays $8,471 a Year for Home Insurance; Rent vs. Buy in 2027: The Real Math Nobody Shows You; Rent vs. Buy in 30 Seconds; Can the Average American Still Afford the Average Home?.
 
 ---
 
