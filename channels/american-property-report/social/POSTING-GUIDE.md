@@ -34,6 +34,21 @@ What U.S. homes really cost a month: property tax, insurance and hidden bills, c
 The American Property Report shows what homes in the United States really cost every month, not just the listing price. City by city: property tax, home insurance, fees and mortgage payments, with sources. For education only, not financial advice. Full videos: https://youtube.com/@americanpropertyreport
 ```
 
+## Status (Dec 26, 2026)
+All times 12:00 PM ET = 10:30 PM IST.
+
+| Reel | Facebook | Instagram |
+|---|---|---|
+| 1 lender says | live Dec 26 | live Dec 26 |
+| 2 Texas $440 | live Dec 26 (a day early) | to post Dec 27 |
+| 3 Houston $683 | scheduled Dec 28 | to post Dec 28 |
+| 4 Vegas vs Chicago | scheduled Dec 29 | to post Dec 29 |
+| 5 Texas $889 | scheduled Dec 30 | to post Dec 30 |
+| 6 Miami fees | scheduled Dec 31 | to post Dec 31 |
+| 7 Florida $134K | scheduled Jan 2 | to post Jan 2 |
+
+On Facebook, set "Scheduling options" first: the button changes from Post to Schedule.
+
 ## Step 2. Post one Reel a day
 - **Time:** 12:00 PM ET = **10:30 PM IST**, two hours after the YouTube Short.
 - **Start on Sun Dec 27 or later**, in this order. Then every Reel goes out after its YouTube Short.
