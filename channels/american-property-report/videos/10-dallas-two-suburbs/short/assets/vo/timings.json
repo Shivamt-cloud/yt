@@ -1,0 +1,542 @@
+[
+ {
+  "id": "s1",
+  "file": "s1.mp3",
+  "duration": 8.796,
+  "words": [
+   {
+    "w": "Dallas,",
+    "start": 0.085,
+    "end": 0.493
+   },
+   {
+    "w": "Texas.",
+    "start": 0.53,
+    "end": 1.233
+   },
+   {
+    "w": "Two",
+    "start": 1.344,
+    "end": 1.493
+   },
+   {
+    "w": "suburbs.",
+    "start": 1.641,
+    "end": 2.233
+   },
+   {
+    "w": "Same",
+    "start": 2.381,
+    "end": 2.678
+   },
+   {
+    "w": "four",
+    "start": 2.826,
+    "end": 2.974
+   },
+   {
+    "w": "hundred",
+    "start": 3.048,
+    "end": 3.196
+   },
+   {
+    "w": "thousand",
+    "start": 3.344,
+    "end": 3.567
+   },
+   {
+    "w": "dollar",
+    "start": 3.641,
+    "end": 3.789
+   },
+   {
+    "w": "house.",
+    "start": 3.937,
+    "end": 4.456
+   },
+   {
+    "w": "But",
+    "start": 4.604,
+    "end": 4.752
+   },
+   {
+    "w": "one",
+    "start": 4.826,
+    "end": 4.974
+   },
+   {
+    "w": "property",
+    "start": 5.048,
+    "end": 5.344
+   },
+   {
+    "w": "tax",
+    "start": 5.419,
+    "end": 5.641
+   },
+   {
+    "w": "bill",
+    "start": 5.715,
+    "end": 5.937
+   },
+   {
+    "w": "is",
+    "start": 6.011,
+    "end": 6.085
+   },
+   {
+    "w": "twenty-seven",
+    "start": 6.159,
+    "end": 6.678
+   },
+   {
+    "w": "hundred",
+    "start": 6.752,
+    "end": 6.974
+   },
+   {
+    "w": "dollars",
+    "start": 7.048,
+    "end": 7.344
+   },
+   {
+    "w": "higher.",
+    "start": 7.419,
+    "end": 8.048
+   },
+   {
+    "w": "Every",
+    "start": 8.085,
+    "end": 8.307
+   },
+   {
+    "w": "year.",
+    "start": 8.456,
+    "end": 8.796
+   }
+  ]
+ },
+ {
+  "id": "s2",
+  "file": "s2.mp3",
+  "duration": 4.329,
+  "words": [
+   {
+    "w": "Plano?",
+    "start": 0.146,
+    "end": 0.776
+   },
+   {
+    "w": "About",
+    "start": 0.813,
+    "end": 1.035
+   },
+   {
+    "w": "forty-nine",
+    "start": 1.109,
+    "end": 1.479
+   },
+   {
+    "w": "hundred.",
+    "start": 1.676,
+    "end": 2.121
+   },
+   {
+    "w": "DeSoto?",
+    "start": 2.171,
+    "end": 2.85
+   },
+   {
+    "w": "About",
+    "start": 2.887,
+    "end": 3.183
+   },
+   {
+    "w": "seventy-six",
+    "start": 3.22,
+    "end": 3.85
+   },
+   {
+    "w": "hundred.",
+    "start": 3.924,
+    "end": 4.329
+   }
+  ]
+ },
+ {
+  "id": "s3",
+  "file": "s3.mp3",
+  "duration": 9.042,
+  "words": [
+   {
+    "w": "Why?",
+    "start": 0.567,
+    "end": 0.801
+   },
+   {
+    "w": "If",
+    "start": 0.838,
+    "end": 0.912
+   },
+   {
+    "w": "you",
+    "start": 0.986,
+    "end": 1.06
+   },
+   {
+    "w": "live",
+    "start": 1.134,
+    "end": 1.208
+   },
+   {
+    "w": "in",
+    "start": 1.282,
+    "end": 1.357
+   },
+   {
+    "w": "the",
+    "start": 1.394,
+    "end": 1.431
+   },
+   {
+    "w": "house,",
+    "start": 1.616,
+    "end": 1.875
+   },
+   {
+    "w": "Plano's",
+    "start": 1.949,
+    "end": 2.32
+   },
+   {
+    "w": "city",
+    "start": 2.394,
+    "end": 2.468
+   },
+   {
+    "w": "tax",
+    "start": 2.616,
+    "end": 2.838
+   },
+   {
+    "w": "skips",
+    "start": 2.912,
+    "end": 3.208
+   },
+   {
+    "w": "twenty",
+    "start": 3.282,
+    "end": 3.505
+   },
+   {
+    "w": "percent",
+    "start": 3.579,
+    "end": 3.875
+   },
+   {
+    "w": "of",
+    "start": 3.912,
+    "end": 3.949
+   },
+   {
+    "w": "its",
+    "start": 4.023,
+    "end": 4.097
+   },
+   {
+    "w": "value.",
+    "start": 4.171,
+    "end": 4.813
+   },
+   {
+    "w": "DeSoto's",
+    "start": 4.863,
+    "end": 5.208
+   },
+   {
+    "w": "city",
+    "start": 5.282,
+    "end": 5.431
+   },
+   {
+    "w": "tax",
+    "start": 5.505,
+    "end": 5.727
+   },
+   {
+    "w": "skips",
+    "start": 5.801,
+    "end": 6.097
+   },
+   {
+    "w": "zero.",
+    "start": 6.171,
+    "end": 6.789
+   },
+   {
+    "w": "And",
+    "start": 6.813,
+    "end": 6.838
+   },
+   {
+    "w": "DeSoto's",
+    "start": 6.912,
+    "end": 7.357
+   },
+   {
+    "w": "city",
+    "start": 7.468,
+    "end": 7.579
+   },
+   {
+    "w": "and",
+    "start": 7.653,
+    "end": 7.727
+   },
+   {
+    "w": "school",
+    "start": 7.801,
+    "end": 8.023
+   },
+   {
+    "w": "rates",
+    "start": 8.134,
+    "end": 8.245
+   },
+   {
+    "w": "are",
+    "start": 8.32,
+    "end": 8.394
+   },
+   {
+    "w": "higher",
+    "start": 8.542,
+    "end": 8.69
+   },
+   {
+    "w": "too.",
+    "start": 8.986,
+    "end": 9.042
+   }
+  ]
+ },
+ {
+  "id": "s4",
+  "file": "s4.mp3",
+  "duration": 6.146,
+  "words": [
+   {
+    "w": "That's",
+    "start": 0.107,
+    "end": 0.329
+   },
+   {
+    "w": "two",
+    "start": 0.403,
+    "end": 0.552
+   },
+   {
+    "w": "hundred",
+    "start": 0.589,
+    "end": 0.774
+   },
+   {
+    "w": "and",
+    "start": 0.848,
+    "end": 0.922
+   },
+   {
+    "w": "twenty-six",
+    "start": 0.996,
+    "end": 1.44
+   },
+   {
+    "w": "dollars",
+    "start": 1.515,
+    "end": 1.737
+   },
+   {
+    "w": "a",
+    "start": 1.811,
+    "end": 1.885
+   },
+   {
+    "w": "month.",
+    "start": 2.181,
+    "end": 2.527
+   },
+   {
+    "w": "At",
+    "start": 2.577,
+    "end": 2.626
+   },
+   {
+    "w": "today's",
+    "start": 2.737,
+    "end": 2.922
+   },
+   {
+    "w": "average",
+    "start": 2.996,
+    "end": 3.218
+   },
+   {
+    "w": "rate,",
+    "start": 3.292,
+    "end": 3.7
+   },
+   {
+    "w": "it's",
+    "start": 3.737,
+    "end": 3.848
+   },
+   {
+    "w": "like",
+    "start": 3.885,
+    "end": 4.033
+   },
+   {
+    "w": "borrowing",
+    "start": 4.144,
+    "end": 4.477
+   },
+   {
+    "w": "thirty-three",
+    "start": 4.515,
+    "end": 4.996
+   },
+   {
+    "w": "thousand",
+    "start": 5.07,
+    "end": 5.366
+   },
+   {
+    "w": "dollars",
+    "start": 5.44,
+    "end": 5.737
+   },
+   {
+    "w": "more.",
+    "start": 5.811,
+    "end": 6.146
+   }
+  ]
+ },
+ {
+  "id": "s5",
+  "file": "s5.mp3",
+  "duration": 7.366,
+  "words": [
+   {
+    "w": "But",
+    "start": 0.097,
+    "end": 0.171
+   },
+   {
+    "w": "here's",
+    "start": 0.245,
+    "end": 0.393
+   },
+   {
+    "w": "the",
+    "start": 0.467,
+    "end": 0.542
+   },
+   {
+    "w": "twist.",
+    "start": 0.616,
+    "end": 1.245
+   },
+   {
+    "w": "Homes",
+    "start": 1.282,
+    "end": 1.505
+   },
+   {
+    "w": "in",
+    "start": 1.542,
+    "end": 1.579
+   },
+   {
+    "w": "DeSoto",
+    "start": 1.653,
+    "end": 2.097
+   },
+   {
+    "w": "usually",
+    "start": 2.319,
+    "end": 2.616
+   },
+   {
+    "w": "sell",
+    "start": 2.69,
+    "end": 2.838
+   },
+   {
+    "w": "for",
+    "start": 2.912,
+    "end": 2.986
+   },
+   {
+    "w": "less.",
+    "start": 3.06,
+    "end": 3.69
+   },
+   {
+    "w": "So,",
+    "start": 3.727,
+    "end": 4.134
+   },
+   {
+    "w": "lower",
+    "start": 4.171,
+    "end": 4.393
+   },
+   {
+    "w": "price,",
+    "start": 4.69,
+    "end": 5.023
+   },
+   {
+    "w": "or",
+    "start": 5.06,
+    "end": 5.208
+   },
+   {
+    "w": "lower",
+    "start": 5.319,
+    "end": 5.43
+   },
+   {
+    "w": "tax?",
+    "start": 5.505,
+    "end": 6.134
+   },
+   {
+    "w": "Which",
+    "start": 6.171,
+    "end": 6.245
+   },
+   {
+    "w": "one",
+    "start": 6.319,
+    "end": 6.393
+   },
+   {
+    "w": "would",
+    "start": 6.467,
+    "end": 6.542
+   },
+   {
+    "w": "you",
+    "start": 6.616,
+    "end": 6.69
+   },
+   {
+    "w": "pick?",
+    "start": 6.801,
+    "end": 7.134
+   }
+  ]
+ }
+]

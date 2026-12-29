@@ -34,3 +34,4 @@ channels/american-property-report/videos/*/*/assets/sfx/
 # The owner's own voice: this repo is public, so voice samples stay local
 channels/*/videos/*/exports/voice-test/
 channels/american-property-report/videos/09-florida-tax-street/*/assets/vo/*.mp3
+channels/american-property-report/videos/10-dallas-two-suburbs/*/assets/vo/*.mp3

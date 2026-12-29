@@ -50,7 +50,7 @@ Every number below still has to be researched before the script is written. If t
 | Fri Jan 1 | LONG + Short · duel | Why a Cheap Florida Condo Can Cost More Than a House (5 PM ET = Sat 3:30 AM IST) + Las Vegas vs Austin (7 PM ET) | ✅ long scheduled (`07-florida-condo`) · ✅ Short scheduled |
 | Sat Jan 2 | Short · scene | Florida condo: a $134,000 bill for each owner (10 AM ET) | ✅ scheduled (`07-florida-condo`) |
 | Sun Jan 3 | LONG + Short · duel | Florida Just Cut Property Tax: four identical houses, four bills (5 PM ET = Mon 3:30 AM IST) + same $400K house, $4,385 or $7,066 (10 AM ET) | ✅ both scheduled: long `2QymdP1CWr4`, Short `z22dSv1_4Ss` (`09-florida-tax-street`) |
-| Mon Jan 4 | Short · funny | The house payment you were quoted vs the one you get | 🛠 |
+| Mon Jan 4 | Short · duel | Dallas suburbs: same $400K house, $4,921 tax in Plano or $7,631 in DeSoto (10 AM ET) | 🎬 made, not uploaded (`10-dallas-two-suburbs`) |
 | Tue Jan 5 | Short · news (long slot free) | One-year cost of waiting for lower rates | 🛠 |
 | Wed Jan 6 | Short · duel | Miami vs Tampa: home insurance | 🛠 |
 | Thu Jan 7 | Short · news | This week's mortgage rate, one city | 🛠 |

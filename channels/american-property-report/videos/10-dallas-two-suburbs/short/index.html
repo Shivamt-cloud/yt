@@ -1,0 +1,398 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=1080, height=1920" />
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;800;900&family=Inter:wght@400;600;800&display=block" rel="stylesheet">
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+<style>
+:root{--navy:#0A1F44;--navy2:#0F2C5C;--red:#D7263D;--white:#FFFFFF;--gold:#FFC857;--mute:#9FB3D1;--green:#3DDC97}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{margin:0;width:1080px;height:1920px;overflow:hidden;background:var(--navy)}
+#root{position:relative;width:100%;height:100%;font-family:'Inter',sans-serif;color:var(--white);overflow:hidden;
+  background:radial-gradient(ellipse at 30% 20%, #16397A 0%, var(--navy) 55%, #06142E 100%)}
+.clip{position:absolute;inset:0}
+.grid{position:absolute;inset:-200px;opacity:.10;
+  background-image:linear-gradient(#ffffff 1px,transparent 1px),linear-gradient(90deg,#ffffff 1px,transparent 1px);background-size:80px 80px}
+.stripe{position:absolute;left:0;right:0;top:0;height:14px;display:flex}
+.stripe i{flex:1}
+.brand{position:absolute;font-family:'Montserrat';font-weight:800;letter-spacing:.08em;color:var(--mute);text-transform:uppercase}
+.brand b{color:var(--red)}
+.h{font-family:'Montserrat';font-weight:900;letter-spacing:-.02em;line-height:1.02}
+.tag{display:inline-block;background:var(--red);color:#fff;font-family:'Montserrat';font-weight:800;border-radius:10px;text-transform:uppercase;letter-spacing:.04em}
+.card{background:rgba(255,255,255,.06);border:2px solid rgba(255,255,255,.12);border-radius:28px}
+.money{font-family:'Montserrat';font-weight:900;color:var(--gold);font-variant-numeric:tabular-nums}
+.plus{color:var(--green)}
+.cap{position:absolute;left:0;right:0;text-align:center;font-family:'Montserrat';font-weight:800;color:rgba(255,255,255,.55)}
+.cap span{display:inline-block;margin:0 .14em}
+.bar{position:absolute;left:0;top:0;bottom:0;border-radius:12px}
+#grid,.stripe{display:none}#root{background:#050C1C}.full{position:absolute;inset:0}.ab{position:absolute;left:0;width:1080px;text-align:center}
+.f{font-family:Montserrat;font-weight:900;letter-spacing:-.035em;line-height:.98;white-space:nowrap;text-shadow:0 8px 34px rgba(0,0,0,.75)}
+.l{font-family:Montserrat;font-weight:800;line-height:1.15;text-shadow:0 4px 18px rgba(0,0,0,.85)}
+.y{color:#FFC857}.r{color:#FF6B73}.g{color:#5BE3A6}.red{display:inline-block;background:#D7263D;color:#fff;border-radius:20px;padding:18px 44px 22px;text-shadow:none}
+.pic{position:absolute;inset:0;background-size:cover;background-position:center}.band{position:absolute;left:0;top:640px;width:1080px;height:608px;overflow:hidden;box-shadow:0 0 90px #000;border-top:6px solid #fff;border-bottom:6px solid #fff}
+.o{paint-order:stroke fill;-webkit-text-stroke:22px #060B1E;filter:drop-shadow(0 12px 22px rgba(0,0,0,.7));text-shadow:none}
+.sign{display:inline-block;background:#0B6B45;border:8px solid #fff;border-radius:26px;padding:16px 38px 20px;color:#fff;letter-spacing:-.01em;box-shadow:0 14px 40px rgba(0,0,0,.6);text-shadow:none}
+.wb{background:#fff;border-top:14px solid #D7263D;color:#0A1F44;padding:28px 0 38px;letter-spacing:-.04em;text-shadow:none}
+.cap{text-shadow:0 4px 16px #000,0 0 6px #000;color:#fff!important}</style>
+</head>
+<body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="38.23" data-width="1080" data-height="1920">
+<div class="grid" id="grid"></div>
+<div class="stripe"><i style="background:#D7263D"></i><i style="background:#fff"></i><i style="background:#D7263D"></i><i style="background:#fff"></i><i style="background:#2B59C3"></i></div>
+<div class="clip" id="b1" data-start="0.00" data-duration="14.43"><div class="pic" id="b1p" style="background-image:url(assets/twin.jpg)"></div><div class="full" style="background:linear-gradient(rgba(4,11,28,0.25),rgba(4,11,28,0.0) 35%,rgba(4,11,28,0.0) 60%,rgba(4,11,28,.75))"></div></div>
+<div class="clip" id="x2c" data-start="0.00" data-duration="14.12"><div class="ab f" id="x2" style="top:185px;font-size:82px"><span class="sign">DALLAS, TEXAS</span></div></div>
+<div class="clip" id="h2c" data-start="0.00" data-duration="9.59"><div class="ab f o" id="h2" style="left:0px;width:540px;top:350px;font-size:96px"><span class="y">?</span></div></div>
+<div class="clip" id="h3c" data-start="0.00" data-duration="11.62"><div class="ab f o" id="h3" style="left:540px;width:540px;top:350px;font-size:96px"><span class="y">?</span></div></div>
+<div class="clip" id="h4c" data-start="9.59" data-duration="4.53"><div class="ab f" id="h4" style="left:0px;width:540px;top:345px;font-size:78px"><span class="sign">PLANO</span></div></div>
+<div class="clip" id="h5c" data-start="11.62" data-duration="2.51"><div class="ab f" id="h5" style="left:540px;width:540px;top:345px;font-size:78px"><span class="sign">DESOTO</span></div></div>
+<div class="clip" id="h6c" data-start="0.00" data-duration="14.12"><div class="ab f o" id="h6" style="left:0px;width:540px;top:925px;font-size:148px"><span class="g">$4,921</span></div></div>
+<div class="clip" id="h7c" data-start="0.00" data-duration="14.12"><div class="ab f o" id="h7" style="left:540px;width:540px;top:925px;font-size:148px"><span class="r">$7,631</span></div></div>
+<div class="clip" id="x3c" data-start="0.00" data-duration="6.46"><div class="ab f" id="x3" style="top:1130px;font-size:84px"><div class="wb" style="padding:22px 0 26px;line-height:1.02">SAME $400K HOUSE<br><span style="font-size:58px;color:#D7263D;letter-spacing:0">PROPERTY TAX BILL</span></div></div></div>
+<div class="clip" id="x4c" data-start="6.46" data-duration="7.67"><div class="ab f" id="x4" style="top:1135px;font-size:88px"><span class="red">+$2,700 TAX A YEAR</span></div></div>
+<div class="clip" id="b5" data-start="14.12" data-duration="9.69"><div class="pic" id="b5p" style="background-image:url(assets/house.jpg)"></div><div class="full" style="background:linear-gradient(rgba(4,11,28,0.8),rgba(4,11,28,0.55) 35%,rgba(4,11,28,0.22000000000000003) 60%,rgba(4,11,28,.75))"></div></div>
+<div class="clip" id="x6c" data-start="16.52" data-duration="4.42"><div class="ab l" id="x6" style="top:205px;font-size:66px">CITY TAX COVERS&hellip;</div></div>
+<div class="clip" id="bd0" data-start="16.07" data-duration="4.86"><div id="bd0b" style="position:absolute;left:50px;top:330px;width:980px;height:510px;border:8px solid #fff;border-radius:30px;overflow:hidden;box-shadow:0 20px 60px #000;background:url(assets/house.jpg) 50% 47%/cover">
+<div id="bd0w" style="position:absolute;left:0;top:0;height:510px;width:0;background:rgba(215,38,61,.72);border-right:6px solid #fff"></div>
+<div class="f" style="position:absolute;left:28px;top:22px;font-size:58px"><span class="sign">PLANO</span></div><div class="f o" id="bd0t" style="position:absolute;left:36px;bottom:28px;font-size:170px">80%</div>
+<div class="f o g" id="skip" style="position:absolute;right:10px;top:200px;width:180px;text-align:center;font-size:50px;line-height:1.05">20%<br>OFF</div></div></div>
+<div class="clip" id="bd1" data-start="18.99" data-duration="1.95"><div id="bd1b" style="position:absolute;left:50px;top:900px;width:980px;height:510px;border:8px solid #fff;border-radius:30px;overflow:hidden;box-shadow:0 20px 60px #000;background:url(assets/house.jpg) 50% 47%/cover">
+<div id="bd1w" style="position:absolute;left:0;top:0;height:510px;width:0;background:rgba(215,38,61,.72);border-right:6px solid #fff"></div>
+<div class="f" style="position:absolute;left:28px;top:22px;font-size:58px"><span class="sign">DESOTO</span></div><div class="f o" id="bd1t" style="position:absolute;left:36px;bottom:28px;font-size:170px">100%</div>
+</div></div>
+<div class="clip" id="x7c" data-start="20.94" data-duration="2.58"><div class="ab f y" id="x7" style="top:260px;font-size:70px">2026 TAX RATES</div></div>
+<div class="clip" id="x8c" data-start="20.94" data-duration="2.58"><div class="ab l" id="x8" style="top:340px;font-size:40px">PER $100 OF VALUE</div></div>
+<div class="clip" id="h16c" data-start="20.94" data-duration="2.58"><div class="ab f" id="h16" style="left:0px;width:540px;top:440px;font-size:70px"><span class="sign">PLANO</span></div></div>
+<div class="clip" id="h17c" data-start="20.94" data-duration="2.58"><div class="ab f" id="h17" style="left:540px;width:540px;top:440px;font-size:70px"><span class="sign">DESOTO</span></div></div>
+<div class="clip" id="x9c" data-start="21.59" data-duration="1.92"><div class="ab l" id="x9" style="top:620px;font-size:62px">CITY</div></div>
+<div class="clip" id="h19c" data-start="21.59" data-duration="1.92"><div class="ab f o" id="h19" style="left:0px;width:540px;top:700px;font-size:170px"><span class="g">44&cent;</span></div></div>
+<div class="clip" id="h20c" data-start="21.59" data-duration="1.92"><div class="ab f o" id="h20" style="left:540px;width:540px;top:700px;font-size:170px"><span class="r">68&cent;</span></div></div>
+<div class="clip" id="x10c" data-start="21.93" data-duration="1.59"><div class="ab l" id="x10" style="top:960px;font-size:62px">SCHOOL</div></div>
+<div class="clip" id="h22c" data-start="21.93" data-duration="1.59"><div class="ab f o" id="h22" style="left:0px;width:540px;top:1040px;font-size:170px"><span class="g">$1.03</span></div></div>
+<div class="clip" id="h23c" data-start="21.93" data-duration="1.59"><div class="ab f o" id="h23" style="left:540px;width:540px;top:1040px;font-size:170px"><span class="r">$1.21</span></div></div>
+<div class="clip" id="b11" data-start="23.52" data-duration="6.80"><div class="pic" id="b11p" style="background-image:url(assets/cash.jpg)"></div><div class="full" style="background:linear-gradient(rgba(4,11,28,0.25),rgba(4,11,28,0.0) 35%,rgba(4,11,28,0.0) 60%,rgba(4,11,28,.75))"></div></div>
+<div class="clip" id="x12c" data-start="23.57" data-duration="2.53"><div class="ab f o" id="x12" style="top:190px;font-size:230px"><span class="r">$226</span></div></div>
+<div class="clip" id="x13c" data-start="25.70" data-duration="0.40"><div class="ab f o" id="x13" style="top:425px;font-size:72px">MORE A MONTH</div></div>
+<div class="clip" id="x14c" data-start="26.09" data-duration="3.92"><div class="ab f o" id="x14" style="top:185px;font-size:54px">LIKE BORROWING</div></div>
+<div class="clip" id="x15c" data-start="28.03" data-duration="1.98"><div class="ab f o" id="x15" style="top:245px;font-size:170px"><span class="y">$33,000</span></div></div>
+<div class="clip" id="x16c" data-start="29.33" data-duration="0.69"><div class="ab f o" id="x16" style="top:415px;font-size:62px">MORE</div></div>
+<div class="clip" id="fk" data-start="30.01" data-duration="8.22"><div class="pic" id="fkp" style="background-image:url(assets/fork.jpg)">
+<div class="f" style="position:absolute;left:71px;width:447px;top:305px;text-align:center;font-size:90px;text-shadow:none">PLANO</div><div class="f" style="position:absolute;left:562px;width:447px;top:305px;text-align:center;font-size:90px;text-shadow:none">DESOTO</div></div>
+<div class="full" style="background:linear-gradient(rgba(4,11,28,.3),transparent 12%,transparent 66%,rgba(4,11,28,.75))"></div></div>
+<div class="clip" id="h31c" data-start="33.07" data-duration="5.16"><div class="ab f" id="h31" style="left:540px;width:540px;top:520px;font-size:62px"><span class="wb" style="display:block;margin:0 24px;border-radius:0 0 22px 22px;padding:14px 0 20px">LOWER PRICE</span></div></div>
+<div class="clip" id="h32c" data-start="35.52" data-duration="2.71"><div class="ab f" id="h32" style="left:0px;width:540px;top:520px;font-size:62px"><span class="wb" style="display:block;margin:0 24px;border-radius:0 0 22px 22px;padding:14px 0 20px">LOWER TAX</span></div></div>
+<div class="clip" id="x17c" data-start="36.18" data-duration="2.05"><div class="ab f" id="x17" style="top:1240px;font-size:130px"><span class="red">YOU PICK</span></div></div>
+<audio id="vo_s1" src="assets/vo/s1.mp3" data-start="0.3" data-duration="8.796" data-volume="1"></audio>
+<audio id="vo_s2" src="assets/vo/s2.mp3" data-start="9.446" data-duration="4.329" data-volume="1"></audio>
+<audio id="vo_s3" src="assets/vo/s3.mp3" data-start="14.125" data-duration="9.042" data-volume="1"></audio>
+<audio id="vo_s4" src="assets/vo/s4.mp3" data-start="23.517" data-duration="6.146" data-volume="1"></audio>
+<audio id="vo_s5" src="assets/vo/s5.mp3" data-start="30.013" data-duration="7.366" data-volume="1"></audio>
+<audio id="bed" src="assets/sfx/bed.wav" data-start="0" data-duration="38.23" data-volume="1"></audio>
+<audio id="fx0" src="assets/sfx/whoosh.wav" data-start="0.00" data-duration="1.2" data-volume="1"></audio>
+<audio id="fx1" src="assets/sfx/thud.wav" data-start="6.66" data-duration="1.2" data-volume="1"></audio>
+<audio id="fx2" src="assets/sfx/whoosh.wav" data-start="14.03" data-duration="1.2" data-volume="1"></audio>
+<audio id="fx3" src="assets/sfx/tick.wav" data-start="16.72" data-duration="1.2" data-volume="1"></audio>
+<audio id="fx4" src="assets/sfx/tick.wav" data-start="21.14" data-duration="1.2" data-volume="1"></audio>
+<audio id="fx5" src="assets/sfx/tick.wav" data-start="21.14" data-duration="1.2" data-volume="1"></audio>
+<audio id="fx6" src="assets/sfx/tick.wav" data-start="21.79" data-duration="1.2" data-volume="1"></audio>
+<audio id="fx7" src="assets/sfx/tick.wav" data-start="22.13" data-duration="1.2" data-volume="1"></audio>
+<audio id="fx8" src="assets/sfx/whoosh.wav" data-start="23.42" data-duration="1.2" data-volume="1"></audio>
+<audio id="fx9" src="assets/sfx/thud.wav" data-start="23.77" data-duration="1.2" data-volume="1"></audio>
+<audio id="fx10" src="assets/sfx/tick.wav" data-start="25.90" data-duration="1.2" data-volume="1"></audio>
+<audio id="fx11" src="assets/sfx/tick.wav" data-start="26.29" data-duration="1.2" data-volume="1"></audio>
+<audio id="fx12" src="assets/sfx/ding.wav" data-start="28.23" data-duration="1.2" data-volume="1"></audio>
+<audio id="fx13" src="assets/sfx/tick.wav" data-start="29.53" data-duration="1.2" data-volume="1"></audio>
+<audio id="fx14" src="assets/sfx/ding.wav" data-start="36.38" data-duration="1.2" data-volume="1"></audio>
+<div class="cap clip" data-start="0.385" data-duration="1.556" style="top:1490px;font-size:70px"><span id="cw0_0">Dallas,</span><span id="cw0_1">Texas.</span><span id="cw0_2">Two</span></div>
+<div class="cap clip" data-start="1.941" data-duration="1.407" style="top:1490px;font-size:70px"><span id="cw1_0">suburbs.</span><span id="cw1_1">Same</span><span id="cw1_2">four</span></div>
+<div class="cap clip" data-start="3.348" data-duration="0.593" style="top:1490px;font-size:70px"><span id="cw2_0">hundred</span><span id="cw2_1">thousand</span></div>
+<div class="cap clip" data-start="3.941" data-duration="1.185" style="top:1490px;font-size:70px"><span id="cw3_0">dollar</span><span id="cw3_1">house.</span><span id="cw3_2">But</span></div>
+<div class="cap clip" data-start="5.126" data-duration="0.889" style="top:1490px;font-size:70px"><span id="cw4_0">one</span><span id="cw4_1">property</span><span id="cw4_2">tax</span></div>
+<div class="cap clip" data-start="6.015" data-duration="1.037" style="top:1490px;font-size:70px"><span id="cw5_0">bill</span><span id="cw5_1">is</span><span id="cw5_2">twenty-seven</span></div>
+<div class="cap clip" data-start="7.052" data-duration="0.667" style="top:1490px;font-size:70px"><span id="cw6_0">hundred</span><span id="cw6_1">dollars</span></div>
+<div class="cap clip" data-start="7.719" data-duration="1.627" style="top:1490px;font-size:70px"><span id="cw7_0">higher.</span><span id="cw7_1">Every</span><span id="cw7_2">year.</span></div>
+<div class="cap clip" data-start="9.592" data-duration="0.963" style="top:1490px;font-size:70px"><span id="cw8_0">Plano?</span><span id="cw8_1">About</span></div>
+<div class="cap clip" data-start="10.555" data-duration="1.062" style="top:1490px;font-size:70px"><span id="cw9_0">forty-nine</span><span id="cw9_1">hundred.</span></div>
+<div class="cap clip" data-start="11.617" data-duration="1.049" style="top:1490px;font-size:70px"><span id="cw10_0">DeSoto?</span><span id="cw10_1">About</span></div>
+<div class="cap clip" data-start="12.666" data-duration="1.359" style="top:1490px;font-size:70px"><span id="cw11_0">seventy-six</span><span id="cw11_1">hundred.</span></div>
+<div class="cap clip" data-start="14.692" data-duration="0.567" style="top:1490px;font-size:70px"><span id="cw12_0">Why?</span><span id="cw12_1">If</span><span id="cw12_2">you</span></div>
+<div class="cap clip" data-start="15.259" data-duration="0.482" style="top:1490px;font-size:70px"><span id="cw13_0">live</span><span id="cw13_1">in</span><span id="cw13_2">the</span></div>
+<div class="cap clip" data-start="15.741" data-duration="1.0" style="top:1490px;font-size:70px"><span id="cw14_0">house,</span><span id="cw14_1">Plano's</span><span id="cw14_2">city</span></div>
+<div class="cap clip" data-start="16.741" data-duration="0.963" style="top:1490px;font-size:70px"><span id="cw15_0">tax</span><span id="cw15_1">skips</span><span id="cw15_2">twenty</span></div>
+<div class="cap clip" data-start="17.704" data-duration="0.592" style="top:1490px;font-size:70px"><span id="cw16_0">percent</span><span id="cw16_1">of</span><span id="cw16_2">its</span></div>
+<div class="cap clip" data-start="18.296" data-duration="1.334" style="top:1490px;font-size:70px"><span id="cw17_0">value.</span><span id="cw17_1">DeSoto's</span><span id="cw17_2">city</span></div>
+<div class="cap clip" data-start="19.63" data-duration="1.308" style="top:1490px;font-size:70px"><span id="cw18_0">tax</span><span id="cw18_1">skips</span><span id="cw18_2">zero.</span></div>
+<div class="cap clip" data-start="20.938" data-duration="0.84" style="top:1490px;font-size:70px"><span id="cw19_0">And</span><span id="cw19_1">DeSoto's</span><span id="cw19_2">city</span></div>
+<div class="cap clip" data-start="21.778" data-duration="0.667" style="top:1490px;font-size:70px"><span id="cw20_0">and</span><span id="cw20_1">school</span><span id="cw20_2">rates</span></div>
+<div class="cap clip" data-start="22.445" data-duration="0.666" style="top:1490px;font-size:70px"><span id="cw21_0">are</span><span id="cw21_1">higher</span></div>
+<div class="cap clip" data-start="23.111" data-duration="0.306" style="top:1490px;font-size:70px"><span id="cw22_0">too.</span></div>
+<div class="cap clip" data-start="23.624" data-duration="0.741" style="top:1490px;font-size:70px"><span id="cw23_0">That's</span><span id="cw23_1">two</span><span id="cw23_2">hundred</span></div>
+<div class="cap clip" data-start="24.365" data-duration="0.963" style="top:1490px;font-size:70px"><span id="cw24_0">and</span><span id="cw24_1">twenty-six</span><span id="cw24_2">dollars</span></div>
+<div class="cap clip" data-start="25.328" data-duration="0.926" style="top:1490px;font-size:70px"><span id="cw25_0">a</span><span id="cw25_1">month.</span><span id="cw25_2">At</span></div>
+<div class="cap clip" data-start="26.254" data-duration="1.0" style="top:1490px;font-size:70px"><span id="cw26_0">today's</span><span id="cw26_1">average</span><span id="cw26_2">rate,</span></div>
+<div class="cap clip" data-start="27.254" data-duration="0.778" style="top:1490px;font-size:70px"><span id="cw27_0">it's</span><span id="cw27_1">like</span><span id="cw27_2">borrowing</span></div>
+<div class="cap clip" data-start="28.032" data-duration="0.925" style="top:1490px;font-size:70px"><span id="cw28_0">thirty-three</span><span id="cw28_1">thousand</span></div>
+<div class="cap clip" data-start="28.957" data-duration="0.956" style="top:1490px;font-size:70px"><span id="cw29_0">dollars</span><span id="cw29_1">more.</span></div>
+<div class="cap clip" data-start="30.11" data-duration="0.519" style="top:1490px;font-size:70px"><span id="cw30_0">But</span><span id="cw30_1">here's</span><span id="cw30_2">the</span></div>
+<div class="cap clip" data-start="30.629" data-duration="1.037" style="top:1490px;font-size:70px"><span id="cw31_0">twist.</span><span id="cw31_1">Homes</span><span id="cw31_2">in</span></div>
+<div class="cap clip" data-start="31.666" data-duration="1.259" style="top:1490px;font-size:70px"><span id="cw32_0">DeSoto</span><span id="cw32_1">usually</span><span id="cw32_2">sell</span></div>
+<div class="cap clip" data-start="32.925" data-duration="1.259" style="top:1490px;font-size:70px"><span id="cw33_0">for</span><span id="cw33_1">less.</span><span id="cw33_2">So,</span></div>
+<div class="cap clip" data-start="34.184" data-duration="1.148" style="top:1490px;font-size:70px"><span id="cw34_0">lower</span><span id="cw34_1">price,</span><span id="cw34_2">or</span></div>
+<div class="cap clip" data-start="35.332" data-duration="1.0" style="top:1490px;font-size:70px"><span id="cw35_0">lower</span><span id="cw35_1">tax?</span><span id="cw35_2">Which</span></div>
+<div class="cap clip" data-start="36.332" data-duration="0.482" style="top:1490px;font-size:70px"><span id="cw36_0">one</span><span id="cw36_1">would</span><span id="cw36_2">you</span></div>
+<div class="cap clip" data-start="36.814" data-duration="0.583" style="top:1490px;font-size:70px"><span id="cw37_0">pick?</span></div>
+<div class="ab l" style="top:118px;font-size:30px;letter-spacing:.06em">THE AMERICAN <span style="color:#FF8A96">PROPERTY</span> REPORT</div><div class="ab" style="top:1800px;font-size:25px;color:#C9D6EA;text-shadow:0 2px 8px #000;padding:0 60px;line-height:1.35">Example: $400,000 home you live in, 2026 rates, Plano ISD and DeSoto ISD. 30-year loan, 7.21%. Education only. AI images and voice.</div>
+</div>
+<script>
+
+const tl = gsap.timeline({ paused: true });
+const $ = s => document.querySelector(s);
+const usd = v => '$' + Math.round(v).toLocaleString('en-US');
+function count(sel, from, to, t, dur, fmt){ fmt = fmt || usd; const el=$(sel); const o={v:from}; el.textContent=fmt(from);
+  tl.to(o,{v:to,duration:dur,ease:'power2.out',onUpdate:()=>{el.textContent=fmt(o.v)}},t); }
+function pop(sel, t, d){ tl.fromTo(sel,{opacity:0,y:40,scale:.96},{opacity:1,y:0,scale:1,duration:d||.5,ease:'back.out(1.6)'},t); }
+function fade(sel, t, d){ tl.fromTo(sel,{opacity:0},{opacity:1,duration:d||.4,ease:'power1.out'},t); }
+function grow(sel, t, w, d){ tl.fromTo(sel,{width:0},{width:w,duration:d||.8,ease:'power3.out'},t); }
+
+tl.fromTo('#grid',{x:0,y:0},{x:-80,y:-80,duration:38.23,ease:'none'},0);
+tl.fromTo('#b1p',{scale:1.0},{scale:1.07,duration:14.43,ease:'none'},0.00);
+tl.fromTo('#h4',{opacity:0,scale:1.5},{opacity:1,scale:1,duration:.25,ease:'power4.in'},9.59);
+tl.fromTo('#h5',{opacity:0,scale:1.5},{opacity:1,scale:1,duration:.25,ease:'power4.in'},11.62);
+tl.fromTo('#x4',{opacity:0,scale:1.6},{opacity:1,scale:1,duration:.25,ease:'power4.in'},6.46);
+tl.to('#h6',{scale:1.18,duration:.16,ease:'power2.out'},10.55);tl.to('#h6',{scale:1,duration:.3,ease:'power2.in'},10.80);
+tl.to('#h7',{scale:1.18,duration:.16,ease:'power2.out'},12.67);tl.to('#h7',{scale:1,duration:.3,ease:'power2.in'},12.92);
+tl.fromTo('#b5p',{scale:1.05},{scale:1.12,duration:9.69,ease:'none'},14.12);
+tl.fromTo('#b5',{opacity:0},{opacity:1,duration:.22},14.12);
+tl.fromTo('#x6',{opacity:0,scale:0.9},{opacity:1,scale:1,duration:.25,ease:'power2.out'},16.52);
+tl.fromTo('#bd0b',{opacity:0,y:60},{opacity:1,y:0,duration:.28,ease:'power3.out'},16.07);grow('#bd0w',17.31,771,.55);tl.fromTo('#bd0t',{opacity:0,scale:1.4,transformOrigin:'0 100%'},{opacity:1,scale:1,duration:.25,ease:'power4.in'},17.51);
+tl.fromTo('#bd1b',{opacity:0,y:60},{opacity:1,y:0,duration:.28,ease:'power3.out'},18.99);grow('#bd1w',20.20,964,.55);tl.fromTo('#bd1t',{opacity:0,scale:1.4,transformOrigin:'0 100%'},{opacity:1,scale:1,duration:.25,ease:'power4.in'},20.40);
+tl.fromTo('#skip',{opacity:0,scale:1.6},{opacity:1,scale:1,duration:.25,ease:'power4.in'},17.70);
+tl.fromTo('#x7',{opacity:0,scale:0.9},{opacity:1,scale:1,duration:.25,ease:'power2.out'},20.94);
+tl.fromTo('#x8',{opacity:0,scale:0.9},{opacity:1,scale:1,duration:.25,ease:'power2.out'},20.94);
+tl.fromTo('#h16',{opacity:0,scale:1.5},{opacity:1,scale:1,duration:.25,ease:'power4.in'},20.94);
+tl.fromTo('#h17',{opacity:0,scale:1.5},{opacity:1,scale:1,duration:.25,ease:'power4.in'},20.94);
+tl.fromTo('#x9',{opacity:0,scale:0.9},{opacity:1,scale:1,duration:.25,ease:'power2.out'},21.59);
+tl.fromTo('#h19',{opacity:0,scale:1.5},{opacity:1,scale:1,duration:.25,ease:'power4.in'},21.59);
+tl.fromTo('#h20',{opacity:0,scale:1.5},{opacity:1,scale:1,duration:.25,ease:'power4.in'},21.59);
+tl.fromTo('#x10',{opacity:0,scale:0.9},{opacity:1,scale:1,duration:.25,ease:'power2.out'},21.93);
+tl.fromTo('#h22',{opacity:0,scale:1.5},{opacity:1,scale:1,duration:.25,ease:'power4.in'},21.93);
+tl.fromTo('#h23',{opacity:0,scale:1.5},{opacity:1,scale:1,duration:.25,ease:'power4.in'},21.93);
+tl.fromTo('#b11p',{scale:1.0},{scale:1.08,duration:6.80,ease:'none'},23.52);
+tl.fromTo('#b11',{opacity:0},{opacity:1,duration:.22},23.52);
+tl.fromTo('#x12',{opacity:0,scale:1.6},{opacity:1,scale:1,duration:.25,ease:'power4.in'},23.57);
+tl.fromTo('#x13',{opacity:0,scale:0.9},{opacity:1,scale:1,duration:.25,ease:'power2.out'},25.70);
+tl.fromTo('#x14',{opacity:0,scale:0.9},{opacity:1,scale:1,duration:.25,ease:'power2.out'},26.09);
+tl.fromTo('#x15',{opacity:0,scale:1.6},{opacity:1,scale:1,duration:.25,ease:'power4.in'},28.03);
+tl.fromTo('#x16',{opacity:0,scale:0.9},{opacity:1,scale:1,duration:.25,ease:'power2.out'},29.33);
+tl.fromTo('#fkp',{scale:1},{scale:1.05,transformOrigin:'50% 22%',duration:8.22,ease:'none'},30.01);tl.fromTo('#fk',{opacity:0},{opacity:1,duration:.2},30.01);
+tl.fromTo('#h31',{opacity:0,scale:1.5},{opacity:1,scale:1,duration:.25,ease:'power4.in'},33.07);
+tl.fromTo('#h32',{opacity:0,scale:1.5},{opacity:1,scale:1,duration:.25,ease:'power4.in'},35.52);
+tl.fromTo('#x17',{opacity:0,scale:0.9},{opacity:1,scale:1,duration:.25,ease:'power2.out'},36.18);
+tl.set('#cw0_0',{color:'#FFC857'},0.385);
+tl.set('#cw0_0',{color:'#FFFFFF'},0.793);
+tl.set('#cw0_1',{color:'#FFC857'},0.83);
+tl.set('#cw0_1',{color:'#FFFFFF'},1.533);
+tl.set('#cw0_2',{color:'#FFC857'},1.644);
+tl.set('#cw0_2',{color:'#FFFFFF'},1.793);
+tl.set('#cw1_0',{color:'#FFC857'},1.941);
+tl.set('#cw1_0',{color:'#FFFFFF'},2.533);
+tl.set('#cw1_1',{color:'#FFC857'},2.681);
+tl.set('#cw1_1',{color:'#FFFFFF'},2.978);
+tl.set('#cw1_2',{color:'#FFC857'},3.126);
+tl.set('#cw1_2',{color:'#FFFFFF'},3.274);
+tl.set('#cw2_0',{color:'#FFC857'},3.348);
+tl.set('#cw2_0',{color:'#FFFFFF'},3.496);
+tl.set('#cw2_1',{color:'#FFC857'},3.644);
+tl.set('#cw2_1',{color:'#FFFFFF'},3.867);
+tl.set('#cw3_0',{color:'#FFC857'},3.941);
+tl.set('#cw3_0',{color:'#FFFFFF'},4.089);
+tl.set('#cw3_1',{color:'#FFC857'},4.237);
+tl.set('#cw3_1',{color:'#FFFFFF'},4.756);
+tl.set('#cw3_2',{color:'#FFC857'},4.904);
+tl.set('#cw3_2',{color:'#FFFFFF'},5.052);
+tl.set('#cw4_0',{color:'#FFC857'},5.126);
+tl.set('#cw4_0',{color:'#FFFFFF'},5.274);
+tl.set('#cw4_1',{color:'#FFC857'},5.348);
+tl.set('#cw4_1',{color:'#FFFFFF'},5.644);
+tl.set('#cw4_2',{color:'#FFC857'},5.719);
+tl.set('#cw4_2',{color:'#FFFFFF'},5.941);
+tl.set('#cw5_0',{color:'#FFC857'},6.015);
+tl.set('#cw5_0',{color:'#FFFFFF'},6.237);
+tl.set('#cw5_1',{color:'#FFC857'},6.311);
+tl.set('#cw5_1',{color:'#FFFFFF'},6.385);
+tl.set('#cw5_2',{color:'#FFC857'},6.459);
+tl.set('#cw5_2',{color:'#FFFFFF'},6.978);
+tl.set('#cw6_0',{color:'#FFC857'},7.052);
+tl.set('#cw6_0',{color:'#FFFFFF'},7.274);
+tl.set('#cw6_1',{color:'#FFC857'},7.348);
+tl.set('#cw6_1',{color:'#FFFFFF'},7.644);
+tl.set('#cw7_0',{color:'#FFC857'},7.719);
+tl.set('#cw7_0',{color:'#FFFFFF'},8.348);
+tl.set('#cw7_1',{color:'#FFC857'},8.385);
+tl.set('#cw7_1',{color:'#FFFFFF'},8.607);
+tl.set('#cw7_2',{color:'#FFC857'},8.756);
+tl.set('#cw7_2',{color:'#FFFFFF'},9.096);
+tl.set('#cw8_0',{color:'#FFC857'},9.592);
+tl.set('#cw8_0',{color:'#FFFFFF'},10.222);
+tl.set('#cw8_1',{color:'#FFC857'},10.259);
+tl.set('#cw8_1',{color:'#FFFFFF'},10.481);
+tl.set('#cw9_0',{color:'#FFC857'},10.555);
+tl.set('#cw9_0',{color:'#FFFFFF'},10.925);
+tl.set('#cw9_1',{color:'#FFC857'},11.122);
+tl.set('#cw9_1',{color:'#FFFFFF'},11.567);
+tl.set('#cw10_0',{color:'#FFC857'},11.617);
+tl.set('#cw10_0',{color:'#FFFFFF'},12.296);
+tl.set('#cw10_1',{color:'#FFC857'},12.333);
+tl.set('#cw10_1',{color:'#FFFFFF'},12.629);
+tl.set('#cw11_0',{color:'#FFC857'},12.666);
+tl.set('#cw11_0',{color:'#FFFFFF'},13.296);
+tl.set('#cw11_1',{color:'#FFC857'},13.37);
+tl.set('#cw11_1',{color:'#FFFFFF'},13.775);
+tl.set('#cw12_0',{color:'#FFC857'},14.692);
+tl.set('#cw12_0',{color:'#FFFFFF'},14.926);
+tl.set('#cw12_1',{color:'#FFC857'},14.963);
+tl.set('#cw12_1',{color:'#FFFFFF'},15.037);
+tl.set('#cw12_2',{color:'#FFC857'},15.111);
+tl.set('#cw12_2',{color:'#FFFFFF'},15.185);
+tl.set('#cw13_0',{color:'#FFC857'},15.259);
+tl.set('#cw13_0',{color:'#FFFFFF'},15.333);
+tl.set('#cw13_1',{color:'#FFC857'},15.407);
+tl.set('#cw13_1',{color:'#FFFFFF'},15.482);
+tl.set('#cw13_2',{color:'#FFC857'},15.519);
+tl.set('#cw13_2',{color:'#FFFFFF'},15.556);
+tl.set('#cw14_0',{color:'#FFC857'},15.741);
+tl.set('#cw14_0',{color:'#FFFFFF'},16.0);
+tl.set('#cw14_1',{color:'#FFC857'},16.074);
+tl.set('#cw14_1',{color:'#FFFFFF'},16.445);
+tl.set('#cw14_2',{color:'#FFC857'},16.519);
+tl.set('#cw14_2',{color:'#FFFFFF'},16.593);
+tl.set('#cw15_0',{color:'#FFC857'},16.741);
+tl.set('#cw15_0',{color:'#FFFFFF'},16.963);
+tl.set('#cw15_1',{color:'#FFC857'},17.037);
+tl.set('#cw15_1',{color:'#FFFFFF'},17.333);
+tl.set('#cw15_2',{color:'#FFC857'},17.407);
+tl.set('#cw15_2',{color:'#FFFFFF'},17.63);
+tl.set('#cw16_0',{color:'#FFC857'},17.704);
+tl.set('#cw16_0',{color:'#FFFFFF'},18.0);
+tl.set('#cw16_1',{color:'#FFC857'},18.037);
+tl.set('#cw16_1',{color:'#FFFFFF'},18.074);
+tl.set('#cw16_2',{color:'#FFC857'},18.148);
+tl.set('#cw16_2',{color:'#FFFFFF'},18.222);
+tl.set('#cw17_0',{color:'#FFC857'},18.296);
+tl.set('#cw17_0',{color:'#FFFFFF'},18.938);
+tl.set('#cw17_1',{color:'#FFC857'},18.988);
+tl.set('#cw17_1',{color:'#FFFFFF'},19.333);
+tl.set('#cw17_2',{color:'#FFC857'},19.407);
+tl.set('#cw17_2',{color:'#FFFFFF'},19.556);
+tl.set('#cw18_0',{color:'#FFC857'},19.63);
+tl.set('#cw18_0',{color:'#FFFFFF'},19.852);
+tl.set('#cw18_1',{color:'#FFC857'},19.926);
+tl.set('#cw18_1',{color:'#FFFFFF'},20.222);
+tl.set('#cw18_2',{color:'#FFC857'},20.296);
+tl.set('#cw18_2',{color:'#FFFFFF'},20.914);
+tl.set('#cw19_0',{color:'#FFC857'},20.938);
+tl.set('#cw19_0',{color:'#FFFFFF'},20.963);
+tl.set('#cw19_1',{color:'#FFC857'},21.037);
+tl.set('#cw19_1',{color:'#FFFFFF'},21.482);
+tl.set('#cw19_2',{color:'#FFC857'},21.593);
+tl.set('#cw19_2',{color:'#FFFFFF'},21.704);
+tl.set('#cw20_0',{color:'#FFC857'},21.778);
+tl.set('#cw20_0',{color:'#FFFFFF'},21.852);
+tl.set('#cw20_1',{color:'#FFC857'},21.926);
+tl.set('#cw20_1',{color:'#FFFFFF'},22.148);
+tl.set('#cw20_2',{color:'#FFC857'},22.259);
+tl.set('#cw20_2',{color:'#FFFFFF'},22.37);
+tl.set('#cw21_0',{color:'#FFC857'},22.445);
+tl.set('#cw21_0',{color:'#FFFFFF'},22.519);
+tl.set('#cw21_1',{color:'#FFC857'},22.667);
+tl.set('#cw21_1',{color:'#FFFFFF'},22.815);
+tl.set('#cw22_0',{color:'#FFC857'},23.111);
+tl.set('#cw22_0',{color:'#FFFFFF'},23.167);
+tl.set('#cw23_0',{color:'#FFC857'},23.624);
+tl.set('#cw23_0',{color:'#FFFFFF'},23.846);
+tl.set('#cw23_1',{color:'#FFC857'},23.92);
+tl.set('#cw23_1',{color:'#FFFFFF'},24.069);
+tl.set('#cw23_2',{color:'#FFC857'},24.106);
+tl.set('#cw23_2',{color:'#FFFFFF'},24.291);
+tl.set('#cw24_0',{color:'#FFC857'},24.365);
+tl.set('#cw24_0',{color:'#FFFFFF'},24.439);
+tl.set('#cw24_1',{color:'#FFC857'},24.513);
+tl.set('#cw24_1',{color:'#FFFFFF'},24.957);
+tl.set('#cw24_2',{color:'#FFC857'},25.032);
+tl.set('#cw24_2',{color:'#FFFFFF'},25.254);
+tl.set('#cw25_0',{color:'#FFC857'},25.328);
+tl.set('#cw25_0',{color:'#FFFFFF'},25.402);
+tl.set('#cw25_1',{color:'#FFC857'},25.698);
+tl.set('#cw25_1',{color:'#FFFFFF'},26.044);
+tl.set('#cw25_2',{color:'#FFC857'},26.094);
+tl.set('#cw25_2',{color:'#FFFFFF'},26.143);
+tl.set('#cw26_0',{color:'#FFC857'},26.254);
+tl.set('#cw26_0',{color:'#FFFFFF'},26.439);
+tl.set('#cw26_1',{color:'#FFC857'},26.513);
+tl.set('#cw26_1',{color:'#FFFFFF'},26.735);
+tl.set('#cw26_2',{color:'#FFC857'},26.809);
+tl.set('#cw26_2',{color:'#FFFFFF'},27.217);
+tl.set('#cw27_0',{color:'#FFC857'},27.254);
+tl.set('#cw27_0',{color:'#FFFFFF'},27.365);
+tl.set('#cw27_1',{color:'#FFC857'},27.402);
+tl.set('#cw27_1',{color:'#FFFFFF'},27.55);
+tl.set('#cw27_2',{color:'#FFC857'},27.661);
+tl.set('#cw27_2',{color:'#FFFFFF'},27.994);
+tl.set('#cw28_0',{color:'#FFC857'},28.032);
+tl.set('#cw28_0',{color:'#FFFFFF'},28.513);
+tl.set('#cw28_1',{color:'#FFC857'},28.587);
+tl.set('#cw28_1',{color:'#FFFFFF'},28.883);
+tl.set('#cw29_0',{color:'#FFC857'},28.957);
+tl.set('#cw29_0',{color:'#FFFFFF'},29.254);
+tl.set('#cw29_1',{color:'#FFC857'},29.328);
+tl.set('#cw29_1',{color:'#FFFFFF'},29.663);
+tl.set('#cw30_0',{color:'#FFC857'},30.11);
+tl.set('#cw30_0',{color:'#FFFFFF'},30.184);
+tl.set('#cw30_1',{color:'#FFC857'},30.258);
+tl.set('#cw30_1',{color:'#FFFFFF'},30.406);
+tl.set('#cw30_2',{color:'#FFC857'},30.48);
+tl.set('#cw30_2',{color:'#FFFFFF'},30.555);
+tl.set('#cw31_0',{color:'#FFC857'},30.629);
+tl.set('#cw31_0',{color:'#FFFFFF'},31.258);
+tl.set('#cw31_1',{color:'#FFC857'},31.295);
+tl.set('#cw31_1',{color:'#FFFFFF'},31.518);
+tl.set('#cw31_2',{color:'#FFC857'},31.555);
+tl.set('#cw31_2',{color:'#FFFFFF'},31.592);
+tl.set('#cw32_0',{color:'#FFC857'},31.666);
+tl.set('#cw32_0',{color:'#FFFFFF'},32.11);
+tl.set('#cw32_1',{color:'#FFC857'},32.332);
+tl.set('#cw32_1',{color:'#FFFFFF'},32.629);
+tl.set('#cw32_2',{color:'#FFC857'},32.703);
+tl.set('#cw32_2',{color:'#FFFFFF'},32.851);
+tl.set('#cw33_0',{color:'#FFC857'},32.925);
+tl.set('#cw33_0',{color:'#FFFFFF'},32.999);
+tl.set('#cw33_1',{color:'#FFC857'},33.073);
+tl.set('#cw33_1',{color:'#FFFFFF'},33.703);
+tl.set('#cw33_2',{color:'#FFC857'},33.74);
+tl.set('#cw33_2',{color:'#FFFFFF'},34.147);
+tl.set('#cw34_0',{color:'#FFC857'},34.184);
+tl.set('#cw34_0',{color:'#FFFFFF'},34.406);
+tl.set('#cw34_1',{color:'#FFC857'},34.703);
+tl.set('#cw34_1',{color:'#FFFFFF'},35.036);
+tl.set('#cw34_2',{color:'#FFC857'},35.073);
+tl.set('#cw34_2',{color:'#FFFFFF'},35.221);
+tl.set('#cw35_0',{color:'#FFC857'},35.332);
+tl.set('#cw35_0',{color:'#FFFFFF'},35.443);
+tl.set('#cw35_1',{color:'#FFC857'},35.518);
+tl.set('#cw35_1',{color:'#FFFFFF'},36.147);
+tl.set('#cw35_2',{color:'#FFC857'},36.184);
+tl.set('#cw35_2',{color:'#FFFFFF'},36.258);
+tl.set('#cw36_0',{color:'#FFC857'},36.332);
+tl.set('#cw36_0',{color:'#FFFFFF'},36.406);
+tl.set('#cw36_1',{color:'#FFC857'},36.48);
+tl.set('#cw36_1',{color:'#FFFFFF'},36.555);
+tl.set('#cw36_2',{color:'#FFC857'},36.629);
+tl.set('#cw36_2',{color:'#FFFFFF'},36.703);
+tl.set('#cw37_0',{color:'#FFC857'},36.814);
+tl.set('#cw37_0',{color:'#FFFFFF'},37.147);
+window.__timelines = window.__timelines || {};
+window.__timelines["main"] = tl;
+tl.seek(0);
+</script>
+</body>
+</html>
