@@ -1,6 +1,6 @@
 # Upload kit: Dallas, two suburbs, same $400K house (video 10)
 
-**Status (Dec 29, 2026):** Short `l0ruU-_mbmM` scheduled, checks clean.
+**Status (Dec 29, 2026):** Short `l0ruU-_mbmM` scheduled, checks clean. Related video linked to the Texas long `K0Lao8KqgwU` (also done for Texas Shorts `kLb1-d7uNCI` and `eXGBSuDkfdY`).
 **Voice:** the channel owner's own voice (their ElevenLabs clone). Audio of it is never committed: this repo is public.
 
 ## Short: `dallas-suburbs-SHORT.mp4` (38 s)
