@@ -1,10 +1,10 @@
 # Upload kit: Florida property tax, four houses (video 09)
 
-**Status:** made Dec 29, 2026. Not uploaded yet: needs the user's yes.
+**Status (Dec 29, 2026):** Short `z22dSv1_4Ss` scheduled. Long video: approved for Jan 3, waiting for its file to be uploaded. After the long is public, link the Short to it.
 **Voice:** the channel owner's own voice (their ElevenLabs clone, eleven_v4, speed 1.0). Audio of it is never committed: this repo is public.
 
 ## Long video: `florida-tax-LONG.mp4`
-**When:** Tue Jan 5, 2027, 5:00 PM ET = Wed Jan 6, 3:30 AM IST
+**When:** Sun Jan 3, 2027, 5:00 PM ET = Mon Jan 4, 3:30 AM IST
 **Thumbnail:** `thumb-a.jpg` (neighbors). For an A/B test: `thumb-b.jpg` (house cake)
 
 **Title:** Florida Just Cut Property Tax. Why Your Neighbor May Pay Less
