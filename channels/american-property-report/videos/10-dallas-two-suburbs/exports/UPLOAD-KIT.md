@@ -1,6 +1,6 @@
 # Upload kit: Dallas, two suburbs, same $400K house (video 10)
 
-**Status (Dec 29, 2026):** made, not uploaded. Needs the owner's yes.
+**Status (Dec 29, 2026):** Short `l0ruU-_mbmM` scheduled, checks clean.
 **Voice:** the channel owner's own voice (their ElevenLabs clone). Audio of it is never committed: this repo is public.
 
 ## Short: `dallas-suburbs-SHORT.mp4` (38 s)
