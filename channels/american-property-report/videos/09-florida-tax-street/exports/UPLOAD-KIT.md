@@ -1,7 +1,7 @@
 # Upload kit: Florida property tax, four houses (video 09)
 
 **Status:** made Dec 29, 2026. Not uploaded yet: needs the user's yes.
-**Voice:** ElevenLabs "Ryan - American Documentary Narrator" (`GQQpeRnV5mCWTgxKhGo5`, eleven_v4). First video with this voice.
+**Voice:** the channel owner's own voice (their ElevenLabs clone, eleven_v4, speed 1.0). Audio of it is never committed: this repo is public.
 
 ## Long video: `florida-tax-LONG.mp4`
 **When:** Tue Jan 5, 2027, 5:00 PM ET = Wed Jan 6, 3:30 AM IST
@@ -15,19 +15,19 @@ Tampa, Florida. Four identical $400,000 houses on one street. In 2028, one owner
 This is a worked example, not a quote. It uses Tampa's final 2026 tax rates for every year, before fees such as trash, stormwater and CDD. Future tax rates are not known yet, so your bill will differ.
 
 0:00 Four houses, one street
-0:36 What Florida voted for
-0:58 The slice, year by year
-1:09 What it does not touch
-1:36 Door 1: Dan
-2:05 Door 2: the newcomers
-2:58 Door 3: Maria
-3:42 Door 4: the rental
-4:11 The whole street
-4:30 The trap for buyers
-4:59 Who pays for this?
-5:43 When you see the savings
-6:11 Your 5-step checklist
-6:57 Did Florida cut property tax?
+0:34 What Florida voted for
+0:55 The slice, year by year
+1:05 What it does not touch
+1:30 Door 1: Dan
+1:58 Door 2: the newcomers
+2:49 Door 3: Maria
+3:30 Door 4: the rental
+3:57 The whole street
+4:13 The trap for buyers
+4:41 Who pays for this?
+5:21 When you see the savings
+5:46 Your 5-step checklist
+6:30 Did Florida cut property tax?
 
 SOURCES
 Amendment 3: CS/HJR 1-F (2026), enrolled text, Florida Legislature
@@ -46,7 +46,7 @@ Dan, the Millers and Maria are made-up examples. Pictures and voice are made wit
 **Pinned comment:** Which door are you: 1 (Florida resident who just bought), 2 (new to Florida), 3 (long-time owner) or 4 (rental)? Add your city.
 
 **Settings:** Not made for kids · AI use: Yes · Paid promotion: No · Category: Education
-**End screen:** Florida condo video (`_v4R6H8IudM`), from about 7:14
+**End screen:** Florida condo video (`_v4R6H8IudM`), from about 6:46
 
 ## Short: `florida-tax-SHORT.mp4`
 **When:** Sun Jan 3, 2027, 10:00 AM ET = 8:30 PM IST. Link to the long video after it is public.

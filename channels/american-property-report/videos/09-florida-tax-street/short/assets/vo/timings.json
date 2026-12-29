@@ -2,480 +2,480 @@
  {
   "id": "s1",
   "file": "s1.mp3",
-  "duration": 10.798,
+  "duration": 10.061,
   "words": [
    {
     "w": "Florida.",
-    "start": 0,
-    "end": 0.593
+    "start": 0.092,
+    "end": 0.812
    },
    {
     "w": "Same",
-    "start": 1.037,
-    "end": 1.259
+    "start": 1.052,
+    "end": 1.212
    },
    {
     "w": "street.",
-    "start": 1.333,
-    "end": 1.926
+    "start": 1.292,
+    "end": 1.892
    },
    {
     "w": "Same",
-    "start": 2.148,
-    "end": 2.37
+    "start": 2.092,
+    "end": 2.332
    },
    {
     "w": "four",
-    "start": 2.519,
-    "end": 2.667
+    "start": 2.492,
+    "end": 2.652
    },
    {
     "w": "hundred",
-    "start": 2.741,
-    "end": 2.889
+    "start": 2.732,
+    "end": 2.892
    },
    {
     "w": "thousand",
-    "start": 3.037,
-    "end": 3.259
+    "start": 3.052,
+    "end": 3.292
    },
    {
     "w": "dollar",
-    "start": 3.333,
-    "end": 3.556
+    "start": 3.372,
+    "end": 3.612
    },
    {
     "w": "house.",
-    "start": 3.63,
-    "end": 4.222
+    "start": 3.692,
+    "end": 4.292
    },
    {
     "w": "Dan's",
-    "start": 4.444,
-    "end": 4.667
+    "start": 4.492,
+    "end": 4.732
    },
    {
     "w": "property",
-    "start": 4.741,
-    "end": 5.037
+    "start": 4.812,
+    "end": 5.052
    },
    {
     "w": "tax?",
-    "start": 5.111,
-    "end": 5.63
+    "start": 5.132,
+    "end": 5.692
    },
    {
     "w": "About",
-    "start": 5.778,
-    "end": 6.0
+    "start": 5.852,
+    "end": 6.092
    },
    {
     "w": "forty-four",
-    "start": 6.148,
-    "end": 6.519
+    "start": 6.172,
+    "end": 6.492
    },
    {
     "w": "hundred",
-    "start": 6.593,
-    "end": 6.741
+    "start": 6.572,
+    "end": 6.732
    },
    {
     "w": "dollars.",
-    "start": 6.889,
-    "end": 7.519
+    "start": 6.812,
+    "end": 7.412
    },
    {
     "w": "His",
-    "start": 7.704,
-    "end": 7.852
+    "start": 7.612,
+    "end": 7.692
    },
    {
     "w": "new",
-    "start": 7.926,
-    "end": 8.0
+    "start": 7.772,
+    "end": 7.852
    },
    {
     "w": "neighbor's?",
-    "start": 8.074,
-    "end": 8.667
+    "start": 7.932,
+    "end": 8.692
    },
    {
     "w": "About",
-    "start": 8.815,
-    "end": 9.037
+    "start": 8.732,
+    "end": 8.972
    },
    {
     "w": "seventy-one",
-    "start": 9.185,
-    "end": 9.63
+    "start": 9.052,
+    "end": 9.532
    },
    {
     "w": "hundred.",
-    "start": 9.704,
-    "end": 10.37
+    "start": 9.612,
+    "end": 10.061
    }
   ]
  },
  {
   "id": "s2",
   "file": "s2.mp3",
-  "duration": 5.895,
+  "duration": 6.45,
   "words": [
    {
     "w": "Why?",
-    "start": 0,
-    "end": -0.137
+    "start": 0.168,
+    "end": 0.728
    },
    {
     "w": "Dan",
-    "start": 0.16,
-    "end": 0.382
+    "start": 0.968,
+    "end": 1.208
    },
    {
     "w": "lived",
-    "start": 0.456,
-    "end": 0.604
+    "start": 1.248,
+    "end": 1.368
    },
    {
     "w": "in",
-    "start": 0.678,
-    "end": 0.752
+    "start": 1.448,
+    "end": 1.528
    },
    {
     "w": "Florida",
-    "start": 0.826,
-    "end": 1.197
+    "start": 1.608,
+    "end": 2.008
    },
    {
     "w": "on",
-    "start": 1.271,
-    "end": 1.345
+    "start": 2.088,
+    "end": 2.168
    },
    {
     "w": "December",
-    "start": 1.419,
-    "end": 1.789
+    "start": 2.368,
+    "end": 2.568
    },
    {
     "w": "thirty-first,",
-    "start": 1.863,
-    "end": 2.678
+    "start": 2.648,
+    "end": 3.248
    },
    {
     "w": "twenty",
-    "start": 2.789,
-    "end": 2.9
+    "start": 3.288,
+    "end": 3.448
    },
    {
     "w": "twenty-six.",
-    "start": 2.974,
-    "end": 4.011
+    "start": 3.528,
+    "end": 4.621
    },
    {
     "w": "His",
-    "start": 4.085,
-    "end": 4.16
+    "start": 4.675,
+    "end": 4.728
    },
    {
     "w": "neighbor",
-    "start": 4.234,
-    "end": 4.456
+    "start": 4.808,
+    "end": 5.128
    },
    {
     "w": "moved",
-    "start": 4.53,
-    "end": 4.752
+    "start": 5.208,
+    "end": 5.368
    },
    {
     "w": "in",
-    "start": 4.826,
-    "end": 4.9
+    "start": 5.408,
+    "end": 5.448
    },
    {
     "w": "a",
-    "start": 4.937,
-    "end": 4.974
+    "start": 5.608,
+    "end": 5.661
    },
    {
     "w": "few",
-    "start": 5.048,
-    "end": 5.123
+    "start": 5.715,
+    "end": 5.768
    },
    {
     "w": "months",
-    "start": 5.197,
-    "end": 5.419
+    "start": 5.888,
+    "end": 6.008
    },
    {
     "w": "later.",
-    "start": 5.567,
-    "end": 5.789
+    "start": 6.088,
+    "end": 6.45
    }
   ]
  },
  {
   "id": "s3",
   "file": "s3.mp3",
-  "duration": 9.53,
+  "duration": 9.583,
   "words": [
    {
     "w": "Under",
-    "start": 0.066,
-    "end": 0.288
+    "start": 0.132,
+    "end": 0.372
    },
    {
     "w": "Florida's",
-    "start": 0.362,
-    "end": 0.733
+    "start": 0.532,
+    "end": 0.772
    },
    {
     "w": "new",
-    "start": 0.807,
-    "end": 0.955
+    "start": 0.852,
+    "end": 1.012
    },
    {
     "w": "law,",
-    "start": 1.029,
-    "end": 1.473
+    "start": 1.172,
+    "end": 1.452
    },
    {
     "w": "Dan",
-    "start": 1.547,
-    "end": 1.77
+    "start": 1.572,
+    "end": 1.812
    },
    {
     "w": "gets",
-    "start": 1.844,
-    "end": 1.992
+    "start": 1.892,
+    "end": 1.972
    },
    {
     "w": "a",
-    "start": 2.066,
-    "end": 2.14
+    "start": 2.212,
+    "end": 2.265
    },
    {
     "w": "two",
-    "start": 2.214,
-    "end": 2.288
+    "start": 2.319,
+    "end": 2.372
    },
    {
     "w": "hundred",
-    "start": 2.436,
-    "end": 2.659
+    "start": 2.452,
+    "end": 2.612
    },
    {
     "w": "and",
-    "start": 2.77,
-    "end": 2.881
+    "start": 2.732,
+    "end": 2.852
    },
    {
     "w": "fifty",
-    "start": 2.918,
-    "end": 3.103
+    "start": 2.932,
+    "end": 3.092
    },
    {
     "w": "thousand",
-    "start": 3.325,
-    "end": 3.622
+    "start": 3.252,
+    "end": 3.492
    },
    {
     "w": "dollar",
-    "start": 3.696,
-    "end": 3.844
+    "start": 3.572,
+    "end": 3.892
    },
    {
     "w": "tax",
-    "start": 3.992,
-    "end": 4.214
+    "start": 4.052,
+    "end": 4.212
    },
    {
     "w": "break",
-    "start": 4.362,
-    "end": 4.51
+    "start": 4.332,
+    "end": 4.452
    },
    {
     "w": "in",
-    "start": 4.584,
-    "end": 4.659
+    "start": 4.532,
+    "end": 4.612
    },
    {
     "w": "twenty",
-    "start": 4.733,
-    "end": 4.881
+    "start": 4.732,
+    "end": 4.852
    },
    {
     "w": "twenty-eight.",
-    "start": 5.029,
-    "end": 5.844
+    "start": 4.932,
+    "end": 5.892
    },
    {
     "w": "Newcomers",
-    "start": 5.918,
-    "end": 6.362
+    "start": 5.972,
+    "end": 6.372
    },
    {
     "w": "get",
-    "start": 6.436,
-    "end": 6.584
+    "start": 6.492,
+    "end": 6.612
    },
    {
     "w": "fifty.",
-    "start": 6.659,
-    "end": 7.325
+    "start": 6.852,
+    "end": 7.385
    },
    {
     "w": "And",
-    "start": 7.362,
-    "end": 7.399
+    "start": 7.439,
+    "end": 7.492
    },
    {
     "w": "they",
-    "start": 7.473,
-    "end": 7.622
+    "start": 7.572,
+    "end": 7.652
    },
    {
     "w": "wait",
-    "start": 7.696,
-    "end": 7.77
+    "start": 7.732,
+    "end": 7.812
    },
    {
     "w": "until",
-    "start": 7.844,
-    "end": 8.066
+    "start": 7.972,
+    "end": 8.132
    },
    {
     "w": "year",
-    "start": 8.14,
-    "end": 8.288
+    "start": 8.292,
+    "end": 8.452
    },
    {
     "w": "five",
-    "start": 8.436,
-    "end": 8.733
+    "start": 8.612,
+    "end": 8.772
    },
    {
     "w": "for",
-    "start": 8.807,
-    "end": 8.881
+    "start": 8.852,
+    "end": 8.932
    },
    {
     "w": "the",
-    "start": 8.918,
-    "end": 8.955
+    "start": 8.972,
+    "end": 9.012
    },
    {
     "w": "rest.",
-    "start": 9.029,
-    "end": 9.53
+    "start": 9.092,
+    "end": 9.583
    }
   ]
  },
  {
   "id": "s4",
   "file": "s4.mp3",
-  "duration": 4.039,
+  "duration": 3.892,
   "words": [
    {
     "w": "That's",
-    "start": 0.064,
-    "end": 0.36
+    "start": 0.189,
+    "end": 0.402
    },
    {
     "w": "two",
-    "start": 0.434,
-    "end": 0.582
+    "start": 0.482,
+    "end": 0.562
    },
    {
     "w": "hundred",
-    "start": 0.656,
-    "end": 0.952
+    "start": 0.642,
+    "end": 0.802
    },
    {
     "w": "and",
-    "start": 1.026,
-    "end": 1.101
+    "start": 0.882,
+    "end": 1.042
    },
    {
     "w": "twenty-three",
-    "start": 1.175,
-    "end": 1.619
+    "start": 1.162,
+    "end": 1.522
    },
    {
     "w": "dollars",
-    "start": 1.693,
-    "end": 1.989
+    "start": 1.602,
+    "end": 1.842
    },
    {
     "w": "a",
-    "start": 2.064,
-    "end": 2.138
+    "start": 1.922,
+    "end": 2.002
    },
    {
     "w": "month.",
-    "start": 2.212,
-    "end": 2.804
+    "start": 2.322,
+    "end": 2.669
    },
    {
     "w": "For",
-    "start": 2.878,
-    "end": 2.952
+    "start": 2.695,
+    "end": 2.722
    },
    {
     "w": "the",
-    "start": 2.989,
-    "end": 3.026
+    "start": 2.802,
+    "end": 2.962
    },
    {
     "w": "same",
-    "start": 3.175,
-    "end": 3.397
+    "start": 3.042,
+    "end": 3.282
    },
    {
     "w": "house.",
-    "start": 3.471,
-    "end": 4.039
+    "start": 3.362,
+    "end": 3.892
    }
   ]
  },
  {
   "id": "s5",
   "file": "s5.mp3",
-  "duration": 3.002,
+  "duration": 2.773,
   "words": [
    {
     "w": "So,",
-    "start": 0.178,
-    "end": 0.549
+    "start": 0.587,
+    "end": 0.71
    },
    {
     "w": "is",
-    "start": 0.697,
-    "end": 0.771
+    "start": 0.736,
+    "end": 0.763
    },
    {
     "w": "that",
-    "start": 0.845,
-    "end": 0.919
+    "start": 0.843,
+    "end": 1.003
    },
    {
     "w": "fair?",
-    "start": 1.067,
-    "end": 1.66
+    "start": 1.083,
+    "end": 1.763
    },
    {
     "w": "Yes",
-    "start": 1.734,
-    "end": 2.03
+    "start": 1.803,
+    "end": 1.963
    },
    {
     "w": "or",
-    "start": 2.104,
-    "end": 2.178
+    "start": 2.003,
+    "end": 2.043
    },
    {
     "w": "no?",
-    "start": 2.252,
-    "end": 2.771
+    "start": 2.123,
+    "end": 2.523
    }
   ]
  }
