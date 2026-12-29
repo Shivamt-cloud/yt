@@ -45,6 +45,12 @@ One-frame HyperFrames projects (see `channels/american-property-report/videos/02
 ## Long "Why" videos (8 to 10 minutes, one place, one story)
 Start from `videos/07-florida-condo/`. `tools/film.py` holds the scene engine (`Film`, `shot`, `add`, `rows`, `lines`, `count`), `tools/shorts.py` the one for Shorts. Break the film into 4 parts at scene starts that have no transition, then run `render_long.sh <ABSOLUTE out.mp4>`. Give each video its own idea (07: an elevator going down, one cost per floor), not the same layout with new numbers.
 Put every number in `mathcheck.py` and assert it in the builder. When a refused or paywalled page is the only source for a fact, leave the fact out.
+Voice through the ElevenLabs connector (since Dec 29, 2026; about 0.5 credit per letter, 8 minutes ≈ 3,700 credits): `creative_generate_speech`, model `eleven_v4`, voice Ryan `GQQpeRnV5mCWTgxKhGo5`, `generations_count` 1.
+1. Send the script text in script order, blank line between scenes, at most about 2,000 letters a take. Download each take.
+2. Short takes come back with word times. Long ones don't: `tools/voice_times.py <mp3> <text.txt> <out.words.json>`.
+3. `tools/voice_cut.py <script.json> <key> <vo folder> <speed> <takes.json>` cuts them into scenes and writes `timings.json` (speed 1.05 long, 1.08 Short). Then build as usual.
+When a word appears more than once in a scene, pass its number to `k()` ("not", 2), or the text shows too early.
+
 Pictures: 190 ElevenLabs credits each, 433 when recomposing an existing picture. Check `account_get_usage` first.
 
 ## Kids videos

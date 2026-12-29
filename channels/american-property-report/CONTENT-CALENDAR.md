@@ -49,14 +49,16 @@ Every number below still has to be researched before the script is written. If t
 | Thu Dec 31 | Short · scene | Miami condo fees: $1,265 or $550, which is scarier? (10 AM ET; deadline day for Florida's reserve studies) | ✅ scheduled (`07-florida-condo`) |
 | Fri Jan 1 | LONG + Short · duel | Why a Cheap Florida Condo Can Cost More Than a House (5 PM ET = Sat 3:30 AM IST) + Las Vegas vs Austin (7 PM ET) | ✅ long scheduled (`07-florida-condo`) · ✅ Short scheduled |
 | Sat Jan 2 | Short · scene | Florida condo: a $134,000 bill for each owner (10 AM ET) | ✅ scheduled (`07-florida-condo`) |
-| Sun Jan 3 | Short · funny | Boomer vs first-time buyer: same house, two prices | 🛠 |
+| Sun Jan 3 | Short · duel | Florida property tax: same $400K house, $4,385 or $7,066 (10 AM ET) | ✅ made, not uploaded (`09-florida-tax-street`) |
 | Mon Jan 4 | Short · funny | The house payment you were quoted vs the one you get | 🛠 |
-| Tue Jan 5 | LONG + Short · news | Should You Wait for Mortgage Rates to Drop? + one-year cost of waiting | 🛠 |
+| Tue Jan 5 | LONG + Short · news | Florida Just Cut Property Tax: four identical houses, four bills (5 PM ET) + one-year cost of waiting | ✅ long made, not uploaded (`09-florida-tax-street`) · 🛠 Short |
 | Wed Jan 6 | Short · duel | Miami vs Tampa: home insurance | 🛠 |
 | Thu Jan 7 | Short · news | This week's mortgage rate, one city | 🛠 |
 | Fri Jan 8 | LONG + Short · scene | Why Florida home insurance changes who can buy + one scene | 🛠 |
 | Sat Jan 9 | Short · funny | You paid it off. The bills did not get the memo | 🛠 |
 | Sun Jan 10 | 📊 Review | Compare the four Short types and the longer videos; keep what worked | 📊 |
+
+Moved to later: Boomer vs first-time buyer Short, and the long "Should You Wait for Mortgage Rates to Drop?".
 
 **Decide on Jan 10 by:** share who stayed (not swiped), average view duration, and U.S. viewers. Post count is not the goal.
 

@@ -1,0 +1,353 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=1080, height=1920" />
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;800;900&family=Inter:wght@400;600;800&display=block" rel="stylesheet">
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+<style>
+:root{--navy:#0A1F44;--navy2:#0F2C5C;--red:#D7263D;--white:#FFFFFF;--gold:#FFC857;--mute:#9FB3D1;--green:#3DDC97}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{margin:0;width:1080px;height:1920px;overflow:hidden;background:var(--navy)}
+#root{position:relative;width:100%;height:100%;font-family:'Inter',sans-serif;color:var(--white);overflow:hidden;
+  background:radial-gradient(ellipse at 30% 20%, #16397A 0%, var(--navy) 55%, #06142E 100%)}
+.clip{position:absolute;inset:0}
+.grid{position:absolute;inset:-200px;opacity:.10;
+  background-image:linear-gradient(#ffffff 1px,transparent 1px),linear-gradient(90deg,#ffffff 1px,transparent 1px);background-size:80px 80px}
+.stripe{position:absolute;left:0;right:0;top:0;height:14px;display:flex}
+.stripe i{flex:1}
+.brand{position:absolute;font-family:'Montserrat';font-weight:800;letter-spacing:.08em;color:var(--mute);text-transform:uppercase}
+.brand b{color:var(--red)}
+.h{font-family:'Montserrat';font-weight:900;letter-spacing:-.02em;line-height:1.02}
+.tag{display:inline-block;background:var(--red);color:#fff;font-family:'Montserrat';font-weight:800;border-radius:10px;text-transform:uppercase;letter-spacing:.04em}
+.card{background:rgba(255,255,255,.06);border:2px solid rgba(255,255,255,.12);border-radius:28px}
+.money{font-family:'Montserrat';font-weight:900;color:var(--gold);font-variant-numeric:tabular-nums}
+.plus{color:var(--green)}
+.cap{position:absolute;left:0;right:0;text-align:center;font-family:'Montserrat';font-weight:800;color:rgba(255,255,255,.55)}
+.cap span{display:inline-block;margin:0 .14em}
+.bar{position:absolute;left:0;top:0;bottom:0;border-radius:12px}
+#grid,.stripe{display:none}#root{background:#050C1C}.full{position:absolute;inset:0}.ab{position:absolute;left:0;width:1080px;text-align:center}
+.f{font-family:Montserrat;font-weight:900;letter-spacing:-.035em;line-height:.98;white-space:nowrap;text-shadow:0 8px 34px rgba(0,0,0,.75)}
+.l{font-family:Montserrat;font-weight:800;line-height:1.15;text-shadow:0 4px 18px rgba(0,0,0,.85)}
+.y{color:#FFC857}.r{color:#FF6B73}.g{color:#5BE3A6}.red{display:inline-block;background:#D7263D;color:#fff;border-radius:20px;padding:18px 44px 22px;text-shadow:none}
+.pic{position:absolute;inset:0;background-size:cover;background-position:center}.band{position:absolute;left:0;top:640px;width:1080px;height:608px;overflow:hidden;box-shadow:0 0 90px #000;border-top:6px solid #fff;border-bottom:6px solid #fff}
+.o{paint-order:stroke fill;-webkit-text-stroke:22px #060B1E;filter:drop-shadow(0 12px 22px rgba(0,0,0,.7));text-shadow:none}
+.sign{display:inline-block;background:#0B6B45;border:8px solid #fff;border-radius:26px;padding:16px 38px 20px;color:#fff;letter-spacing:-.01em;box-shadow:0 14px 40px rgba(0,0,0,.6);text-shadow:none}
+.wb{background:#fff;border-top:14px solid #D7263D;color:#0A1F44;padding:28px 0 38px;letter-spacing:-.04em;text-shadow:none}
+.cap{text-shadow:0 4px 16px #000,0 0 6px #000;color:#fff!important}</style>
+</head>
+<body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="35.81" data-width="1080" data-height="1920">
+<div class="grid" id="grid"></div>
+<div class="stripe"><i style="background:#D7263D"></i><i style="background:#fff"></i><i style="background:#D7263D"></i><i style="background:#fff"></i><i style="background:#2B59C3"></i></div>
+<div class="clip" id="st0" data-start="0.00" data-duration="11.45"><div style="position:absolute;left:0;top:0;width:1080px;height:960px;overflow:hidden"><div class="pic" id="st0a" style="background-image:url(assets/dan.jpg);background-position:96% 50%"></div></div>
+<div style="position:absolute;left:0;top:960px;width:1080px;height:960px;overflow:hidden;border-top:8px solid #fff"><div class="pic" id="st0b" style="background-image:url(assets/millers.jpg);background-position:92% 50%"></div></div>
+<div class="full" style="background:linear-gradient(rgba(4,11,28,.4),rgba(4,11,28,0) 14%,rgba(4,11,28,0) 70%,rgba(4,11,28,.8) 86%,rgba(4,11,28,.9))"></div><div class="full" style="background:rgba(4,11,28,0)"></div></div>
+<div class="clip" id="x1c" data-start="0.00" data-duration="11.45"><div class="ab f" id="x1" style="top:200px;font-size:80px"><div style="text-align:left;padding-left:44px"><span class="sign" style="line-height:.95">FLORIDA<br><span style="font-size:44px;letter-spacing:0">PROPERTY TAX</span></span></div></div></div>
+<div class="clip" id="x2c" data-start="0.00" data-duration="11.45"><div class="ab f o g" id="x2" style="top:640px;font-size:235px">$4,385</div></div>
+<div class="clip" id="x3c" data-start="0.00" data-duration="11.45"><div class="ab f" id="x3" style="top:893px;font-size:92px"><div class="wb">SAME $400K HOUSE</div></div></div>
+<div class="clip" id="x4c" data-start="0.00" data-duration="11.45"><div class="ab f o r" id="x4" style="top:1288px;font-size:200px">$7,066</div></div>
+<div class="clip" id="b5" data-start="11.45" data-duration="6.55"><div class="pic" id="b5p" style="background-image:url(assets/fence.jpg);filter:blur(34px) brightness(.55);inset:-80px"></div><div class="full" style="background:linear-gradient(rgba(4,11,28,0.55),rgba(4,11,28,0.3) 35%,rgba(4,11,28,0.12) 60%,rgba(4,11,28,.75))"></div><div class="band"><div class="pic" id="b5q" style="background-image:url(assets/fence.jpg)"></div></div></div>
+<div class="clip" id="x6c" data-start="11.45" data-duration="1.42"><div class="ab f" id="x6" style="top:330px;font-size:170px"><span class="y">WHY?</span></div></div>
+<div class="clip" id="cal" data-start="12.87" data-duration="4.83"><div id="calb" style="position:absolute;left:330px;top:190px;width:420px;height:420px;background:#fff;border-radius:32px;overflow:hidden;text-align:center;font-family:Montserrat;font-weight:900;color:#0A1F44;box-shadow:0 26px 80px #000"><div style="background:#D7263D;color:#fff;font-size:60px;padding:18px 0 20px">DEC 2026</div><div style="font-size:240px;line-height:1.15;letter-spacing:-.05em">31</div></div></div>
+<div class="clip" id="x7c" data-start="11.61" data-duration="6.09"><div class="ab l" id="x7" style="top:1275px;font-size:58px"><span class="g">HE WAS HERE</span></div></div>
+<div class="clip" id="x8c" data-start="15.98" data-duration="1.72"><div class="ab l" id="x8" style="top:1355px;font-size:58px"><span class="r">THEY CAME LATER</span></div></div>
+<div class="clip" id="b9" data-start="17.69" data-duration="10.18"><div class="pic" id="b9p" style="background-image:url(assets/street.jpg)"></div><div class="full" style="background:linear-gradient(rgba(4,11,28,0.8),rgba(4,11,28,0.55) 35%,rgba(4,11,28,0.22000000000000003) 60%,rgba(4,11,28,.75))"></div></div>
+<div class="clip" id="x10c" data-start="17.74" data-duration="9.83"><div class="ab l" id="x10" style="top:215px;font-size:66px">TAX BREAK IN 2028</div></div>
+<div class="clip" id="sl0" data-start="17.79" data-duration="9.78"><div style="position:absolute;left:80px;top:380px;width:920px"><div class="f" style="font-size:76px;color:#5BE3A6">DAN</div>
+<div style="position:relative;margin-top:24px;width:920px;height:130px;border-radius:24px;background:#fff;overflow:hidden"><div id="sl0w" style="position:absolute;left:0;top:0;height:130px;width:0;background:#5BE3A6"></div></div>
+<div class="f" id="sl0t" style="margin-top:22px;font-size:150px;color:#5BE3A6">$250,000</div></div></div>
+<div class="clip" id="sl1" data-start="23.51" data-duration="4.06"><div style="position:absolute;left:80px;top:860px;width:920px"><div class="f" style="font-size:76px;color:#FF6B73">NEWCOMER</div>
+<div style="position:relative;margin-top:24px;width:920px;height:130px;border-radius:24px;background:#fff;overflow:hidden"><div id="sl1w" style="position:absolute;left:0;top:0;height:130px;width:0;background:#FF6B73"></div></div>
+<div class="f" id="sl1t" style="margin-top:22px;font-size:150px;color:#FF6B73">$50,000</div></div></div>
+<div class="clip" id="x11c" data-start="25.39" data-duration="2.18"><div class="ab l" id="x11" style="top:1310px;font-size:66px"><span class="red">WAIT UNTIL YEAR 5</span></div></div>
+<div class="clip" id="b12" data-start="27.57" data-duration="4.69"><div class="pic" id="b12p" style="background-image:url(assets/fence.jpg);filter:blur(34px) brightness(.55);inset:-80px"></div><div class="full" style="background:linear-gradient(rgba(4,11,28,0.55),rgba(4,11,28,0.3) 35%,rgba(4,11,28,0.12) 60%,rgba(4,11,28,.75))"></div><div class="band"><div class="pic" id="b12q" style="background-image:url(assets/fence.jpg)"></div></div></div>
+<div class="clip" id="x13c" data-start="27.62" data-duration="4.34"><div class="ab f" id="x13" style="top:250px;font-size:250px"><span class="r">$223</span></div></div>
+<div class="clip" id="x14c" data-start="29.79" data-duration="2.18"><div class="ab l" id="x14" style="top:500px;font-size:80px">MORE. EVERY MONTH.</div></div>
+<div class="clip" id="x15c" data-start="30.75" data-duration="1.21"><div class="ab f y" id="x15" style="top:1285px;font-size:84px">SAME HOUSE</div></div>
+<div class="clip" id="st19" data-start="31.96" data-duration="3.85"><div style="position:absolute;left:0;top:0;width:1080px;height:960px;overflow:hidden"><div class="pic" id="st19a" style="background-image:url(assets/dan.jpg);background-position:96% 50%"></div></div>
+<div style="position:absolute;left:0;top:960px;width:1080px;height:960px;overflow:hidden;border-top:8px solid #fff"><div class="pic" id="st19b" style="background-image:url(assets/millers.jpg);background-position:92% 50%"></div></div>
+<div class="full" style="background:linear-gradient(rgba(4,11,28,.4),rgba(4,11,28,0) 14%,rgba(4,11,28,0) 70%,rgba(4,11,28,.8) 86%,rgba(4,11,28,.9))"></div><div class="full" style="background:rgba(4,11,28,0)"></div></div>
+<div class="clip" id="x16c" data-start="33.03" data-duration="2.78"><div class="ab f" id="x16" style="top:893px;font-size:92px"><div class="wb">IS THAT FAIR?</div></div></div>
+<div class="clip" id="x17c" data-start="33.70" data-duration="2.11"><div class="ab f o g" id="x17" style="top:640px;font-size:220px">YES</div></div>
+<div class="clip" id="x18c" data-start="34.21" data-duration="1.60"><div class="ab f o r" id="x18" style="top:1280px;font-size:200px">NO</div></div>
+<audio id="vo_s1" src="assets/vo/s1.mp3" data-start="0.3" data-duration="10.798" data-volume="1"></audio>
+<audio id="vo_s2" src="assets/vo/s2.mp3" data-start="11.448" data-duration="5.895" data-volume="1"></audio>
+<audio id="vo_s3" src="assets/vo/s3.mp3" data-start="17.693" data-duration="9.53" data-volume="1"></audio>
+<audio id="vo_s4" src="assets/vo/s4.mp3" data-start="27.573" data-duration="4.039" data-volume="1"></audio>
+<audio id="vo_s5" src="assets/vo/s5.mp3" data-start="31.962" data-duration="3.002" data-volume="1"></audio>
+<audio id="bed" src="assets/sfx/bed.wav" data-start="0" data-duration="35.81" data-volume="1"></audio>
+<audio id="fx0" src="assets/sfx/whoosh.wav" data-start="0.00" data-duration="1.2" data-volume="1"></audio>
+<audio id="fx1" src="assets/sfx/whoosh.wav" data-start="11.35" data-duration="1.2" data-volume="1"></audio>
+<audio id="fx2" src="assets/sfx/ding.wav" data-start="11.65" data-duration="1.2" data-volume="1"></audio>
+<audio id="fx3" src="assets/sfx/tick.wav" data-start="11.81" data-duration="1.2" data-volume="1"></audio>
+<audio id="fx4" src="assets/sfx/tick.wav" data-start="16.18" data-duration="1.2" data-volume="1"></audio>
+<audio id="fx5" src="assets/sfx/whoosh.wav" data-start="17.59" data-duration="1.2" data-volume="1"></audio>
+<audio id="fx6" src="assets/sfx/tick.wav" data-start="17.94" data-duration="1.2" data-volume="1"></audio>
+<audio id="fx7" src="assets/sfx/thud.wav" data-start="25.59" data-duration="1.2" data-volume="1"></audio>
+<audio id="fx8" src="assets/sfx/whoosh.wav" data-start="27.47" data-duration="1.2" data-volume="1"></audio>
+<audio id="fx9" src="assets/sfx/thud.wav" data-start="27.82" data-duration="1.2" data-volume="1"></audio>
+<audio id="fx10" src="assets/sfx/tick.wav" data-start="29.98" data-duration="1.2" data-volume="1"></audio>
+<audio id="fx11" src="assets/sfx/thud.wav" data-start="30.95" data-duration="1.2" data-volume="1"></audio>
+<audio id="fx12" src="assets/sfx/ding.wav" data-start="33.23" data-duration="1.2" data-volume="1"></audio>
+<audio id="fx13" src="assets/sfx/thud.wav" data-start="33.90" data-duration="1.2" data-volume="1"></audio>
+<audio id="fx14" src="assets/sfx/thud.wav" data-start="34.41" data-duration="1.2" data-volume="1"></audio>
+<div class="cap clip" data-start="0.3" data-duration="2.148" style="top:1490px;font-size:70px"><span id="cw0_0">Florida.</span><span id="cw0_1">Same</span><span id="cw0_2">street.</span></div>
+<div class="cap clip" data-start="2.448" data-duration="0.889" style="top:1490px;font-size:70px"><span id="cw1_0">Same</span><span id="cw1_1">four</span><span id="cw1_2">hundred</span></div>
+<div class="cap clip" data-start="3.337" data-duration="1.407" style="top:1490px;font-size:70px"><span id="cw2_0">thousand</span><span id="cw2_1">dollar</span><span id="cw2_2">house.</span></div>
+<div class="cap clip" data-start="4.744" data-duration="1.334" style="top:1490px;font-size:70px"><span id="cw3_0">Dan's</span><span id="cw3_1">property</span><span id="cw3_2">tax?</span></div>
+<div class="cap clip" data-start="6.078" data-duration="0.815" style="top:1490px;font-size:70px"><span id="cw4_0">About</span><span id="cw4_1">forty-four</span></div>
+<div class="cap clip" data-start="6.893" data-duration="1.111" style="top:1490px;font-size:70px"><span id="cw5_0">hundred</span><span id="cw5_1">dollars.</span></div>
+<div class="cap clip" data-start="8.004" data-duration="1.111" style="top:1490px;font-size:70px"><span id="cw6_0">His</span><span id="cw6_1">new</span><span id="cw6_2">neighbor's?</span></div>
+<div class="cap clip" data-start="9.115" data-duration="0.889" style="top:1490px;font-size:70px"><span id="cw7_0">About</span><span id="cw7_1">seventy-one</span></div>
+<div class="cap clip" data-start="10.004" data-duration="0.916" style="top:1490px;font-size:70px"><span id="cw8_0">hundred.</span></div>
+<div class="cap clip" data-start="11.448" data-duration="0.678" style="top:1490px;font-size:70px"><span id="cw9_0">Why?</span><span id="cw9_1">Dan</span><span id="cw9_2">lived</span></div>
+<div class="cap clip" data-start="12.126" data-duration="0.741" style="top:1490px;font-size:70px"><span id="cw10_0">in</span><span id="cw10_1">Florida</span><span id="cw10_2">on</span></div>
+<div class="cap clip" data-start="12.867" data-duration="1.37" style="top:1490px;font-size:70px"><span id="cw11_0">December</span><span id="cw11_1">thirty-first,</span></div>
+<div class="cap clip" data-start="14.237" data-duration="1.445" style="top:1490px;font-size:70px"><span id="cw12_0">twenty</span><span id="cw12_1">twenty-six.</span><span id="cw12_2">His</span></div>
+<div class="cap clip" data-start="15.682" data-duration="0.703" style="top:1490px;font-size:70px"><span id="cw13_0">neighbor</span><span id="cw13_1">moved</span><span id="cw13_2">in</span></div>
+<div class="cap clip" data-start="16.385" data-duration="0.63" style="top:1490px;font-size:70px"><span id="cw14_0">a</span><span id="cw14_1">few</span><span id="cw14_2">months</span></div>
+<div class="cap clip" data-start="17.015" data-duration="0.472" style="top:1490px;font-size:70px"><span id="cw15_0">later.</span></div>
+<div class="cap clip" data-start="17.759" data-duration="0.963" style="top:1490px;font-size:70px"><span id="cw16_0">Under</span><span id="cw16_1">Florida's</span><span id="cw16_2">new</span></div>
+<div class="cap clip" data-start="18.722" data-duration="1.037" style="top:1490px;font-size:70px"><span id="cw17_0">law,</span><span id="cw17_1">Dan</span><span id="cw17_2">gets</span></div>
+<div class="cap clip" data-start="19.759" data-duration="0.704" style="top:1490px;font-size:70px"><span id="cw18_0">a</span><span id="cw18_1">two</span><span id="cw18_2">hundred</span></div>
+<div class="cap clip" data-start="20.463" data-duration="0.555" style="top:1490px;font-size:70px"><span id="cw19_0">and</span><span id="cw19_1">fifty</span></div>
+<div class="cap clip" data-start="21.018" data-duration="1.037" style="top:1490px;font-size:70px"><span id="cw20_0">thousand</span><span id="cw20_1">dollar</span><span id="cw20_2">tax</span></div>
+<div class="cap clip" data-start="22.055" data-duration="0.667" style="top:1490px;font-size:70px"><span id="cw21_0">break</span><span id="cw21_1">in</span><span id="cw21_2">twenty</span></div>
+<div class="cap clip" data-start="22.722" data-duration="0.889" style="top:1490px;font-size:70px"><span id="cw22_0">twenty-eight.</span></div>
+<div class="cap clip" data-start="23.611" data-duration="1.444" style="top:1490px;font-size:70px"><span id="cw23_0">Newcomers</span><span id="cw23_1">get</span><span id="cw23_2">fifty.</span></div>
+<div class="cap clip" data-start="25.055" data-duration="0.482" style="top:1490px;font-size:70px"><span id="cw24_0">And</span><span id="cw24_1">they</span><span id="cw24_2">wait</span></div>
+<div class="cap clip" data-start="25.537" data-duration="0.963" style="top:1490px;font-size:70px"><span id="cw25_0">until</span><span id="cw25_1">year</span><span id="cw25_2">five</span></div>
+<div class="cap clip" data-start="26.5" data-duration="0.973" style="top:1490px;font-size:70px"><span id="cw26_0">for</span><span id="cw26_1">the</span><span id="cw26_2">rest.</span></div>
+<div class="cap clip" data-start="27.637" data-duration="0.962" style="top:1490px;font-size:70px"><span id="cw27_0">That's</span><span id="cw27_1">two</span><span id="cw27_2">hundred</span></div>
+<div class="cap clip" data-start="28.599" data-duration="0.667" style="top:1490px;font-size:70px"><span id="cw28_0">and</span><span id="cw28_1">twenty-three</span></div>
+<div class="cap clip" data-start="29.266" data-duration="1.185" style="top:1490px;font-size:70px"><span id="cw29_0">dollars</span><span id="cw29_1">a</span><span id="cw29_2">month.</span></div>
+<div class="cap clip" data-start="30.451" data-duration="0.593" style="top:1490px;font-size:70px"><span id="cw30_0">For</span><span id="cw30_1">the</span><span id="cw30_2">same</span></div>
+<div class="cap clip" data-start="31.044" data-duration="0.818" style="top:1490px;font-size:70px"><span id="cw31_0">house.</span></div>
+<div class="cap clip" data-start="32.14" data-duration="0.889" style="top:1490px;font-size:70px"><span id="cw32_0">So,</span><span id="cw32_1">is</span><span id="cw32_2">that</span></div>
+<div class="cap clip" data-start="33.029" data-duration="1.185" style="top:1490px;font-size:70px"><span id="cw33_0">fair?</span><span id="cw33_1">Yes</span><span id="cw33_2">or</span></div>
+<div class="cap clip" data-start="34.214" data-duration="0.769" style="top:1490px;font-size:70px"><span id="cw34_0">no?</span></div>
+<div class="ab l" style="top:118px;font-size:30px;letter-spacing:.06em">THE AMERICAN <span style="color:#FF8A96">PROPERTY</span> REPORT</div><div class="ab" style="top:1800px;font-size:25px;color:#C9D6EA;text-shadow:0 2px 8px #000;padding:0 60px;line-height:1.35">Example: $400,000 homestead in Tampa, 2028, at final 2026 tax rates, before fees. Amendment 3 (CS/HJR 1-F). Estimates, for education only. AI images and voice.</div>
+</div>
+<script>
+
+const tl = gsap.timeline({ paused: true });
+const $ = s => document.querySelector(s);
+const usd = v => '$' + Math.round(v).toLocaleString('en-US');
+function count(sel, from, to, t, dur, fmt){ fmt = fmt || usd; const el=$(sel); const o={v:from}; el.textContent=fmt(from);
+  tl.to(o,{v:to,duration:dur,ease:'power2.out',onUpdate:()=>{el.textContent=fmt(o.v)}},t); }
+function pop(sel, t, d){ tl.fromTo(sel,{opacity:0,y:40,scale:.96},{opacity:1,y:0,scale:1,duration:d||.5,ease:'back.out(1.6)'},t); }
+function fade(sel, t, d){ tl.fromTo(sel,{opacity:0},{opacity:1,duration:d||.4,ease:'power1.out'},t); }
+function grow(sel, t, w, d){ tl.fromTo(sel,{width:0},{width:w,duration:d||.8,ease:'power3.out'},t); }
+
+tl.fromTo('#grid',{x:0,y:0},{x:-80,y:-80,duration:35.81,ease:'none'},0);
+tl.fromTo('#st0a',{scale:1.0},{scale:1.08,duration:11.45,ease:'none'},0.00);
+tl.fromTo('#st0b',{scale:1.08},{scale:1.0,duration:11.45,ease:'none'},0.00);
+tl.to('#x2',{scale:1.16,duration:.16,ease:'power2.out'},6.45);tl.to('#x2',{scale:1,duration:.3,ease:'power2.in'},6.65);
+tl.to('#x4',{scale:1.16,duration:.16,ease:'power2.out'},9.48);tl.to('#x4',{scale:1,duration:.3,ease:'power2.in'},9.68);
+tl.fromTo('#b5q',{scale:1.0},{scale:1.1,duration:6.55,ease:'none'},11.45);
+tl.fromTo('#b5',{opacity:0},{opacity:1,duration:.22},11.45);
+tl.fromTo('#x6',{opacity:0,scale:1.6},{opacity:1,scale:1,duration:.25,ease:'power4.in'},11.45);
+tl.fromTo('#calb',{opacity:0,scale:1.5,rotate:-8},{opacity:1,scale:1,rotate:-3,duration:.28,ease:'power4.in'},12.87);
+tl.fromTo('#x7',{opacity:0,scale:0.9},{opacity:1,scale:1,duration:.25,ease:'power2.out'},11.61);
+tl.fromTo('#x8',{opacity:0,scale:0.9},{opacity:1,scale:1,duration:.25,ease:'power2.out'},15.98);
+tl.fromTo('#b9p',{scale:1.0},{scale:1.1,duration:10.18,ease:'none'},17.69);
+tl.fromTo('#b9',{opacity:0},{opacity:1,duration:.22},17.69);
+tl.fromTo('#x10',{opacity:0,scale:0.9},{opacity:1,scale:1,duration:.25,ease:'power2.out'},17.74);
+grow('#sl0w',19.91,575,.8);tl.fromTo('#sl0t',{opacity:0,scale:1.4,transformOrigin:'0 50%'},{opacity:1,scale:1,duration:.25,ease:'power4.in'},19.91);
+grow('#sl1w',24.35,115,.8);tl.fromTo('#sl1t',{opacity:0,scale:1.4,transformOrigin:'0 50%'},{opacity:1,scale:1,duration:.25,ease:'power4.in'},24.35);
+tl.fromTo('#x11',{opacity:0,scale:1.6},{opacity:1,scale:1,duration:.25,ease:'power4.in'},25.39);
+tl.fromTo('#b12q',{scale:1.1},{scale:1.0,duration:4.69,ease:'none'},27.57);
+tl.fromTo('#b12',{opacity:0},{opacity:1,duration:.22},27.57);
+tl.fromTo('#x13',{opacity:0,scale:1.6},{opacity:1,scale:1,duration:.25,ease:'power4.in'},27.62);
+tl.fromTo('#x14',{opacity:0,scale:0.9},{opacity:1,scale:1,duration:.25,ease:'power2.out'},29.79);
+tl.fromTo('#x15',{opacity:0,scale:1.6},{opacity:1,scale:1,duration:.25,ease:'power4.in'},30.75);
+tl.fromTo('#st19a',{scale:1.0},{scale:1.08,duration:3.85,ease:'none'},31.96);
+tl.fromTo('#st19b',{scale:1.08},{scale:1.0,duration:3.85,ease:'none'},31.96);
+tl.fromTo('#x16',{opacity:0,scale:0.9},{opacity:1,scale:1,duration:.25,ease:'power2.out'},33.03);
+tl.fromTo('#x17',{opacity:0,scale:1.6},{opacity:1,scale:1,duration:.25,ease:'power4.in'},33.70);
+tl.fromTo('#x18',{opacity:0,scale:1.6},{opacity:1,scale:1,duration:.25,ease:'power4.in'},34.21);
+tl.set('#cw0_0',{color:'#FFC857'},0.3);
+tl.set('#cw0_0',{color:'#FFFFFF'},0.893);
+tl.set('#cw0_1',{color:'#FFC857'},1.337);
+tl.set('#cw0_1',{color:'#FFFFFF'},1.559);
+tl.set('#cw0_2',{color:'#FFC857'},1.633);
+tl.set('#cw0_2',{color:'#FFFFFF'},2.226);
+tl.set('#cw1_0',{color:'#FFC857'},2.448);
+tl.set('#cw1_0',{color:'#FFFFFF'},2.67);
+tl.set('#cw1_1',{color:'#FFC857'},2.819);
+tl.set('#cw1_1',{color:'#FFFFFF'},2.967);
+tl.set('#cw1_2',{color:'#FFC857'},3.041);
+tl.set('#cw1_2',{color:'#FFFFFF'},3.189);
+tl.set('#cw2_0',{color:'#FFC857'},3.337);
+tl.set('#cw2_0',{color:'#FFFFFF'},3.559);
+tl.set('#cw2_1',{color:'#FFC857'},3.633);
+tl.set('#cw2_1',{color:'#FFFFFF'},3.856);
+tl.set('#cw2_2',{color:'#FFC857'},3.93);
+tl.set('#cw2_2',{color:'#FFFFFF'},4.522);
+tl.set('#cw3_0',{color:'#FFC857'},4.744);
+tl.set('#cw3_0',{color:'#FFFFFF'},4.967);
+tl.set('#cw3_1',{color:'#FFC857'},5.041);
+tl.set('#cw3_1',{color:'#FFFFFF'},5.337);
+tl.set('#cw3_2',{color:'#FFC857'},5.411);
+tl.set('#cw3_2',{color:'#FFFFFF'},5.93);
+tl.set('#cw4_0',{color:'#FFC857'},6.078);
+tl.set('#cw4_0',{color:'#FFFFFF'},6.3);
+tl.set('#cw4_1',{color:'#FFC857'},6.448);
+tl.set('#cw4_1',{color:'#FFFFFF'},6.819);
+tl.set('#cw5_0',{color:'#FFC857'},6.893);
+tl.set('#cw5_0',{color:'#FFFFFF'},7.041);
+tl.set('#cw5_1',{color:'#FFC857'},7.189);
+tl.set('#cw5_1',{color:'#FFFFFF'},7.819);
+tl.set('#cw6_0',{color:'#FFC857'},8.004);
+tl.set('#cw6_0',{color:'#FFFFFF'},8.152);
+tl.set('#cw6_1',{color:'#FFC857'},8.226);
+tl.set('#cw6_1',{color:'#FFFFFF'},8.3);
+tl.set('#cw6_2',{color:'#FFC857'},8.374);
+tl.set('#cw6_2',{color:'#FFFFFF'},8.967);
+tl.set('#cw7_0',{color:'#FFC857'},9.115);
+tl.set('#cw7_0',{color:'#FFFFFF'},9.337);
+tl.set('#cw7_1',{color:'#FFC857'},9.485);
+tl.set('#cw7_1',{color:'#FFFFFF'},9.93);
+tl.set('#cw8_0',{color:'#FFC857'},10.004);
+tl.set('#cw8_0',{color:'#FFFFFF'},10.67);
+tl.set('#cw9_0',{color:'#FFC857'},11.448);
+tl.set('#cw9_0',{color:'#FFFFFF'},11.311);
+tl.set('#cw9_1',{color:'#FFC857'},11.608);
+tl.set('#cw9_1',{color:'#FFFFFF'},11.83);
+tl.set('#cw9_2',{color:'#FFC857'},11.904);
+tl.set('#cw9_2',{color:'#FFFFFF'},12.052);
+tl.set('#cw10_0',{color:'#FFC857'},12.126);
+tl.set('#cw10_0',{color:'#FFFFFF'},12.2);
+tl.set('#cw10_1',{color:'#FFC857'},12.274);
+tl.set('#cw10_1',{color:'#FFFFFF'},12.645);
+tl.set('#cw10_2',{color:'#FFC857'},12.719);
+tl.set('#cw10_2',{color:'#FFFFFF'},12.793);
+tl.set('#cw11_0',{color:'#FFC857'},12.867);
+tl.set('#cw11_0',{color:'#FFFFFF'},13.237);
+tl.set('#cw11_1',{color:'#FFC857'},13.311);
+tl.set('#cw11_1',{color:'#FFFFFF'},14.126);
+tl.set('#cw12_0',{color:'#FFC857'},14.237);
+tl.set('#cw12_0',{color:'#FFFFFF'},14.348);
+tl.set('#cw12_1',{color:'#FFC857'},14.422);
+tl.set('#cw12_1',{color:'#FFFFFF'},15.459);
+tl.set('#cw12_2',{color:'#FFC857'},15.533);
+tl.set('#cw12_2',{color:'#FFFFFF'},15.608);
+tl.set('#cw13_0',{color:'#FFC857'},15.682);
+tl.set('#cw13_0',{color:'#FFFFFF'},15.904);
+tl.set('#cw13_1',{color:'#FFC857'},15.978);
+tl.set('#cw13_1',{color:'#FFFFFF'},16.2);
+tl.set('#cw13_2',{color:'#FFC857'},16.274);
+tl.set('#cw13_2',{color:'#FFFFFF'},16.348);
+tl.set('#cw14_0',{color:'#FFC857'},16.385);
+tl.set('#cw14_0',{color:'#FFFFFF'},16.422);
+tl.set('#cw14_1',{color:'#FFC857'},16.496);
+tl.set('#cw14_1',{color:'#FFFFFF'},16.571);
+tl.set('#cw14_2',{color:'#FFC857'},16.645);
+tl.set('#cw14_2',{color:'#FFFFFF'},16.867);
+tl.set('#cw15_0',{color:'#FFC857'},17.015);
+tl.set('#cw15_0',{color:'#FFFFFF'},17.237);
+tl.set('#cw16_0',{color:'#FFC857'},17.759);
+tl.set('#cw16_0',{color:'#FFFFFF'},17.981);
+tl.set('#cw16_1',{color:'#FFC857'},18.055);
+tl.set('#cw16_1',{color:'#FFFFFF'},18.426);
+tl.set('#cw16_2',{color:'#FFC857'},18.5);
+tl.set('#cw16_2',{color:'#FFFFFF'},18.648);
+tl.set('#cw17_0',{color:'#FFC857'},18.722);
+tl.set('#cw17_0',{color:'#FFFFFF'},19.166);
+tl.set('#cw17_1',{color:'#FFC857'},19.24);
+tl.set('#cw17_1',{color:'#FFFFFF'},19.463);
+tl.set('#cw17_2',{color:'#FFC857'},19.537);
+tl.set('#cw17_2',{color:'#FFFFFF'},19.685);
+tl.set('#cw18_0',{color:'#FFC857'},19.759);
+tl.set('#cw18_0',{color:'#FFFFFF'},19.833);
+tl.set('#cw18_1',{color:'#FFC857'},19.907);
+tl.set('#cw18_1',{color:'#FFFFFF'},19.981);
+tl.set('#cw18_2',{color:'#FFC857'},20.129);
+tl.set('#cw18_2',{color:'#FFFFFF'},20.352);
+tl.set('#cw19_0',{color:'#FFC857'},20.463);
+tl.set('#cw19_0',{color:'#FFFFFF'},20.574);
+tl.set('#cw19_1',{color:'#FFC857'},20.611);
+tl.set('#cw19_1',{color:'#FFFFFF'},20.796);
+tl.set('#cw20_0',{color:'#FFC857'},21.018);
+tl.set('#cw20_0',{color:'#FFFFFF'},21.315);
+tl.set('#cw20_1',{color:'#FFC857'},21.389);
+tl.set('#cw20_1',{color:'#FFFFFF'},21.537);
+tl.set('#cw20_2',{color:'#FFC857'},21.685);
+tl.set('#cw20_2',{color:'#FFFFFF'},21.907);
+tl.set('#cw21_0',{color:'#FFC857'},22.055);
+tl.set('#cw21_0',{color:'#FFFFFF'},22.203);
+tl.set('#cw21_1',{color:'#FFC857'},22.277);
+tl.set('#cw21_1',{color:'#FFFFFF'},22.352);
+tl.set('#cw21_2',{color:'#FFC857'},22.426);
+tl.set('#cw21_2',{color:'#FFFFFF'},22.574);
+tl.set('#cw22_0',{color:'#FFC857'},22.722);
+tl.set('#cw22_0',{color:'#FFFFFF'},23.537);
+tl.set('#cw23_0',{color:'#FFC857'},23.611);
+tl.set('#cw23_0',{color:'#FFFFFF'},24.055);
+tl.set('#cw23_1',{color:'#FFC857'},24.129);
+tl.set('#cw23_1',{color:'#FFFFFF'},24.277);
+tl.set('#cw23_2',{color:'#FFC857'},24.352);
+tl.set('#cw23_2',{color:'#FFFFFF'},25.018);
+tl.set('#cw24_0',{color:'#FFC857'},25.055);
+tl.set('#cw24_0',{color:'#FFFFFF'},25.092);
+tl.set('#cw24_1',{color:'#FFC857'},25.166);
+tl.set('#cw24_1',{color:'#FFFFFF'},25.315);
+tl.set('#cw24_2',{color:'#FFC857'},25.389);
+tl.set('#cw24_2',{color:'#FFFFFF'},25.463);
+tl.set('#cw25_0',{color:'#FFC857'},25.537);
+tl.set('#cw25_0',{color:'#FFFFFF'},25.759);
+tl.set('#cw25_1',{color:'#FFC857'},25.833);
+tl.set('#cw25_1',{color:'#FFFFFF'},25.981);
+tl.set('#cw25_2',{color:'#FFC857'},26.129);
+tl.set('#cw25_2',{color:'#FFFFFF'},26.426);
+tl.set('#cw26_0',{color:'#FFC857'},26.5);
+tl.set('#cw26_0',{color:'#FFFFFF'},26.574);
+tl.set('#cw26_1',{color:'#FFC857'},26.611);
+tl.set('#cw26_1',{color:'#FFFFFF'},26.648);
+tl.set('#cw26_2',{color:'#FFC857'},26.722);
+tl.set('#cw26_2',{color:'#FFFFFF'},27.223);
+tl.set('#cw27_0',{color:'#FFC857'},27.637);
+tl.set('#cw27_0',{color:'#FFFFFF'},27.933);
+tl.set('#cw27_1',{color:'#FFC857'},28.007);
+tl.set('#cw27_1',{color:'#FFFFFF'},28.155);
+tl.set('#cw27_2',{color:'#FFC857'},28.229);
+tl.set('#cw27_2',{color:'#FFFFFF'},28.525);
+tl.set('#cw28_0',{color:'#FFC857'},28.599);
+tl.set('#cw28_0',{color:'#FFFFFF'},28.674);
+tl.set('#cw28_1',{color:'#FFC857'},28.748);
+tl.set('#cw28_1',{color:'#FFFFFF'},29.192);
+tl.set('#cw29_0',{color:'#FFC857'},29.266);
+tl.set('#cw29_0',{color:'#FFFFFF'},29.562);
+tl.set('#cw29_1',{color:'#FFC857'},29.637);
+tl.set('#cw29_1',{color:'#FFFFFF'},29.711);
+tl.set('#cw29_2',{color:'#FFC857'},29.785);
+tl.set('#cw29_2',{color:'#FFFFFF'},30.377);
+tl.set('#cw30_0',{color:'#FFC857'},30.451);
+tl.set('#cw30_0',{color:'#FFFFFF'},30.525);
+tl.set('#cw30_1',{color:'#FFC857'},30.562);
+tl.set('#cw30_1',{color:'#FFFFFF'},30.599);
+tl.set('#cw30_2',{color:'#FFC857'},30.748);
+tl.set('#cw30_2',{color:'#FFFFFF'},30.97);
+tl.set('#cw31_0',{color:'#FFC857'},31.044);
+tl.set('#cw31_0',{color:'#FFFFFF'},31.612);
+tl.set('#cw32_0',{color:'#FFC857'},32.14);
+tl.set('#cw32_0',{color:'#FFFFFF'},32.511);
+tl.set('#cw32_1',{color:'#FFC857'},32.659);
+tl.set('#cw32_1',{color:'#FFFFFF'},32.733);
+tl.set('#cw32_2',{color:'#FFC857'},32.807);
+tl.set('#cw32_2',{color:'#FFFFFF'},32.881);
+tl.set('#cw33_0',{color:'#FFC857'},33.029);
+tl.set('#cw33_0',{color:'#FFFFFF'},33.622);
+tl.set('#cw33_1',{color:'#FFC857'},33.696);
+tl.set('#cw33_1',{color:'#FFFFFF'},33.992);
+tl.set('#cw33_2',{color:'#FFC857'},34.066);
+tl.set('#cw33_2',{color:'#FFFFFF'},34.14);
+tl.set('#cw34_0',{color:'#FFC857'},34.214);
+tl.set('#cw34_0',{color:'#FFFFFF'},34.733);
+window.__timelines = window.__timelines || {};
+window.__timelines["main"] = tl;
+tl.seek(0);
+</script>
+</body>
+</html>

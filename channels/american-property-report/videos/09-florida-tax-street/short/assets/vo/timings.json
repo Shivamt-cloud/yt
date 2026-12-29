@@ -1,0 +1,482 @@
+[
+ {
+  "id": "s1",
+  "file": "s1.mp3",
+  "duration": 10.798,
+  "words": [
+   {
+    "w": "Florida.",
+    "start": 0,
+    "end": 0.593
+   },
+   {
+    "w": "Same",
+    "start": 1.037,
+    "end": 1.259
+   },
+   {
+    "w": "street.",
+    "start": 1.333,
+    "end": 1.926
+   },
+   {
+    "w": "Same",
+    "start": 2.148,
+    "end": 2.37
+   },
+   {
+    "w": "four",
+    "start": 2.519,
+    "end": 2.667
+   },
+   {
+    "w": "hundred",
+    "start": 2.741,
+    "end": 2.889
+   },
+   {
+    "w": "thousand",
+    "start": 3.037,
+    "end": 3.259
+   },
+   {
+    "w": "dollar",
+    "start": 3.333,
+    "end": 3.556
+   },
+   {
+    "w": "house.",
+    "start": 3.63,
+    "end": 4.222
+   },
+   {
+    "w": "Dan's",
+    "start": 4.444,
+    "end": 4.667
+   },
+   {
+    "w": "property",
+    "start": 4.741,
+    "end": 5.037
+   },
+   {
+    "w": "tax?",
+    "start": 5.111,
+    "end": 5.63
+   },
+   {
+    "w": "About",
+    "start": 5.778,
+    "end": 6.0
+   },
+   {
+    "w": "forty-four",
+    "start": 6.148,
+    "end": 6.519
+   },
+   {
+    "w": "hundred",
+    "start": 6.593,
+    "end": 6.741
+   },
+   {
+    "w": "dollars.",
+    "start": 6.889,
+    "end": 7.519
+   },
+   {
+    "w": "His",
+    "start": 7.704,
+    "end": 7.852
+   },
+   {
+    "w": "new",
+    "start": 7.926,
+    "end": 8.0
+   },
+   {
+    "w": "neighbor's?",
+    "start": 8.074,
+    "end": 8.667
+   },
+   {
+    "w": "About",
+    "start": 8.815,
+    "end": 9.037
+   },
+   {
+    "w": "seventy-one",
+    "start": 9.185,
+    "end": 9.63
+   },
+   {
+    "w": "hundred.",
+    "start": 9.704,
+    "end": 10.37
+   }
+  ]
+ },
+ {
+  "id": "s2",
+  "file": "s2.mp3",
+  "duration": 5.895,
+  "words": [
+   {
+    "w": "Why?",
+    "start": 0,
+    "end": -0.137
+   },
+   {
+    "w": "Dan",
+    "start": 0.16,
+    "end": 0.382
+   },
+   {
+    "w": "lived",
+    "start": 0.456,
+    "end": 0.604
+   },
+   {
+    "w": "in",
+    "start": 0.678,
+    "end": 0.752
+   },
+   {
+    "w": "Florida",
+    "start": 0.826,
+    "end": 1.197
+   },
+   {
+    "w": "on",
+    "start": 1.271,
+    "end": 1.345
+   },
+   {
+    "w": "December",
+    "start": 1.419,
+    "end": 1.789
+   },
+   {
+    "w": "thirty-first,",
+    "start": 1.863,
+    "end": 2.678
+   },
+   {
+    "w": "twenty",
+    "start": 2.789,
+    "end": 2.9
+   },
+   {
+    "w": "twenty-six.",
+    "start": 2.974,
+    "end": 4.011
+   },
+   {
+    "w": "His",
+    "start": 4.085,
+    "end": 4.16
+   },
+   {
+    "w": "neighbor",
+    "start": 4.234,
+    "end": 4.456
+   },
+   {
+    "w": "moved",
+    "start": 4.53,
+    "end": 4.752
+   },
+   {
+    "w": "in",
+    "start": 4.826,
+    "end": 4.9
+   },
+   {
+    "w": "a",
+    "start": 4.937,
+    "end": 4.974
+   },
+   {
+    "w": "few",
+    "start": 5.048,
+    "end": 5.123
+   },
+   {
+    "w": "months",
+    "start": 5.197,
+    "end": 5.419
+   },
+   {
+    "w": "later.",
+    "start": 5.567,
+    "end": 5.789
+   }
+  ]
+ },
+ {
+  "id": "s3",
+  "file": "s3.mp3",
+  "duration": 9.53,
+  "words": [
+   {
+    "w": "Under",
+    "start": 0.066,
+    "end": 0.288
+   },
+   {
+    "w": "Florida's",
+    "start": 0.362,
+    "end": 0.733
+   },
+   {
+    "w": "new",
+    "start": 0.807,
+    "end": 0.955
+   },
+   {
+    "w": "law,",
+    "start": 1.029,
+    "end": 1.473
+   },
+   {
+    "w": "Dan",
+    "start": 1.547,
+    "end": 1.77
+   },
+   {
+    "w": "gets",
+    "start": 1.844,
+    "end": 1.992
+   },
+   {
+    "w": "a",
+    "start": 2.066,
+    "end": 2.14
+   },
+   {
+    "w": "two",
+    "start": 2.214,
+    "end": 2.288
+   },
+   {
+    "w": "hundred",
+    "start": 2.436,
+    "end": 2.659
+   },
+   {
+    "w": "and",
+    "start": 2.77,
+    "end": 2.881
+   },
+   {
+    "w": "fifty",
+    "start": 2.918,
+    "end": 3.103
+   },
+   {
+    "w": "thousand",
+    "start": 3.325,
+    "end": 3.622
+   },
+   {
+    "w": "dollar",
+    "start": 3.696,
+    "end": 3.844
+   },
+   {
+    "w": "tax",
+    "start": 3.992,
+    "end": 4.214
+   },
+   {
+    "w": "break",
+    "start": 4.362,
+    "end": 4.51
+   },
+   {
+    "w": "in",
+    "start": 4.584,
+    "end": 4.659
+   },
+   {
+    "w": "twenty",
+    "start": 4.733,
+    "end": 4.881
+   },
+   {
+    "w": "twenty-eight.",
+    "start": 5.029,
+    "end": 5.844
+   },
+   {
+    "w": "Newcomers",
+    "start": 5.918,
+    "end": 6.362
+   },
+   {
+    "w": "get",
+    "start": 6.436,
+    "end": 6.584
+   },
+   {
+    "w": "fifty.",
+    "start": 6.659,
+    "end": 7.325
+   },
+   {
+    "w": "And",
+    "start": 7.362,
+    "end": 7.399
+   },
+   {
+    "w": "they",
+    "start": 7.473,
+    "end": 7.622
+   },
+   {
+    "w": "wait",
+    "start": 7.696,
+    "end": 7.77
+   },
+   {
+    "w": "until",
+    "start": 7.844,
+    "end": 8.066
+   },
+   {
+    "w": "year",
+    "start": 8.14,
+    "end": 8.288
+   },
+   {
+    "w": "five",
+    "start": 8.436,
+    "end": 8.733
+   },
+   {
+    "w": "for",
+    "start": 8.807,
+    "end": 8.881
+   },
+   {
+    "w": "the",
+    "start": 8.918,
+    "end": 8.955
+   },
+   {
+    "w": "rest.",
+    "start": 9.029,
+    "end": 9.53
+   }
+  ]
+ },
+ {
+  "id": "s4",
+  "file": "s4.mp3",
+  "duration": 4.039,
+  "words": [
+   {
+    "w": "That's",
+    "start": 0.064,
+    "end": 0.36
+   },
+   {
+    "w": "two",
+    "start": 0.434,
+    "end": 0.582
+   },
+   {
+    "w": "hundred",
+    "start": 0.656,
+    "end": 0.952
+   },
+   {
+    "w": "and",
+    "start": 1.026,
+    "end": 1.101
+   },
+   {
+    "w": "twenty-three",
+    "start": 1.175,
+    "end": 1.619
+   },
+   {
+    "w": "dollars",
+    "start": 1.693,
+    "end": 1.989
+   },
+   {
+    "w": "a",
+    "start": 2.064,
+    "end": 2.138
+   },
+   {
+    "w": "month.",
+    "start": 2.212,
+    "end": 2.804
+   },
+   {
+    "w": "For",
+    "start": 2.878,
+    "end": 2.952
+   },
+   {
+    "w": "the",
+    "start": 2.989,
+    "end": 3.026
+   },
+   {
+    "w": "same",
+    "start": 3.175,
+    "end": 3.397
+   },
+   {
+    "w": "house.",
+    "start": 3.471,
+    "end": 4.039
+   }
+  ]
+ },
+ {
+  "id": "s5",
+  "file": "s5.mp3",
+  "duration": 3.002,
+  "words": [
+   {
+    "w": "So,",
+    "start": 0.178,
+    "end": 0.549
+   },
+   {
+    "w": "is",
+    "start": 0.697,
+    "end": 0.771
+   },
+   {
+    "w": "that",
+    "start": 0.845,
+    "end": 0.919
+   },
+   {
+    "w": "fair?",
+    "start": 1.067,
+    "end": 1.66
+   },
+   {
+    "w": "Yes",
+    "start": 1.734,
+    "end": 2.03
+   },
+   {
+    "w": "or",
+    "start": 2.104,
+    "end": 2.178
+   },
+   {
+    "w": "no?",
+    "start": 2.252,
+    "end": 2.771
+   }
+  ]
+ }
+]
