@@ -1,6 +1,6 @@
 # Jan 5 Short: Austin, you waited a year
 
-**Status (Dec 29, 2026):** script written. Waiting for Freddie Mac's new rate (expected Thu Dec 31, 12 PM ET = 10:30 PM IST).
+**Status (Dec 29, 2026):** script written and approved by the owner. Waiting for Freddie Mac's new rate (expected Thu Dec 31, 12 PM ET = 10:30 PM IST).
 **Slot:** Tue Jan 5, 10:00 AM ET = 8:30 PM IST
 
 **Next:** `python3 mathcheck.py <new rate> --fill` → voice → build → owner's yes → schedule.
