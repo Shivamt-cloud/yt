@@ -1,6 +1,6 @@
 # Upload kit: Florida property tax, four houses (video 09)
 
-**Status (Dec 29, 2026):** Short `z22dSv1_4Ss` scheduled. Long video: approved for Jan 3, waiting for its file to be uploaded. After the long is public, link the Short to it.
+**Status (Dec 29, 2026):** Short `z22dSv1_4Ss` scheduled. Long `2QymdP1CWr4` scheduled, checks clean, end screen to the condo video. After the long is public, link the Short to it.
 **Voice:** the channel owner's own voice (their ElevenLabs clone, eleven_v4, speed 1.0). Audio of it is never committed: this repo is public.
 
 ## Long video: `florida-tax-LONG.mp4`
