@@ -47,18 +47,20 @@ Every number below still has to be researched before the script is written. If t
 | Tue Dec 29 | LONG + Short · scene | 8 cities ranked (HD) + "Same payment, $73,000 apart" cut | ✅ both scheduled (Short GRbJ_Gaqnck, 10 AM ET, `08-vegas-vs-chicago`) |
 | Wed Dec 30 | Short · duel | Oklahoma City vs Las Vegas (7 PM ET) | ✅ scheduled |
 | Thu Dec 31 | Short · scene | Miami condo fees: $1,265 or $550, which is scarier? (10 AM ET; deadline day for Florida's reserve studies) | ✅ scheduled (`07-florida-condo`) |
-| Fri Jan 1 | LONG + Short · duel | Why a Cheap Florida Condo Can Cost More Than a House (5 PM ET = Sat 3:30 AM IST) + Las Vegas vs Austin (7 PM ET) | ✅ long scheduled (`07-florida-condo`) · ✅ Short scheduled |
+| Fri Jan 1 | LONG + Short · duel | Why a Cheap Florida Condo Can Cost More Than a House (5 PM ET = Sat 3:30 AM IST) | ✅ long scheduled (`07-florida-condo`); Short moved to Jan 6 |
 | Sat Jan 2 | Short · scene | Florida condo: a $134,000 bill for each owner (10 AM ET) | ✅ scheduled (`07-florida-condo`) |
 | Sun Jan 3 | LONG + Short · duel | Florida Just Cut Property Tax: four identical houses, four bills (5 PM ET = Mon 3:30 AM IST) + same $400K house, $4,385 or $7,066 (10 AM ET) | ✅ both scheduled: long `2QymdP1CWr4`, Short `z22dSv1_4Ss` (`09-florida-tax-street`) |
 | Mon Jan 4 | Short · duel | Dallas suburbs: same $400K house, $4,921 tax in Plano or $7,631 in DeSoto (10 AM ET) | ✅ scheduled: Short `l0ruU-_mbmM` (`10-dallas-two-suburbs`) |
-| Tue Jan 5 | Short · news (long slot free) | Austin: you waited a year, the price fell $45,000, the payment stayed the same (10 AM ET) | 📝 script approved, needs the Dec 31 rate (`11-austin-waited-a-year`) |
-| Wed Jan 6 | Short · duel | Miami vs Tampa: home insurance | 🛠 |
+| Tue Jan 5 | Short · news (long slot free) | Austin: you waited a year, the price fell $45,000, the payment stayed the same (10 AM ET) | 📝 script approved, rate added (7.25%), video to make (`11-austin-waited-a-year`) |
+| Wed Jan 6 | Short · duel | Las Vegas vs Austin (10 AM ET; moved from Jan 1) | ✅ scheduled: `xYPwA80xVQM` |
 | Thu Jan 7 | Short · news | This week's mortgage rate, one city | 🛠 |
 | Fri Jan 8 | LONG + Short · scene | Why Florida home insurance changes who can buy + one scene | 🛠 |
 | Sat Jan 9 | Short · funny | You paid it off. The bills did not get the memo | 🛠 |
 | Sun Jan 10 | 📊 Review | Compare the four Short types and the longer videos; keep what worked | 📊 |
 
-Moved to later: Boomer vs first-time buyer Short, and the long "Should You Wait for Mortgage Rates to Drop?".
+**From Jan 1: only ONE Short per day, IST date (owner's rule).** Short openings: bright daylight picture, one clear idea, two prices.
+
+Moved to later: Miami vs Tampa home insurance, Boomer vs first-time buyer Short, and the long "Should You Wait for Mortgage Rates to Drop?".
 
 **Decide on Jan 10 by:** share who stayed (not swiped), average view duration, and U.S. viewers. Post count is not the goal.
 
