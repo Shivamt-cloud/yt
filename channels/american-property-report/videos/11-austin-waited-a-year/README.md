@@ -1,6 +1,6 @@
 # Jan 5 Short: Austin, you waited a year
 
-**Status (Dec 29, 2026):** video made (30 s), not uploaded, see `exports/UPLOAD-KIT.md`. Rate used: 7.25% (Freddie Mac, Dec 31, 2026).
+**Status (Dec 29, 2026):** video made (30 s), scheduled (`-t34tuCl-ck`), see `exports/UPLOAD-KIT.md`. Rate used: 7.25% (Freddie Mac, Dec 31, 2026).
 **Slot:** Tue Jan 5, 10:00 AM ET = 8:30 PM IST
 
 **Next:** voice → build → owner's yes → schedule.

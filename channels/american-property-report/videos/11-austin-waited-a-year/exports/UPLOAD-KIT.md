@@ -1,6 +1,6 @@
 # Upload kit: Austin, you waited a year (video 11)
 
-**Status (Jan 1, 2027):** made, not uploaded. Needs the owner's yes.
+**Status (Jan 1, 2027):** Short `-t34tuCl-ck` scheduled for Jan 5, linked to the Texas long.
 **Voice:** the channel owner's own voice (their ElevenLabs clone). Audio of it is never committed: this repo is public.
 
 ## Short: `austin-waited-SHORT.mp4` (30 s)
