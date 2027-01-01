@@ -20,7 +20,7 @@ Sources: Zillow Home Value Index (Nov 2026), Freddie Mac (7.15%, Dec 17, 2026), 
 las vegas real estate, chicago real estate, las vegas vs chicago, property tax, home insurance cost, house payment, housing market 2027, american property report
 ```
 ## After it is live
-Related video: the 8-city long (WtQ7v1A0Gxs), once that is public (Wed Dec 30, 12:30 AM IST).
+Related video: the 8-city long (WtQ7v1A0Gxs). Linked Jan 1, 2027.
 Pinned comment: `Las Vegas or Chicago: which one would you pick, and why?`
 
 Numbers are checked by `../mathcheck.py`. Pictures: `../../thumbs-v2/cities`.
