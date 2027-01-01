@@ -1,0 +1,412 @@
+[
+ {
+  "id": "s1",
+  "file": "s1.mp3",
+  "duration": 8.636,
+  "words": [
+   {
+    "w": "Austin,",
+    "start": 0.088,
+    "end": 0.55
+   },
+   {
+    "w": "Texas.",
+    "start": 0.627,
+    "end": 1.358
+   },
+   {
+    "w": "You",
+    "start": 1.55,
+    "end": 1.627
+   },
+   {
+    "w": "waited",
+    "start": 1.704,
+    "end": 2.012
+   },
+   {
+    "w": "a",
+    "start": 2.088,
+    "end": 2.204
+   },
+   {
+    "w": "year",
+    "start": 2.319,
+    "end": 2.55
+   },
+   {
+    "w": "to",
+    "start": 2.627,
+    "end": 2.704
+   },
+   {
+    "w": "buy.",
+    "start": 2.858,
+    "end": 3.204
+   },
+   {
+    "w": "The",
+    "start": 3.396,
+    "end": 3.473
+   },
+   {
+    "w": "typical",
+    "start": 3.55,
+    "end": 3.781
+   },
+   {
+    "w": "home",
+    "start": 3.858,
+    "end": 4.088
+   },
+   {
+    "w": "got",
+    "start": 4.204,
+    "end": 4.319
+   },
+   {
+    "w": "forty-five",
+    "start": 4.396,
+    "end": 4.858
+   },
+   {
+    "w": "thousand",
+    "start": 4.935,
+    "end": 5.165
+   },
+   {
+    "w": "dollars",
+    "start": 5.242,
+    "end": 5.55
+   },
+   {
+    "w": "cheaper.",
+    "start": 5.627,
+    "end": 6.127
+   },
+   {
+    "w": "Your",
+    "start": 6.319,
+    "end": 6.473
+   },
+   {
+    "w": "payment?",
+    "start": 6.55,
+    "end": 7.127
+   },
+   {
+    "w": "Almost",
+    "start": 7.165,
+    "end": 7.473
+   },
+   {
+    "w": "exactly",
+    "start": 7.704,
+    "end": 8.088
+   },
+   {
+    "w": "the",
+    "start": 8.165,
+    "end": 8.242
+   },
+   {
+    "w": "same.",
+    "start": 8.588,
+    "end": 8.636
+   }
+  ]
+ },
+ {
+  "id": "s2",
+  "file": "s2.mp3",
+  "duration": 5.427,
+  "words": [
+   {
+    "w": "Why?",
+    "start": 0.152,
+    "end": 0.794
+   },
+   {
+    "w": "The",
+    "start": 0.819,
+    "end": 0.845
+   },
+   {
+    "w": "average",
+    "start": 0.922,
+    "end": 1.152
+   },
+   {
+    "w": "mortgage",
+    "start": 1.229,
+    "end": 1.537
+   },
+   {
+    "w": "rate",
+    "start": 1.614,
+    "end": 1.768
+   },
+   {
+    "w": "went",
+    "start": 1.845,
+    "end": 1.922
+   },
+   {
+    "w": "from",
+    "start": 1.999,
+    "end": 2.229
+   },
+   {
+    "w": "six",
+    "start": 2.345,
+    "end": 2.46
+   },
+   {
+    "w": "point",
+    "start": 2.576,
+    "end": 2.691
+   },
+   {
+    "w": "one",
+    "start": 2.768,
+    "end": 2.922
+   },
+   {
+    "w": "five",
+    "start": 2.999,
+    "end": 3.076
+   },
+   {
+    "w": "percent,",
+    "start": 3.152,
+    "end": 3.691
+   },
+   {
+    "w": "to",
+    "start": 3.768,
+    "end": 3.845
+   },
+   {
+    "w": "seven",
+    "start": 3.96,
+    "end": 4.076
+   },
+   {
+    "w": "point",
+    "start": 4.229,
+    "end": 4.46
+   },
+   {
+    "w": "two",
+    "start": 4.576,
+    "end": 4.691
+   },
+   {
+    "w": "five",
+    "start": 4.768,
+    "end": 4.845
+   },
+   {
+    "w": "percent.",
+    "start": 4.922,
+    "end": 5.427
+   }
+  ]
+ },
+ {
+  "id": "s3",
+  "file": "s3.mp3",
+  "duration": 5.217,
+  "words": [
+   {
+    "w": "That",
+    "start": 0.246,
+    "end": 0.297
+   },
+   {
+    "w": "ate",
+    "start": 0.373,
+    "end": 0.527
+   },
+   {
+    "w": "the",
+    "start": 0.643,
+    "end": 0.758
+   },
+   {
+    "w": "whole",
+    "start": 0.835,
+    "end": 1.066
+   },
+   {
+    "w": "discount.",
+    "start": 1.143,
+    "end": 2.027
+   },
+   {
+    "w": "Last",
+    "start": 2.066,
+    "end": 2.297
+   },
+   {
+    "w": "year,",
+    "start": 2.373,
+    "end": 2.732
+   },
+   {
+    "w": "or",
+    "start": 2.784,
+    "end": 2.835
+   },
+   {
+    "w": "now,",
+    "start": 2.912,
+    "end": 3.335
+   },
+   {
+    "w": "about",
+    "start": 3.373,
+    "end": 3.604
+   },
+   {
+    "w": "twenty-one",
+    "start": 3.758,
+    "end": 4.066
+   },
+   {
+    "w": "hundred",
+    "start": 4.143,
+    "end": 4.297
+   },
+   {
+    "w": "dollars",
+    "start": 4.373,
+    "end": 4.604
+   },
+   {
+    "w": "a",
+    "start": 4.681,
+    "end": 4.758
+   },
+   {
+    "w": "month.",
+    "start": 4.835,
+    "end": 5.217
+   }
+  ]
+ },
+ {
+  "id": "s4",
+  "file": "s4.mp3",
+  "duration": 5.393,
+  "words": [
+   {
+    "w": "The",
+    "start": 0.105,
+    "end": 0.182
+   },
+   {
+    "w": "upside?",
+    "start": 0.259,
+    "end": 0.913
+   },
+   {
+    "w": "You'd",
+    "start": 0.951,
+    "end": 1.028
+   },
+   {
+    "w": "borrow",
+    "start": 1.182,
+    "end": 1.336
+   },
+   {
+    "w": "thirty-six",
+    "start": 1.413,
+    "end": 1.874
+   },
+   {
+    "w": "thousand",
+    "start": 1.951,
+    "end": 2.182
+   },
+   {
+    "w": "dollars",
+    "start": 2.259,
+    "end": 2.567
+   },
+   {
+    "w": "less.",
+    "start": 2.644,
+    "end": 3.297
+   },
+   {
+    "w": "The",
+    "start": 3.336,
+    "end": 3.413
+   },
+   {
+    "w": "downside?",
+    "start": 3.528,
+    "end": 4.221
+   },
+   {
+    "w": "Another",
+    "start": 4.259,
+    "end": 4.567
+   },
+   {
+    "w": "year",
+    "start": 4.644,
+    "end": 4.721
+   },
+   {
+    "w": "of",
+    "start": 4.797,
+    "end": 4.874
+   },
+   {
+    "w": "rent.",
+    "start": 4.951,
+    "end": 5.393
+   }
+  ]
+ },
+ {
+  "id": "s5",
+  "file": "s5.mp3",
+  "duration": 2.72,
+  "words": [
+   {
+    "w": "So,",
+    "start": 0.249,
+    "end": 0.711
+   },
+   {
+    "w": "buy",
+    "start": 0.788,
+    "end": 0.941
+   },
+   {
+    "w": "last",
+    "start": 1.018,
+    "end": 1.249
+   },
+   {
+    "w": "year,",
+    "start": 1.326,
+    "end": 1.826
+   },
+   {
+    "w": "or",
+    "start": 1.864,
+    "end": 1.941
+   },
+   {
+    "w": "wait?",
+    "start": 2.018,
+    "end": 2.48
+   }
+  ]
+ }
+]

@@ -1,8 +1,7 @@
 {"short": [
- {"id": "s1", "text": "Austin, Texas. You waited a year to buy. The typical home got forty-five thousand dollars cheaper. And your monthly payment? Almost exactly the same."},
- {"id": "s2", "text": "Here's why. Last year, the average mortgage rate was six point one five percent. Now? {RATE}."},
- {"id": "s3", "text": "The higher rate ate the discount. Then, or now, the loan costs about twenty-one hundred dollars a month."},
- {"id": "s4", "text": "So, was waiting a mistake? Not completely. You'd borrow thirty-six thousand dollars less. But you also paid another year of rent."},
- {"id": "s5", "text": "And across the U.S., prices barely moved. There, the same wait costs over two hundred dollars more, every month."},
- {"id": "s6", "text": "So, would you have bought last year, or waited?"}
+ {"id": "s1", "text": "Austin, Texas. You waited a year to buy. The typical home got forty-five thousand dollars cheaper. Your payment? Almost exactly the same."},
+ {"id": "s2", "text": "Why? The average mortgage rate went from six point one five percent, to {RATE}."},
+ {"id": "s3", "text": "That ate the whole discount. Last year, or now, about twenty-one hundred dollars a month."},
+ {"id": "s4", "text": "The upside? You'd borrow thirty-six thousand dollars less. The downside? Another year of rent."},
+ {"id": "s5", "text": "So, buy last year, or wait?"}
 ]}
